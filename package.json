@@ -9,12 +9,15 @@
     "dev": "node --env-file=.env --watch src/index.js",
     "semear": "node --env-file=.env scripts/semear-questoes.js",
     "conteudo": "node scripts/gerar-conteudo.js",
-    "segredo": "node -e \"console.log(require('node:crypto').randomBytes(48).toString('base64url'))\""
+    "segredo": "node -e \"console.log(require('node:crypto').randomBytes(48).toString('base64url'))\"",
+    "test": "node --test",
+    "dev:memoria": "node --env-file=.env --watch src/index.js --memoria"
   },
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^4.21.2",
-    "firebase-admin": "^14.5.1"
+    "firebase-admin": "^14.5.1",
+    "jsonwebtoken": "^9.0.3"
   },
   "engines": {
     "node": ">=20"
