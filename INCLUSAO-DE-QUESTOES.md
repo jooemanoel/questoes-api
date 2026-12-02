@@ -20,7 +20,7 @@ abaixo: elas são as que o validador (`scripts/semear-questoes.js`) e os apps
 | --- | --- |
 | `data/concursos/<id>/concurso.json` | Dados do concurso: nome, banca, formato, data da prova. |
 | `data/concursos/<id>/conteudo.json` | Árvore de tópicos do edital. Cada questão aponta para um tópico. |
-| `data/concursos/<id>/conteudo.md` | Origem da árvore (opcional; a da CGU está em `../estudos/conteudo.md`). |
+| `data/concursos/<id>/conteudo.md` | Origem da árvore (opcional; a da CGU também está no repositório aulas-conteudo, em `concursos/cgu-2026/conteudo.md`). |
 | `data/concursos/<id>/questoes/<disciplina>.json` | Questões de uma disciplina (tópico de nível 2), ex.: `2.3.json`. |
 | `src/concursos.js` | Lista dos concursos que a API publica. |
 
