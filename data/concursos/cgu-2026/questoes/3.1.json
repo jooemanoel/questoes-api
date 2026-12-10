@@ -27,6 +27,26 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.1.1-04",
+    "topicoId": "3.1.1.1",
+    "textoBase": "Para modernizar o sistema de concessão de auxílio, a equipe aplicou questionário em que os servidores listaram as funcionalidades desejadas. A mais pedida foi 'um botão para exportar tudo para planilha'. Em observação do trabalho, verificou-se que os servidores exportavam os dados para conferir manualmente, em outra ferramenta, se os beneficiários tinham vínculo empregatício.",
+    "enunciado": "O caso mostra a diferença entre a solução que o usuário pede e a necessidade subjacente, que é verificar a elegibilidade com segurança. Técnicas de observação revelaram essa necessidade, que o questionário não captou. Como a exportação foi a funcionalidade mais votada, ela deve ser priorizada como requisito principal, pois a opinião majoritária dos usuários é o critério determinante na engenharia de requisitos.",
+    "gabarito": "E",
+    "comentario": "Errado. A distinção entre pedido e necessidade e o papel da observação estão corretos. O erro está na conclusão: a votação mostra preferências, não necessidades. A resposta mais adequada provavelmente é automatizar o cruzamento com a base de vínculos, o que elimina o trabalho manual que motivava a exportação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.1.1-05",
+    "topicoId": "3.1.1.1",
+    "textoBase": "Para redesenhar o sistema de pedidos de aposentadoria, a equipe criou três personas: uma servidora próxima da aposentadoria, com pouca familiaridade digital; um analista de gestão de pessoas; e um servidor com deficiência visual. As personas foram construídas a partir de entrevistas, observação de atendimentos e dados de uso do sistema atual.",
+    "enunciado": "Personas são representações de grupos de usuários construídas a partir de pesquisa, e não de suposições da equipe, e ajudam a orientar decisões de desenho para necessidades reais. Incluir usuários com necessidades menos frequentes, como o servidor com deficiência visual, contribui para que a solução não seja projetada para um usuário médio que não existe.",
+    "gabarito": "C",
+    "comentario": "Certo. Personas sem base em pesquisa reforçam os preconceitos da equipe. Construídas a partir de entrevistas, observação e dados, sintetizam padrões de necessidades e comportamentos. Considerar usuários menos frequentes amplia o alcance e evita excluir grupos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.1.2-01",
     "topicoId": "3.1.1.2",
     "enunciado": "O requisito \"o sistema deve emitir o comprovante de inscrição em PDF\" é funcional, enquanto \"o comprovante deve ser gerado em até 2 segundos em 95% das requisições\" é não funcional.",
@@ -50,6 +70,26 @@
     "enunciado": "Um requisito como \"o sistema deve ser fácil de usar\" é considerado mal especificado, pois não é verificável; recomenda-se reescrevê-lo com critérios mensuráveis, como o tempo médio para concluir uma tarefa ou a taxa de erros dos usuários.",
     "gabarito": "C",
     "comentario": "Certo. Um bom requisito precisa ser verificável: deve ser possível testar se foi atendido. \"Fácil de usar\" é subjetivo; \"80% dos usuários concluem a inscrição em até 5 minutos sem ajuda\" pode ser medido em teste de usabilidade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.1.2-04",
+    "topicoId": "3.1.1.2",
+    "textoBase": "Requisitos levantados para um sistema de cobrança: (I) emitir boleto com código de barras; (II) calcular multa de 2% sobre parcelas em atraso; (III) responder em até 2 segundos para 95% das consultas em horário de pico; (IV) atender ao nível AA das diretrizes de acessibilidade WCAG.",
+    "enunciado": "Os requisitos I e II descrevem comportamentos que o sistema deve oferecer e são, portanto, funcionais. O requisito III é não funcional de desempenho e está formulado de modo verificável, com métrica e percentil. O requisito IV é não funcional de acessibilidade. O requisito II, por envolver regra de negócio de natureza financeira, classifica-se como não funcional de conformidade.",
+    "gabarito": "E",
+    "comentario": "Errado. A análise de I, III e IV está correta, e o item já classifica o II como funcional na primeira frase. A última frase o reclassifica de forma indevida: calcular a multa é comportamento do sistema, portanto requisito funcional. Regras de negócio, mesmo financeiras, costumam gerar requisitos funcionais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.1.2-05",
+    "topicoId": "3.1.1.2",
+    "textoBase": "Requisitos de um sistema de agendamento: (I) o cidadão deve poder remarcar o atendimento até 24 horas antes; (II) o sistema deve estar disponível 99,5% do tempo no horário comercial; (III) os dados pessoais devem ser tratados conforme a LGPD; (IV) a interface deve permitir concluir o agendamento em até três passos.",
+    "enunciado": "O requisito I é funcional, por descrever um comportamento oferecido ao usuário. O requisito III expressa necessidade de conformidade legal e é classificado como não funcional. O requisito IV relaciona-se à usabilidade. O requisito II, por sua vez, é funcional, porque descreve um comportamento esperado do sistema durante o horário comercial.",
+    "gabarito": "E",
+    "comentario": "Errado. As classificações de I, III e IV estão corretas. A disponibilidade (requisito II) é atributo de qualidade, ou seja, requisito não funcional de confiabilidade. Ela não descreve uma função que o usuário executa, mas o nível em que o sistema presta suas funções.",
     "revisada": false,
     "origem": "ia"
   },
@@ -81,6 +121,25 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.1.3-04",
+    "topicoId": "3.1.1.3",
+    "textoBase": "História: 'Como cidadão, quero acompanhar meu pedido de certidão para saber quando poderei retirá-la.' A equipe registrou: 'o login deve usar a conta gov.br, por determinação normativa'; 'a tela deve ser rápida e agradável'; e 'dado um pedido em análise, quando o cidadão consultar, então o sistema exibe a situação e a data prevista de conclusão'.",
+    "enunciado": "O uso obrigatório da conta gov.br caracteriza restrição, por limitar as opções de solução à revelia da preferência da equipe. O critério no formato dado-quando-então é verificável e adequado como critério de aceitação. Já a exigência de tela 'rápida e agradável' não é verificável na forma como está escrita e deve ser reformulada com métricas objetivas.",
+    "gabarito": "C",
+    "comentario": "Certo. Restrições são condições impostas à solução (normas, tecnologias obrigatórias, prazos). Critérios de aceitação precisam ser testáveis, e o formato dado-quando-então (Gherkin) ajuda nisso. Termos vagos como 'rápida' devem virar métricas, por exemplo tempo de resposta em percentil.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.1.3-05",
+    "topicoId": "3.1.1.3",
+    "enunciado": "O acrônimo INVEST resume características desejáveis de histórias de usuário: independente, negociável, valiosa, estimável, pequena e testável. Ser negociável significa que a história é um convite à conversa, e não um contrato fechado. Ser testável significa que é possível verificar quando ela está concluída, o que se relaciona aos critérios de aceitação. Ser independente significa que a história deve poder ser implementada por um único desenvolvedor, sem colaboração da equipe.",
+    "gabarito": "E",
+    "comentario": "Errado. O acrônimo e as explicações de negociável e testável estão corretos. Independente significa que a história deve ter o mínimo de dependência de outras histórias, para que possa ser priorizada e entregue em qualquer ordem. Não tem relação com a quantidade de pessoas que a implementam.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.1.4-01",
     "topicoId": "3.1.1.4",
     "enunciado": "No design centrado no ser humano, descrito na norma ISO 9241-210, o processo é iterativo: compreende-se o contexto de uso, especificam-se os requisitos, produzem-se soluções e avaliam-se essas soluções com usuários, repetindo-se o ciclo conforme necessário.",
@@ -108,6 +167,25 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.1.4-04",
+    "topicoId": "3.1.1.4",
+    "enunciado": "A norma ISO 9241-210 estabelece princípios para o projeto centrado no ser humano, entre eles a compreensão explícita dos usuários, das tarefas e dos ambientes, o processo iterativo e a consideração da experiência do usuário como um todo. Segundo a norma, os usuários participam da fase inicial de levantamento de requisitos, e a avaliação do projeto é feita ao final por especialistas em usabilidade, sem a participação dos usuários.",
+    "gabarito": "E",
+    "comentario": "Errado. Os princípios citados na primeira frase estão corretos. O erro está na segunda: a ISO 9241-210 prevê o envolvimento dos usuários ao longo de todo o projeto e o desenvolvimento orientado e refinado por avaliação centrada no usuário, não restrito ao início nem substituído por especialistas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.1.4-05",
+    "topicoId": "3.1.1.4",
+    "textoBase": "Ao projetar a emissão de certidões, a equipe convidou para testes pessoas cegas, idosos com baixa visão e usuários com pouca escolaridade. As mudanças feitas para esses grupos, como textos simples e botões maiores, reduziram o tempo de conclusão para o conjunto dos usuários.",
+    "enunciado": "A experiência ilustra o desenho inclusivo, que parte da diversidade de usuários e de situações de uso, inclusive das mais desafiadoras, para orientar as decisões. O efeito observado, em que soluções pensadas para grupos específicos beneficiam a população em geral, é conhecido como efeito da rampa na calçada (curb-cut effect).",
+    "gabarito": "C",
+    "comentario": "Certo. O desenho centrado nas pessoas inclui usuários diversos desde o início. Rampas na calçada, criadas para cadeirantes, ajudam pais com carrinhos, entregadores e idosos; da mesma forma, linguagem simples e alvos maiores ajudam todos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.1.5-01",
     "topicoId": "3.1.1.5",
     "enunciado": "Antes de digitalizar um serviço público, é recomendável analisar e, se necessário, redesenhar o processo de trabalho, pois automatizar um processo ineficiente tende a reproduzir, em meio digital, as mesmas falhas e etapas desnecessárias.",
@@ -131,6 +209,26 @@
     "enunciado": "A Lei nº 14.129/2021 (Lei do Governo Digital) estabelece, entre seus princípios e diretrizes, a desburocratização e a simplificação da relação do poder público com a sociedade, mediante serviços digitais acessíveis, inclusive por dispositivos móveis.",
     "gabarito": "C",
     "comentario": "Certo. É o texto do art. 3º, inciso I, da Lei nº 14.129/2021: \"a desburocratização, a modernização, o fortalecimento e a simplificação da relação do poder público com a sociedade, mediante serviços digitais, acessíveis inclusive por dispositivos móveis\".",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.1.5-04",
+    "topicoId": "3.1.1.5",
+    "textoBase": "Um órgão digitalizou o processo de concessão de licenças, que no papel passava por 12 etapas de aprovação, criando 12 telas sequenciais no novo sistema. O prazo médio caiu de 90 para 80 dias. Análise posterior mostrou que 7 etapas se limitavam a reconferir informações já validadas.",
+    "enunciado": "O caso ilustra a armadilha de digitalizar um processo sem redesenhá-lo: a solução digital reproduziu ineficiências do fluxo em papel, e o ganho foi marginal. A relação entre problema público, processo de trabalho e solução digital exige compreender as etapas que geram valor antes de automatizá-las, sob pena de tornar mais rápido um processo que não deveria existir naquela forma.",
+    "gabarito": "C",
+    "comentario": "Certo. A transformação digital efetiva começa pelo problema e pelo processo. Automatizar etapas redundantes consolida o desperdício. Eliminar as reconferências e reaproveitar validações já feitas (por exemplo, consultando bases oficiais) tende a reduzir o prazo muito mais que a digitalização literal.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.1.5-05",
+    "topicoId": "3.1.1.5",
+    "textoBase": "Para entender a demora na concessão de alvarás, a equipe elaborou um mapa da jornada do requerente e um blueprint do serviço, que relaciona cada etapa vivida pelo cidadão às atividades internas, aos sistemas e às áreas envolvidas.",
+    "enunciado": "O mapa da jornada representa as etapas, as expectativas e as dificuldades do usuário ao longo do serviço. O blueprint de serviço se restringe às interações visíveis ao usuário, como telas e atendimentos, omitindo os processos internos e os sistemas de apoio, que ficam a cargo da modelagem de processos.",
+    "gabarito": "E",
+    "comentario": "Errado. A descrição do mapa da jornada está correta. O blueprint é justamente a ferramenta que conecta a linha de frente (o que o usuário vê) aos bastidores: atividades internas, sistemas e processos de apoio, separados pela linha de visibilidade. Isso ajuda a achar onde nasce a demora.",
     "revisada": false,
     "origem": "ia"
   },
@@ -163,6 +261,36 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.2.1-04",
+    "topicoId": "3.1.2.1",
+    "codigo": "int a = 7, b = 2;\ndouble r = a / b;\nchar c = 'A';\nc += 2;\nSystem.out.println(r + \" \" + c);",
+    "enunciado": "Considere o trecho de código Java apresentado. A instrução c += 2 compila, porque os operadores de atribuição composta incluem conversão implícita para o tipo da variável, ao passo que c = c + 2 exigiria conversão explícita. A execução do trecho imprime 3.5 C.",
+    "gabarito": "E",
+    "comentario": "Errado. A explicação sobre c += 2 está correta. Mas a / b é divisão entre inteiros e resulta 3, convertido depois em 3.0. A saída é '3.0 C'. Para obter 3.5, um dos operandos precisaria ser double antes da divisão, como em (double) a / b.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.1-05",
+    "topicoId": "3.1.2.1",
+    "codigo": "String a = \"cgu\";\nString b = \"cg\" + \"u\";\nString c = new String(\"cgu\");\nString d = c.intern();\nSystem.out.println((a == b) + \" \" + (a == c) + \" \" + (a == d) + \" \" + a.equals(c));",
+    "enunciado": "Considere o trecho de código Java apresentado. A concatenação de literais em b é resolvida em tempo de compilação, e o resultado referencia o mesmo objeto do pool de strings que a. O operador new cria objeto distinto, e o método intern retorna a referência do pool. A execução imprime true false true true.",
+    "gabarito": "C",
+    "comentario": "Certo. \"cg\" + \"u\" é expressão constante e vira \"cgu\" no pool. new String cria outro objeto, então a == c é false. intern devolve a instância do pool, então a == d é true. equals compara o conteúdo. Para comparar strings, use equals.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.1-06",
+    "topicoId": "3.1.2.1",
+    "codigo": "Integer x = 127, y = 127;\nInteger m = 128, n = 128;\nSystem.out.println((x == y) + \" \" + (m == n) + \" \" + m.equals(n));",
+    "enunciado": "Considere o trecho de código Java apresentado, executado com a configuração padrão da JVM. O autoboxing utiliza Integer.valueOf, que mantém em cache as instâncias de valores entre -128 e 127. Por isso, a execução imprime true true true.",
+    "gabarito": "E",
+    "comentario": "Errado. O cache de Integer.valueOf (-128 a 127) está corretamente descrito, e por isso x == y é true. Mas 128 está fora do cache: m e n são objetos distintos, e m == n é false. A saída é 'true false true'. Compare wrappers com equals.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.2.2-01",
     "topicoId": "3.1.2.2",
     "enunciado": "Declarar os atributos de uma classe como private e expor operações públicas que validam as alterações de estado é uma aplicação do princípio do encapsulamento.",
@@ -191,6 +319,36 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.2.2-04",
+    "topicoId": "3.1.2.2",
+    "codigo": "class A {\n  String n = \"A\";\n  static String s() { return \"sA\"; }\n  String m() { return \"mA\"; }\n}\nclass B extends A {\n  String n = \"B\";\n  static String s() { return \"sB\"; }\n  @Override String m() { return \"mB\"; }\n}\n// em main:\nA x = new B();\nSystem.out.println(x.n + \" \" + x.s() + \" \" + x.m());",
+    "enunciado": "Considere o código Java apresentado. A saída é A sA mB, porque atributos e métodos estáticos são resolvidos com base no tipo declarado da referência, em tempo de compilação, enquanto o método de instância sobrescrito é selecionado pelo tipo do objeto em tempo de execução.",
+    "gabarito": "C",
+    "comentario": "Certo. Atributos não são polimórficos (B apenas oculta n), e métodos estáticos são ocultados, não sobrescritos: ambos dependem do tipo declarado A. O despacho dinâmico vale para métodos de instância sobrescritos, por isso m() executa a versão de B.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.2-05",
+    "topicoId": "3.1.2.2",
+    "codigo": "interface Auditavel { default String origem() { return \"A\"; } }\ninterface Rastreavel { default String origem() { return \"R\"; } }\n\nclass Registro implements Auditavel, Rastreavel {\n  @Override\n  public String origem() { return Auditavel.super.origem() + Rastreavel.super.origem(); }\n}",
+    "enunciado": "Considere o código Java apresentado. Quando uma classe implementa duas interfaces que fornecem métodos default com a mesma assinatura, ela é obrigada a sobrescrever o método para resolver o conflito, podendo invocar a implementação de uma interface específica com a sintaxe NomeDaInterface.super.metodo(). A chamada new Registro().origem() retorna AR.",
+    "gabarito": "C",
+    "comentario": "Certo. Sem a sobrescrita, a classe não compilaria (conflito de métodos default). A sintaxe Interface.super.metodo() escolhe a implementação. O resultado é \"A\" + \"R\" = \"AR\".",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.2-06",
+    "topicoId": "3.1.2.2",
+    "textoBase": "Uma classe Quadrado estende Retangulo e sobrescreve setLargura e setAltura para manter os lados iguais. Um método que recebe Retangulo define largura 5 e altura 4 e espera área 20, mas recebe 16 quando o objeto é um Quadrado.",
+    "enunciado": "O caso viola o princípio da substituição de Liskov, segundo o qual objetos de um subtipo devem poder substituir objetos do supertipo sem alterar a correção do programa. Pelo princípio, os subtipos podem fortalecer as pré-condições e enfraquecer as pós-condições dos métodos herdados, desde que mantenham a mesma assinatura.",
+    "gabarito": "E",
+    "comentario": "Errado. O diagnóstico de violação do LSP está correto. Mas a regra é a inversa: o subtipo não pode fortalecer pré-condições (exigir mais) nem enfraquecer pós-condições (garantir menos). O Quadrado enfraquece a pós-condição de setLargura, que deveria alterar só a largura.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.2.3-01",
     "topicoId": "3.1.2.3",
     "enunciado": "Um HashSet não admite elementos duplicados e não garante ordem de iteração; quando se deseja eliminar duplicatas mantendo a ordem de inserção, pode-se usar um LinkedHashSet.",
@@ -215,6 +373,36 @@
     "codigo": "List<String> nomes = new ArrayList<>(List.of(\"Ana\", \"Bia\", \"Caio\", \"Davi\"));\nfor (String n : nomes) {\n    if (n.startsWith(\"B\")) {\n        nomes.remove(n);\n    }\n}",
     "gabarito": "E",
     "comentario": "Errado. Alterar a lista diretamente enquanto ela é percorrida com for-each faz o iterador detectar a modificação e lançar ConcurrentModificationException na iteração seguinte. As formas corretas são nomes.removeIf(n -> n.startsWith(\"B\")) ou usar Iterator.remove().",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.3-04",
+    "topicoId": "3.1.2.3",
+    "codigo": "static double somar(List<? extends Number> numeros) {\n  double total = 0;\n  for (Number n : numeros) total += n.doubleValue();\n  return total;\n}\n\nstatic void preencher(List<? super Integer> destino) {\n  destino.add(1);\n  destino.add(2);\n}",
+    "enunciado": "Considere os métodos Java apresentados. O método somar aceita uma List<Integer> ou uma List<Double> como argumento, e o compilador impediria a inclusão de elementos em numeros, salvo null. O método preencher aceita List<Integer>, List<Number> ou List<Object>. Por outro lado, um método com parâmetro List<Number> não aceitaria uma List<Integer>, já que os genéricos em Java são invariantes.",
+    "gabarito": "C",
+    "comentario": "Certo. É o princípio PECS (producer extends, consumer super): ? extends permite ler como Number, mas não inserir; ? super Integer permite inserir Integer. List<Integer> não é subtipo de List<Number> (invariância), embora Integer seja subtipo de Number.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.3-05",
+    "topicoId": "3.1.2.3",
+    "textoBase": "Um sistema precisa manter três mapas de CPF para dados: o primeiro deve permitir percorrer os CPFs em ordem crescente; o segundo deve manter a ordem em que os registros foram inseridos; o terceiro deve priorizar o desempenho de busca, sem exigência de ordem.",
+    "enunciado": "Para o primeiro mapa, TreeMap é adequado, pois mantém as chaves ordenadas, com operações de custo logarítmico. Para o segundo, LinkedHashMap preserva a ordem de inserção. Para o terceiro, HashMap oferece busca em tempo constante esperado. Com a ordenação natural, o TreeMap não aceita chave nula, ao passo que o HashMap admite uma chave nula.",
+    "gabarito": "C",
+    "comentario": "Certo. TreeMap (árvore rubro-negra) ordena e custa O(log n); LinkedHashMap mantém a ordem de inserção (ou de acesso); HashMap tem busca O(1) esperada. TreeMap com ordem natural lança NullPointerException para chave nula; HashMap aceita uma.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.3-06",
+    "topicoId": "3.1.2.3",
+    "codigo": "List<String> base = new ArrayList<>(List.of(\"a\", \"b\"));\nList<String> visao = Collections.unmodifiableList(base);\nList<String> fixa = Arrays.asList(\"x\", \"y\");\nList<String> imutavel = List.of(\"p\", \"q\");\nbase.add(\"c\");",
+    "enunciado": "Considere o trecho Java apresentado. Após a última instrução, visao continua com dois elementos, pois Collections.unmodifiableList cria uma cópia independente da lista original. A lista fixa admite a alteração de elementos com set, mas lança exceção em add. A lista imutavel lança exceção nas tentativas de modificação e não admite elementos nulos.",
+    "gabarito": "E",
+    "comentario": "Errado. As descrições de Arrays.asList (tamanho fixo, set permitido) e de List.of (imutável, sem nulos) estão corretas. Mas Collections.unmodifiableList devolve uma visão não modificável da lista original, não uma cópia. Como base foi alterada, visao passa a ter três elementos. Para cópia imutável, use List.copyOf.",
     "revisada": false,
     "origem": "ia"
   },
@@ -256,6 +444,35 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.2.4-05",
+    "topicoId": "3.1.2.4",
+    "codigo": "try (var leitor = Files.newBufferedReader(entrada);\n     var escritor = Files.newBufferedWriter(saida)) {\n  String linha;\n  while ((linha = leitor.readLine()) != null) {\n    escritor.write(linha.toUpperCase());\n    escritor.newLine();\n  }\n} finally {\n  log(\"fim\");\n}",
+    "enunciado": "Considere o trecho Java apresentado. Os recursos declarados no try-with-resources são fechados automaticamente na ordem inversa da declaração, de modo que o escritor é fechado antes do leitor. Se o bloco lançar exceção e o fechamento de um recurso também lançar, esta última é registrada como suprimida na exceção principal. O bloco finally, contudo, é executado antes do fechamento dos recursos.",
+    "gabarito": "E",
+    "comentario": "Errado. A ordem inversa de fechamento e as exceções suprimidas estão corretas. O erro está no finally: no try-with-resources, os recursos são fechados antes da execução dos blocos catch e finally.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.4-06",
+    "topicoId": "3.1.2.4",
+    "codigo": "record Servidor(String cpf, List<String> lotacoes) { }\n\nvar lista = new ArrayList<>(List.of(\"SFC\"));\nvar s1 = new Servidor(\"123\", lista);\nvar s2 = new Servidor(\"123\", List.of(\"SFC\"));\nlista.add(\"CRG\");",
+    "enunciado": "Considere o código Java apresentado. Records geram automaticamente construtor, métodos de acesso, equals, hashCode e toString com base em seus componentes, e seus campos são finais. Antes da última instrução, s1.equals(s2) retornaria true. Após a última instrução, s1.lotacoes() passa a conter dois elementos, pois a imutabilidade do record é rasa e não alcança o objeto referenciado pelo componente.",
+    "gabarito": "C",
+    "comentario": "Certo. Records são imutáveis apenas na referência: o campo lotacoes não pode apontar para outra lista, mas a lista mutável recebida pode ser alterada por fora. Para imutabilidade profunda, faz-se cópia defensiva no construtor compacto (List.copyOf).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.4-07",
+    "topicoId": "3.1.2.4",
+    "enunciado": "Em Java, NullPointerException e IllegalArgumentException são exceções não verificadas, enquanto IOException é exceção verificada, que deve ser tratada ou declarada na cláusula throws. Em uma sequência de blocos catch, um bloco que captura Exception pode ser colocado antes de outro que captura IOException, e o código compila normalmente, cabendo à JVM escolher o bloco mais específico em tempo de execução.",
+    "gabarito": "E",
+    "comentario": "Errado. A classificação das exceções está correta. Mas os blocos catch são avaliados na ordem, e um catch (Exception) antes de catch (IOException) torna o segundo inalcançável, o que gera erro de compilação. Os tipos mais específicos devem vir primeiro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.2.5-01",
     "topicoId": "3.1.2.5",
     "enunciado": "Uma pilha segue a política LIFO (último a entrar, primeiro a sair), enquanto uma fila segue a política FIFO (primeiro a entrar, primeiro a sair).",
@@ -280,6 +497,34 @@
     "codigo": "soma ← 0\npara i de 1 até 5 faça\n    se i mod 2 = 0 então\n        soma ← soma + i\n    fim se\nfim para\nescreva(soma)",
     "gabarito": "C",
     "comentario": "Certo. O laço percorre i = 1 a 5 e soma apenas os pares (resto da divisão por 2 igual a 0): 2 + 4 = 6.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.5-04",
+    "topicoId": "3.1.2.5",
+    "enunciado": "A busca em largura em um grafo utiliza fila e, em grafos não ponderados, encontra o caminho com o menor número de arestas entre a origem e os demais vértices. A busca em profundidade utiliza pilha, explícita ou por meio de recursão, e também garante encontrar o caminho com menor número de arestas, desde que se interrompa a busca ao alcançar o destino pela primeira vez.",
+    "gabarito": "E",
+    "comentario": "Errado. A descrição da busca em largura e a estrutura da busca em profundidade estão corretas. O erro está na garantia: a busca em profundidade pode alcançar o destino primeiro por um caminho longo, e interromper ali não assegura o caminho mínimo. Por isso a busca em largura é a escolha para menor número de arestas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.5-05",
+    "topicoId": "3.1.2.5",
+    "codigo": "funcao buscar(v, alvo):          // v ordenado crescente\n    ini <- 0; fim <- tamanho(v) - 1\n    enquanto ini <= fim faca\n        meio <- (ini + fim) div 2\n        se v[meio] = alvo entao retorne meio\n        senao se v[meio] < alvo entao ini <- meio + 1\n        senao fim <- meio - 1\n    retorne -1",
+    "enunciado": "Considere o pseudocódigo apresentado. Trata-se de busca binária, que exige o vetor ordenado e descarta metade do intervalo a cada iteração. Em um vetor de um milhão de elementos, a busca realiza, no pior caso, cerca de vinte comparações com o elemento do meio, número próximo ao logaritmo de base 2 do tamanho do vetor.",
+    "gabarito": "C",
+    "comentario": "Certo. A busca binária tem complexidade O(log n): log2(1.000.000) ≈ 19,9, ou seja, cerca de 20 iterações. Em vetor não ordenado, o algoritmo pode descartar justamente a metade que contém o alvo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.5-06",
+    "topicoId": "3.1.2.5",
+    "enunciado": "A pilha segue a política de último a entrar, primeiro a sair, e é estrutura adequada para verificar o balanceamento de parênteses em expressões. A fila segue a política de primeiro a entrar, primeiro a sair. Em um heap binário usado como fila de prioridade, a consulta ao elemento de maior prioridade tem custo constante, e a inserção e a remoção desse elemento também têm custo constante.",
+    "gabarito": "E",
+    "comentario": "Errado. Pilha, fila e consulta ao topo do heap em O(1) estão corretas. Mas a inserção e a remoção do elemento prioritário em heap binário custam O(log n), pois exigem reorganizar a árvore (subir ou descer o elemento) para manter a propriedade de heap.",
     "revisada": false,
     "origem": "ia"
   },
@@ -312,6 +557,37 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.2.6-04",
+    "topicoId": "3.1.2.6",
+    "textoBase": "Requisito: 'Têm direito à gratuidade as pessoas com 60 anos ou mais.'",
+    "codigo": "funcao temDireito(idade):\n    se idade > 60 entao\n        retorne verdadeiro\n    retorne falso",
+    "enunciado": "Considere o requisito e o pseudocódigo apresentados. A implementação contém defeito de borda, que seria revelado por um caso de teste com idade igual a 60, para o qual a função retorna falso. A análise de valores-limite recomenda testar valores imediatamente abaixo, sobre e acima da fronteira, como 59, 60 e 61.",
+    "gabarito": "C",
+    "comentario": "Certo. O requisito exige maior ou igual a 60, mas o código usa maior que 60. Testes com valores típicos (30, 70) passariam. A análise de valores-limite concentra os casos na fronteira, onde costumam estar os erros de comparação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.6-05",
+    "topicoId": "3.1.2.6",
+    "codigo": "int somar(List<Integer> valores) {\n  int total = 0;\n  for (int i = 0; i <= valores.size(); i++) {\n    total += valores.get(i);\n  }\n  return total;\n}",
+    "enunciado": "Considere o método Java apresentado. A condição de parada do laço contém erro de limite: na última iteração, o índice é igual ao tamanho da lista, o que provoca IndexOutOfBoundsException para listas não vazias e também para a lista vazia. Um teste com lista vazia revelaria o defeito, e a substituição de <= por < o corrige.",
+    "gabarito": "C",
+    "comentario": "Certo. Com <=, o laço acessa o índice size(), que não existe. Para a lista vazia, get(0) já falha. Testes de borda (lista vazia, um elemento) revelam esse erro de uma unidade (off-by-one) com facilidade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.6-06",
+    "topicoId": "3.1.2.6",
+    "textoBase": "Um campo de cadastro aceita idades entre 18 e 65 anos, inclusive. A equipe planeja os testes por partição de equivalência e análise de valores-limite.",
+    "enunciado": "A partição de equivalência identifica três classes: idades menores que 18, que são inválidas; entre 18 e 65, válidas; e maiores que 65, inválidas. Pela análise de valores-limite, devem ser testados valores como 17, 18, 65 e 66. Para cobrir as classes de equivalência, bastam dois casos de teste, um com valor válido e outro com valor inválido.",
+    "gabarito": "E",
+    "comentario": "Errado. As três classes e os valores-limite estão corretos. Mas cobrir as classes exige ao menos um caso por classe: um válido e um de cada classe inválida, ou seja, três casos. Testar só uma classe inválida deixaria a outra fronteira sem verificação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.2.7-01",
     "topicoId": "3.1.2.7",
     "enunciado": "Verificar se uma lista tem elementos repetidos comparando cada elemento com todos os demais tem complexidade O(n²); usar um conjunto baseado em hash para registrar os elementos já vistos reduz o custo médio para O(n), em troca de memória adicional.",
@@ -335,6 +611,26 @@
     "enunciado": "Em um ArrayList, o acesso por índice tem custo O(1), enquanto inserir um elemento no início da lista tem custo O(n), pois os demais elementos precisam ser deslocados.",
     "gabarito": "C",
     "comentario": "Certo. ArrayList é baseado em vetor: acessa qualquer posição diretamente, mas inserir na frente exige mover todos os elementos uma posição. Para muitas inserções e remoções nas pontas, ArrayDeque costuma ser mais adequado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.7-04",
+    "topicoId": "3.1.2.7",
+    "textoBase": "Para identificar CPFs duplicados em uma lista com 1 milhão de registros, a equipe comparava cada registro com todos os demais, em dois laços aninhados.",
+    "enunciado": "A solução original tem complexidade quadrática. Usar um HashSet para registrar os CPFs já vistos reduz o tempo esperado para linear, ao custo de memória adicional proporcional ao número de registros. Alternativamente, ordenar a lista e comparar elementos vizinhos resolve o problema em tempo linear, o que torna essa alternativa assintoticamente mais rápida que a do HashSet.",
+    "gabarito": "E",
+    "comentario": "Errado. A análise da solução quadrática e do HashSet (O(n) esperado, memória O(n)) está correta. Ordenar custa O(n log n) com algoritmos por comparação, e a varredura dos vizinhos soma O(n): o total é O(n log n), assintoticamente pior que O(n), embora use menos memória adicional.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.7-05",
+    "topicoId": "3.1.2.7",
+    "codigo": "List<String> bloqueados = carregarBloqueados(); // m elementos, ArrayList\nfor (Pedido p : pedidos) {                        // n elementos\n  if (bloqueados.contains(p.cpf())) {\n    rejeitar(p);\n  }\n}",
+    "enunciado": "Considere o trecho Java apresentado. Como contains em ArrayList percorre a lista, o custo total é proporcional a n vezes m. Convertendo bloqueados em HashSet antes do laço, o custo esperado passa a ser proporcional a n mais m, já que a construção do conjunto é linear e cada consulta tem custo constante esperado.",
+    "gabarito": "C",
+    "comentario": "Certo. contains em lista é O(m), repetido n vezes: O(n·m). Com HashSet, a construção é O(m) e cada consulta é O(1) esperado: O(n + m). Com 100 mil pedidos e 100 mil bloqueados, a diferença vai de 10^10 a cerca de 2×10^5 operações.",
     "revisada": false,
     "origem": "ia"
   },
@@ -366,6 +662,25 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.2.8-04",
+    "topicoId": "3.1.2.8",
+    "textoBase": "Um sistema calcula tributos com um switch que cresce a cada novo regime fiscal. A equipe também precisa integrar um serviço legado cuja interface é incompatível com a usada pelo restante do código.",
+    "enunciado": "Para o cálculo de tributos, o padrão Strategy permite encapsular cada regra em classe própria, intercambiável, o que favorece o princípio aberto-fechado. Para o serviço legado, o padrão Adapter converte a interface existente na interface esperada pelos clientes. Para facilitar os testes unitários, recomenda-se ainda implementar as estratégias como Singletons acessados por métodos estáticos, o que permite substituí-las por dublês de teste com facilidade.",
+    "gabarito": "E",
+    "comentario": "Errado. Strategy e Adapter estão bem aplicados. O erro está no Singleton com acesso estático: ele cria estado global e acoplamento rígido, o que dificulta substituir a dependência por dublês. O que facilita os testes é a injeção de dependências, com as estratégias recebidas por construtor.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.2.8-05",
+    "topicoId": "3.1.2.8",
+    "enunciado": "No padrão Observer, um sujeito notifica observadores registrados sobre mudanças de estado, sem depender de suas classes concretas. O padrão Decorator acrescenta responsabilidades a um objeto dinamicamente, mantendo a mesma interface. O padrão Facade converte a interface de uma classe em outra interface esperada pelos clientes, permitindo que classes com interfaces incompatíveis trabalhem juntas.",
+    "gabarito": "E",
+    "comentario": "Errado. Observer e Decorator estão corretamente descritos. A definição atribuída ao Facade é a do Adapter. O Facade oferece uma interface simplificada e unificada para um subsistema complexo, reduzindo o acoplamento dos clientes com suas partes internas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.3.1-01",
     "topicoId": "3.1.3.1",
     "enunciado": "Concorrência e paralelismo não são sinônimos: um programa pode ser concorrente, alternando a execução de várias tarefas em um único núcleo de processamento, sem que haja execução paralela simultânea.",
@@ -389,6 +704,26 @@
     "enunciado": "Em JavaScript, o uso de async/await permite que, enquanto uma requisição de rede aguarda resposta, o laço de eventos continue processando outras tarefas, sem que seja necessário criar novas threads.",
     "gabarito": "C",
     "comentario": "Certo. O JavaScript executa o código da aplicação em uma única thread com laço de eventos (event loop). O await suspende a função até a Promise ser resolvida e devolve o controle ao laço, que segue tratando cliques, timers e outras respostas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.3.1-04",
+    "topicoId": "3.1.3.1",
+    "textoBase": "Uma API recebe muitas requisições que passam a maior parte do tempo aguardando respostas de serviços externos. Outra rotina, executada à noite, comprime milhares de arquivos de imagem.",
+    "enunciado": "No primeiro caso, o gargalo é de entrada e saída, e modelos assíncronos ou threads virtuais do Java permitem atender muitas requisições concorrentes com poucas threads de plataforma, sem bloqueá-las durante a espera. No segundo, a carga é limitada por CPU, e o ganho de desempenho depende de paralelismo real, ou seja, de execução simultânea em vários núcleos. Concorrência diz respeito a lidar com várias tarefas em andamento, enquanto paralelismo diz respeito a executá-las ao mesmo tempo.",
+    "gabarito": "C",
+    "comentario": "Certo. Threads virtuais (Java 21) e modelos assíncronos rendem em cargas limitadas por E/S. Em cargas limitadas por CPU, o que acelera é distribuir o trabalho entre núcleos. A distinção clássica é que concorrência é estrutura (várias tarefas em andamento) e paralelismo é execução simultânea.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.3.1-05",
+    "topicoId": "3.1.3.1",
+    "codigo": "CompletableFuture<Dados> f = CompletableFuture\n    .supplyAsync(() -> consultarReceita(cpf))      // chamada HTTP bloqueante\n    .thenCombine(\n        CompletableFuture.supplyAsync(() -> consultarCadastro(cpf)),\n        Dados::juntar);\nDados d = f.join();",
+    "enunciado": "Considere o trecho Java apresentado. As duas consultas podem executar de forma concorrente, e thenCombine junta os resultados quando ambas terminam. Sem executor explícito, supplyAsync usa o ForkJoinPool comum, dimensionado para tarefas de CPU. Para chamadas bloqueantes de entrada e saída, é recomendável fornecer executor dedicado, por exemplo baseado em threads virtuais, para não esgotar o pool comum.",
+    "gabarito": "C",
+    "comentario": "Certo. O pool comum tem cerca de um thread por núcleo, e chamadas bloqueantes o monopolizam, atrasando outras tarefas da aplicação. Executores dedicados ou Executors.newVirtualThreadPerTaskExecutor() (Java 21) são mais adequados para E/S. join() bloqueia até o resultado.",
     "revisada": false,
     "origem": "ia"
   },
@@ -421,6 +756,35 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.3.2-04",
+    "topicoId": "3.1.3.2",
+    "codigo": "class Contador {\n  private volatile int valor = 0;\n  void incrementar() { valor++; }\n  int valor() { return valor; }\n}\n// duas threads chamam incrementar() 1.000 vezes cada",
+    "enunciado": "Considere o código Java apresentado. A palavra-chave volatile assegura que as escritas em valor fiquem visíveis às demais threads e impede reordenamentos indevidos em torno dos acessos à variável. Por isso, ao término das duas threads, o valor obtido será 2.000.",
+    "gabarito": "E",
+    "comentario": "Errado. A garantia de visibilidade e ordenação do volatile está correta, mas valor++ é leitura, soma e escrita em três passos, e não é atômico. Incrementos podem se perder, e o resultado pode ser menor que 2.000. As soluções são AtomicInteger, synchronized ou um lock.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.3.2-05",
+    "topicoId": "3.1.3.2",
+    "enunciado": "Em Java, a classe AtomicInteger realiza operações como incrementAndGet de forma atômica, em geral por meio de instruções de comparação e troca (compare-and-swap), sem bloqueio explícito. O modificador synchronized garante exclusão mútua entre threads que usam o mesmo monitor e estabelece relação de precede-acontece (happens-before), assegurando a visibilidade das alterações feitas dentro do bloco.",
+    "gabarito": "C",
+    "comentario": "Certo. Classes atômicas usam CAS para operações de leitura-modificação-escrita sem lock. synchronized dá exclusão mútua e visibilidade: a saída do bloco precede a entrada seguinte no mesmo monitor, conforme o modelo de memória do Java.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.3.2-06",
+    "topicoId": "3.1.3.2",
+    "codigo": "class Conta {\n  private int saldo;\n  void depositar(int v) {\n    synchronized (new Object()) {\n      saldo += v;\n    }\n  }\n}",
+    "enunciado": "Considere a classe Java apresentada, cujo método depositar é chamado por várias threads sobre a mesma conta. O bloco synchronized garante exclusão mútua na atualização do saldo, porque cada chamada adquire o monitor do objeto indicado antes de executar a soma, o que torna o método seguro para uso concorrente.",
+    "gabarito": "E",
+    "comentario": "Errado. Cada chamada cria um objeto novo e sincroniza nele. Como as threads usam monitores diferentes, não há exclusão mútua, e atualizações podem se perder. A sincronização precisa usar o mesmo monitor compartilhado, como this ou um campo final privado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.3.3-01",
     "topicoId": "3.1.3.3",
     "enunciado": "Ocorre deadlock quando duas threads aguardam indefinidamente uma pela outra; por exemplo, a thread A detém o bloqueio X e espera Y, enquanto a thread B detém Y e espera X. Adquirir os bloqueios sempre na mesma ordem global é uma forma de preveni-lo.",
@@ -444,6 +808,26 @@
     "enunciado": "Quanto mais amplo for o trecho de código protegido por um bloqueio, melhor será o desempenho da aplicação, pois o bloqueio precisará ser adquirido menos vezes.",
     "gabarito": "E",
     "comentario": "Errado. Seções críticas amplas aumentam a contenção: as threads ficam mais tempo esperando umas pelas outras, e a aplicação se aproxima da execução serial. A boa prática é proteger apenas o estritamente necessário, sem incluir, por exemplo, chamadas de rede dentro do bloqueio.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.3.3-04",
+    "topicoId": "3.1.3.3",
+    "textoBase": "A thread T1 obtém o bloqueio da conta A e aguarda o da conta B; a thread T2 obtém o bloqueio de B e aguarda o de A, em uma transferência no sentido inverso.",
+    "enunciado": "A situação configura impasse (deadlock), que exige a presença simultânea de exclusão mútua, posse e espera, ausência de preempção e espera circular. Impor uma ordem global de aquisição dos bloqueios, como bloquear primeiro a conta de menor identificador, elimina a espera circular. O uso de tryLock com tempo limite é outra mitigação, embora possa gerar novas tentativas e, se mal implementado, livelock.",
+    "gabarito": "C",
+    "comentario": "Certo. São as quatro condições de Coffman. A ordenação global de aquisição quebra a espera circular. O tryLock com tempo limite quebra a posse e espera, mas, se as threads repetirem em sincronia, podem ficar em livelock, o que se evita com espera aleatória.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.3.3-05",
+    "topicoId": "3.1.3.3",
+    "codigo": "ConcurrentHashMap<String, Integer> contagem = new ConcurrentHashMap<>();\n\n// executado por várias threads\nvoid registrar(String orgao) {\n  if (!contagem.containsKey(orgao)) {\n    contagem.put(orgao, 0);\n  }\n  contagem.put(orgao, contagem.get(orgao) + 1);\n}",
+    "enunciado": "Considere o código Java apresentado. Embora cada operação de ConcurrentHashMap seja segura para uso concorrente, a sequência de verificar, ler e gravar não é atômica, e incrementos podem se perder entre threads. A substituição por contagem.merge(orgao, 1, Integer::sum) torna a atualização atômica. ConcurrentHashMap não admite chaves nem valores nulos.",
+    "gabarito": "C",
+    "comentario": "Certo. Operações compostas em coleções concorrentes continuam sujeitas a condições de corrida. merge, compute e computeIfAbsent executam a atualização de forma atômica por chave. A proibição de nulos evita ambiguidade em get, que retorna null quando a chave não existe.",
     "revisada": false,
     "origem": "ia"
   },
@@ -475,6 +859,36 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.3.4-04",
+    "topicoId": "3.1.3.4",
+    "textoBase": "Um sistema de agendamento roda em quatro instâncias atrás de um balanceador. O método de reserva consulta se o horário está livre e, se estiver, grava a reserva. Em picos, o mesmo horário foi reservado para duas pessoas.",
+    "enunciado": "O defeito é uma condição de corrida do tipo verificar-e-agir entre requisições concorrentes. Marcar o método como synchronized não resolve o problema, porque o bloqueio vale para uma JVM e as requisições são distribuídas entre instâncias. Soluções adequadas incluem restrição de unicidade no banco de dados sobre o horário reservado, atualização condicional atômica ou controle otimista com versão.",
+    "gabarito": "C",
+    "comentario": "Certo. Com várias instâncias, o ponto de coordenação precisa ser compartilhado, em geral o banco. Uma restrição UNIQUE faz a segunda gravação falhar; um UPDATE ... WHERE livre = true, com conferência das linhas afetadas, é atômico; a versão (@Version) detecta conflitos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.3.4-05",
+    "topicoId": "3.1.3.4",
+    "textoBase": "Dois analistas abriram ao mesmo tempo o mesmo processo de fiscalização no sistema. O primeiro salvou um parecer; o segundo, minutos depois, salvou outro parecer sobre a versão antiga que tinha na tela.",
+    "enunciado": "Sem controle de concorrência, a segunda gravação sobrescreveria a primeira, configurando atualização perdida. Com controle otimista, como o campo anotado com @Version na JPA, a segunda gravação falha com exceção de bloqueio otimista, porque a versão do registro mudou. Em APIs REST, o mesmo controle pode ser exposto com ETag e cabeçalho If-Match, retornando 412 quando a pré-condição falha.",
+    "gabarito": "C",
+    "comentario": "Certo. O bloqueio otimista detecta conflitos sem travar registros: a atualização inclui a versão lida e falha se ela mudou. O cliente pode reler e decidir. No HTTP, If-Match com ETag tem a mesma função, e 412 (Precondition Failed) sinaliza o conflito.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.3.4-06",
+    "topicoId": "3.1.3.4",
+    "textoBase": "Uma API com 200 threads de atendimento usa pool de 10 conexões com o banco. Em picos, as requisições esperam por conexão e o tempo de resposta aumenta.",
+    "enunciado": "A espera por conexão é sintoma de contenção no pool, que pode decorrer de consultas lentas ou de conexões retidas por muito tempo, por exemplo durante chamadas externas dentro de transações. O tamanho ideal do pool é igual ao número de requisições simultâneas esperadas, pois cada requisição deve dispor de conexão dedicada, e aumentá-lo até esse limite não traz riscos ao banco de dados.",
+    "gabarito": "E",
+    "comentario": "Errado. O diagnóstico de contenção e suas causas estão corretos. Pools muito grandes sobrecarregam o banco, que tem capacidade limitada de processamento simultâneo, e pioram a latência. O tamanho deve ser calibrado por medição. Também ajuda encurtar o tempo de retenção das conexões, tirando chamadas externas das transações.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.4.1-01",
     "topicoId": "3.1.4.1",
     "enunciado": "Protótipos de baixa fidelidade, como rascunhos em papel e wireframes, são úteis nas etapas iniciais do projeto por permitirem testar ideias de fluxo e de organização com baixo custo, antes de se investir em detalhes visuais.",
@@ -498,6 +912,25 @@
     "enunciado": "Entre as heurísticas de usabilidade de Nielsen, incluem-se a visibilidade do estado do sistema, a prevenção de erros e o reconhecimento em vez de memorização.",
     "gabarito": "C",
     "comentario": "Certo. São 3 das 10 heurísticas de Nielsen. As demais incluem correspondência com o mundo real, controle e liberdade do usuário, consistência e padrões, flexibilidade e eficiência, design estético e minimalista, ajuda para reconhecer e corrigir erros, e ajuda e documentação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.4.1-04",
+    "topicoId": "3.1.4.1",
+    "textoBase": "Uma equipe produziu protótipos de baixa fidelidade, em papel, de um novo portal de serviços e os testou com cinco usuários, observando-os enquanto tentavam agendar um atendimento.",
+    "enunciado": "Protótipos de baixa fidelidade permitem explorar alternativas com baixo custo e estimulam críticas ao fluxo, e não ao acabamento visual. Testes qualitativos com cerca de cinco usuários costumam revelar grande parte dos problemas de usabilidade mais frequentes, segundo Jakob Nielsen, e são suficientes para estimar com precisão estatística a taxa de sucesso na tarefa de agendamento.",
+    "gabarito": "E",
+    "comentario": "Errado. As vantagens da baixa fidelidade e a regra dos cinco usuários para achar problemas estão corretas. Estimar métricas como a taxa de sucesso com precisão estatística exige amostras bem maiores, em testes quantitativos. Cinco usuários servem para descobrir problemas, não para medir.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.4.1-05",
+    "topicoId": "3.1.4.1",
+    "enunciado": "O desenho responsivo adapta o layout a diferentes tamanhos de tela por meio de grades fluidas, unidades relativas e consultas de mídia (media queries), mantendo o mesmo conteúdo e o mesmo endereço. A abordagem mobile first parte do layout para telas pequenas e acrescenta complexidade para telas maiores. O desenho responsivo pressupõe a manutenção de versões separadas do sítio para cada tipo de dispositivo, com endereços distintos, como m.exemplo.gov.br.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas, e a terceira as contradiz. Sítios separados por dispositivo (m.) são outra abordagem, que o desenho responsivo pretende evitar: uma base de código e um endereço que se adaptam ao tamanho da tela.",
     "revisada": false,
     "origem": "ia"
   },
@@ -538,6 +971,35 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.4.2-05",
+    "topicoId": "3.1.4.2",
+    "enunciado": "As Diretrizes de Acessibilidade para Conteúdo Web (WCAG) organizam-se em quatro princípios: perceptível, operável, compreensível e robusto. No nível AA, a razão de contraste mínima entre texto normal e fundo é de 3:1, admitindo-se 4,5:1 para textos grandes. Imagens informativas devem ter texto alternativo, e as funcionalidades devem ser acessíveis por teclado.",
+    "gabarito": "E",
+    "comentario": "Errado. Os quatro princípios (POUR), o texto alternativo e a operação por teclado estão corretos. As razões de contraste estão invertidas: no nível AA, o texto normal exige 4,5:1 e o texto grande, 3:1 (critério 1.4.3).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.4.2-06",
+    "topicoId": "3.1.4.2",
+    "codigo": "<div class=\"botao\" onclick=\"enviar()\">Enviar</div>\n\n<button type=\"submit\">Enviar</button>",
+    "enunciado": "Considere os dois trechos HTML apresentados. O primeiro não recebe foco pelo teclado nem é anunciado como botão por leitores de tela, sem atributos e tratamento adicionais, o que cria barreira para pessoas que não usam mouse. O segundo usa elemento nativo, que já oferece foco, ativação por teclado e papel semântico. A primeira regra do uso de ARIA recomenda preferir elementos HTML nativos com a semântica desejada.",
+    "gabarito": "C",
+    "comentario": "Certo. Um div clicável exige tabindex, role=\"button\" e tratamento de Enter e Espaço para se aproximar de um botão. O elemento button já traz tudo isso. ARIA corrige semântica, mas não acrescenta comportamento, e o nativo é preferível.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.4.2-07",
+    "topicoId": "3.1.4.2",
+    "textoBase": "Um portal publica vídeos institucionais e exige, no cadastro, CAPTCHA baseado na identificação de imagens.",
+    "enunciado": "Para pessoas surdas, os vídeos devem oferecer legendas e, preferencialmente, janela com interpretação em Libras. A audiodescrição, que narra os elementos visuais relevantes, destina-se também a pessoas surdas, que não têm acesso ao áudio original. O CAPTCHA baseado só em imagens é barreira para pessoas cegas e deve ter alternativa acessível.",
+    "gabarito": "E",
+    "comentario": "Errado. As legendas, a Libras e a crítica ao CAPTCHA visual estão corretas. A audiodescrição destina-se a pessoas cegas ou com baixa visão: descreve em áudio o que aparece na tela. Para pessoas surdas, os recursos são legendas e Libras.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.4.3-01",
     "topicoId": "3.1.4.3",
     "enunciado": "Um design system reúne componentes de interface reutilizáveis, padrões e diretrizes de uso, promovendo consistência visual e de comportamento entre os diferentes sistemas de uma organização.",
@@ -565,6 +1027,26 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.4.3-04",
+    "topicoId": "3.1.4.3",
+    "textoBase": "Três sistemas de um órgão implementam, cada um, seu próprio componente de seleção de datas, com comportamentos distintos de teclado e de validação. Usuários que usam leitor de tela relatam dificuldade em dois deles.",
+    "enunciado": "A adoção de biblioteca de componentes compartilhada, alinhada a um sistema de design, como o Padrão Digital de Governo, reduz a duplicação, uniformiza a experiência e permite corrigir problemas de acessibilidade em um ponto, com reflexo nos diversos sistemas que usam o componente. O reaproveitamento exige versionamento e documentação, pois mudanças no componente afetam vários consumidores.",
+    "gabarito": "C",
+    "comentario": "Certo. Componentes reutilizáveis concentram o esforço de qualidade e de acessibilidade. Como o componente passa a ser dependência de vários sistemas, precisa de versionamento semântico, documentação e testes, para que uma mudança não quebre os consumidores.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.4.3-05",
+    "topicoId": "3.1.4.3",
+    "textoBase": "Uma equipe criou um componente de tabela reutilizável em Vue.js. Para atender a todos os sistemas, o componente passou a ter mais de 40 propriedades, com combinações que geram comportamentos inesperados.",
+    "enunciado": "O reaproveitamento traz ganhos quando o componente tem responsabilidade clara e interface estável. Componentes que acumulam opções para cada caso imaginável tendem a ficar difíceis de usar, testar e manter. Recursos de composição, como slots, permitem que o consumidor personalize partes do conteúdo sem que o componente precise prever cada variação por meio de propriedades.",
+    "gabarito": "C",
+    "comentario": "Certo. Excesso de props é sintoma de componente genérico demais. Slots (inclusive com escopo) delegam a renderização de partes ao consumidor e reduzem a explosão de opções. Às vezes, dividir em componentes menores é melhor que generalizar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.4.4-01",
     "topicoId": "3.1.4.4",
     "enunciado": "Em testes de usabilidade, observar um pequeno número de usuários representativos executando tarefas reais costuma revelar grande parte dos problemas mais graves da interface, o que justifica ciclos curtos e repetidos de teste.",
@@ -588,6 +1070,26 @@
     "enunciado": "Solicitar confirmação antes de ações destrutivas, desabilitar o botão de envio enquanto a requisição é processada e oferecer campos com formato predefinido são exemplos de prevenção de erros na interface.",
     "gabarito": "C",
     "comentario": "Certo. Prevenir é melhor que tratar o erro depois: a confirmação evita exclusões acidentais, o botão desabilitado evita envios duplicados e as máscaras e seletores evitam entradas inválidas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.4.4-04",
+    "topicoId": "3.1.4.4",
+    "textoBase": "Em um formulário de solicitação de benefício, usuários frequentemente digitavam o CPF com pontos e traços, o que gerava erro genérico após o envio, e excluíam o pedido sem querer ao clicar em botão próximo ao de envio.",
+    "enunciado": "São medidas de prevenção de erros aceitar o CPF com ou sem formatação, validar o campo durante o preenchimento com mensagem que indique como corrigir, afastar visualmente e pedir confirmação para a ação destrutiva de exclusão e permitir desfazê-la. A validação em tempo real no navegador, por tornar a experiência mais fluida, dispensa a repetição da validação no servidor.",
+    "gabarito": "E",
+    "comentario": "Errado. As medidas de prevenção de erros (entrada flexível, validação imediata com orientação, confirmação e desfazer) estão corretas. O erro está na última frase: a validação no cliente melhora a experiência, mas pode ser contornada, e a validação no servidor é indispensável à integridade e à segurança.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.4.4-05",
+    "topicoId": "3.1.4.4",
+    "textoBase": "Para escolher entre dois desenhos da página de solicitação de benefício, a equipe exibiu aleatoriamente a versão A para metade dos usuários e a B para a outra metade, medindo a taxa de conclusão. Também realizou sessões em que usuários executavam a tarefa falando em voz alta o que pensavam.",
+    "enunciado": "O teste A/B indica qual versão tem melhor desempenho na métrica medida, com base no comportamento de muitos usuários reais. O protocolo de pensar em voz alta revela dificuldades e raciocínios dos usuários durante a tarefa. O teste A/B, por si, explica por que os usuários preferem uma versão, dispensando métodos qualitativos.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. O teste A/B mostra o que acontece (qual versão converte mais), mas não por quê. Métodos qualitativos, como o pensar em voz alta, explicam as causas. Os dois se complementam.",
     "revisada": false,
     "origem": "ia"
   },
@@ -639,6 +1141,45 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.4.5-06",
+    "topicoId": "3.1.4.5",
+    "codigo": "<script setup>\nimport { ref, computed } from 'vue'\nconst props = defineProps({ itens: Array })\nconst emit = defineEmits(['selecionar'])\nconst filtro = ref('')\nconst visiveis = computed(() =>\n  props.itens.filter(i => i.nome.includes(filtro.value)))\nfunction escolher(item) { emit('selecionar', item) }\n</script>\n\n<template>\n  <input v-model=\"filtro\">\n  <ul>\n    <li v-for=\"i in visiveis\" :key=\"i.id\" @click=\"escolher(i)\">{{ i.nome }}</li>\n  </ul>\n</template>",
+    "enunciado": "Considere o componente Vue.js 3 apresentado. A propriedade visiveis é reavaliada a cada acesso, como um método, pois propriedades computadas não armazenam resultado em cache. O componente comunica a seleção ao componente pai por meio de evento, em vez de alterar a propriedade recebida, o que respeita o fluxo de dados unidirecional. O atributo key no v-for ajuda o Vue a identificar cada item ao atualizar a lista.",
+    "gabarito": "E",
+    "comentario": "Errado. A emissão de evento (props descem, eventos sobem) e o papel do key estão corretos. O erro está no computed: propriedades computadas ficam em cache e só são reavaliadas quando suas dependências reativas (filtro e props.itens) mudam. Quem recalcula a cada chamada é o método.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.4.5-07",
+    "topicoId": "3.1.4.5",
+    "codigo": "<!-- Pai -->\n<CampoValor v-model=\"valor\" />\n\n<!-- CampoValor.vue -->\n<script setup>\nconst props = defineProps(['modelValue'])\nconst emit = defineEmits(['update:modelValue'])\n</script>\n<template>\n  <input :value=\"props.modelValue\"\n         @input=\"emit('update:modelValue', $event.target.value)\">\n</template>",
+    "enunciado": "Considere os trechos de Vue.js 3 apresentados. No componente, v-model equivale a passar a propriedade modelValue e escutar o evento update:modelValue. O filho não altera a propriedade recebida; emite o novo valor, e o pai atualiza a variável valor, o que mantém o fluxo de dados unidirecional.",
+    "gabarito": "C",
+    "comentario": "Certo. No Vue 3, v-model em componente é açúcar sintático para :modelValue e @update:modelValue. Props são somente leitura no filho; a comunicação para cima é por eventos. Desde o Vue 3.4, defineModel() simplifica esse padrão.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.4.5-08",
+    "topicoId": "3.1.4.5",
+    "codigo": "import { reactive, toRefs } from 'vue'\nconst estado = reactive({ total: 0 })\nlet { total } = estado\nconst refs = toRefs(estado)\nestado.total++",
+    "enunciado": "Considere o trecho de Vue.js 3 apresentado. Após a última instrução, a variável total continua valendo 0, pois a desestruturação copia o valor primitivo e perde a ligação reativa com o objeto. Já refs.total.value passa a valer 1, porque toRefs cria refs ligadas às propriedades do objeto reativo.",
+    "gabarito": "C",
+    "comentario": "Certo. Desestruturar um reactive gera variáveis comuns, desligadas da reatividade. toRefs converte cada propriedade em ref conectada ao original, preservando a reatividade, o que é útil ao retornar estado de composables.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.4.5-09",
+    "topicoId": "3.1.4.5",
+    "enunciado": "No Vue.js, a diretiva v-if renderiza o elemento condicionalmente, criando-o ou destruindo-o conforme a condição, enquanto v-show alterna sua visibilidade. Assim, v-show remove o elemento do DOM quando a condição é falsa, o que o torna preferível a v-if quando a condição muda com frequência, por evitar o custo de manter o elemento oculto.",
+    "gabarito": "E",
+    "comentario": "Errado. O comportamento de v-if está correto. v-show mantém o elemento no DOM e só alterna o CSS display. Por isso tem custo inicial maior e troca barata, e é preferível quando a condição muda com frequência. v-if é melhor quando a condição raramente muda.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.5.1-01",
     "topicoId": "3.1.5.1",
     "enunciado": "Débito técnico é a metáfora para o custo futuro de retrabalho decorrente de escolhas que priorizam a entrega rápida em detrimento da qualidade interna; assim como os juros de uma dívida, esse custo tende a crescer enquanto não é pago por meio de refatoração.",
@@ -662,6 +1203,26 @@
     "enunciado": "Em sistemas com alto acoplamento, uma alteração em um módulo tende a ficar restrita a ele, o que reduz o custo de manutenção.",
     "gabarito": "E",
     "comentario": "Errado. Com alto acoplamento, os módulos dependem de detalhes uns dos outros, e uma alteração se propaga em cascata (efeito dominó). É o baixo acoplamento que confina as mudanças e reduz o custo de manutenção.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.5.1-04",
+    "topicoId": "3.1.5.1",
+    "textoBase": "Para cumprir prazo legal, a equipe decidiu conscientemente duplicar a regra de cálculo de benefício em dois módulos, registrou a decisão e planejou a unificação para o trimestre seguinte. Em outro sistema, a mesma duplicação ocorreu por desconhecimento da equipe sobre o código existente.",
+    "enunciado": "Na classificação de Martin Fowler, o primeiro caso é débito técnico deliberado e prudente, assumido com consciência do custo e com plano de quitação. O segundo é débito inadvertido, decorrente de falta de conhecimento do sistema. Em ambos, a duplicação aumenta o acoplamento lógico entre módulos, pois uma mudança na regra exigirá alteração coordenada em mais de um ponto, com risco de inconsistência.",
+    "gabarito": "C",
+    "comentario": "Certo. O quadrante de Fowler cruza deliberado ou inadvertido com prudente ou imprudente. Registrar a decisão e planejar o pagamento caracteriza a prudência. Regras duplicadas criam acoplamento lógico: mudar em um lugar e esquecer o outro gera comportamentos divergentes.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.5.1-05",
+    "topicoId": "3.1.5.1",
+    "textoBase": "Uma equipe decidiu trocar o mecanismo de filas do sistema. Dois anos depois, novos integrantes não sabiam por que a troca fora feita, nem quais alternativas haviam sido descartadas, e cogitaram voltar à solução anterior.",
+    "enunciado": "Registros de decisão arquitetural (ADR) documentam o contexto, a decisão tomada, as alternativas consideradas e as consequências esperadas. Esse tipo de documentação, curta e versionada com o código, preserva o conhecimento sobre o porquê das escolhas e reduz o risco de decisões repetidas ou revertidas sem fundamento, o que contribui para controlar o débito técnico.",
+    "gabarito": "C",
+    "comentario": "Certo. ADRs são documentos curtos e imutáveis (novas decisões substituem as antigas) que registram o raciocínio, não só o resultado. Evitam a perda de conhecimento com a rotatividade e permitem rever decisões quando o contexto mudar.",
     "revisada": false,
     "origem": "ia"
   },
@@ -693,6 +1254,35 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.5.2-04",
+    "topicoId": "3.1.5.2",
+    "textoBase": "Um sistema legado de 20 anos, sem testes automatizados, precisa ser modernizado sem interromper o atendimento.",
+    "enunciado": "Antes de refatorar, é recomendável criar testes de caracterização, que registram o comportamento atual do sistema, inclusive eventuais defeitos de que outros sistemas dependam. O padrão strangler fig propõe reescrever o sistema por completo em paralelo e substituí-lo de uma só vez quando a nova versão estiver pronta, o que reduz o risco em relação à evolução incremental.",
+    "gabarito": "E",
+    "comentario": "Errado. Os testes de caracterização (Michael Feathers) estão corretamente descritos. O strangler fig é o oposto do que se afirma: a nova solução substitui o legado aos poucos, funcionalidade por funcionalidade, em geral com uma fachada que encaminha as chamadas. Isso evita a troca de uma vez (big bang), que é a opção mais arriscada.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.5.2-05",
+    "topicoId": "3.1.5.2",
+    "textoBase": "Um novo sistema de gestão de convênios precisa consultar dados de um sistema legado, cujo modelo usa códigos e conceitos diferentes, como 'situação 7' para convênio em prestação de contas.",
+    "enunciado": "Uma camada anticorrupção, no sentido do Domain-Driven Design, traduz os conceitos e formatos do legado para o modelo do novo sistema, impedindo que as particularidades do legado se espalhem pelo novo código. Essa camada também facilita substituir o legado no futuro, pois concentra a dependência em um ponto.",
+    "gabarito": "C",
+    "comentario": "Certo. A camada anticorrupção isola o modelo novo das convenções do legado, traduzindo nas duas direções. É comum em migrações incrementais (strangler fig) e reduz o acoplamento com sistemas que serão aposentados.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.5.2-06",
+    "topicoId": "3.1.5.2",
+    "enunciado": "Na modernização de sistemas legados sem testes, os testes de caracterização registram o comportamento esperado pelos usuários conforme os requisitos originais, corrigindo os defeitos existentes no momento em que são escritos. Com eles, a equipe pode refatorar com segurança, já que as divergências em relação aos requisitos serão apontadas.",
+    "gabarito": "E",
+    "comentario": "Errado. Os testes de caracterização registram o comportamento atual do sistema, inclusive defeitos, sem julgar se está certo. Servem como rede de segurança para refatorar sem mudar o comportamento. Corrigir defeitos é decisão separada e consciente, porque outros sistemas podem depender do comportamento atual.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.5.3-01",
     "topicoId": "3.1.5.3",
     "enunciado": "No versionamento semântico (MAJOR.MINOR.PATCH), o incremento do número MAJOR indica a introdução de mudanças incompatíveis com as versões anteriores da interface pública.",
@@ -720,6 +1310,25 @@
     "origem": "ia"
   },
   {
+    "id": "3.1.5.3-04",
+    "topicoId": "3.1.5.3",
+    "textoBase": "Dois órgãos trocam dados de beneficiários por API. Ambos usam JSON, mas, em um deles, o campo situacao = 'A' significa ativo; no outro, aprovado.",
+    "enunciado": "O caso evidencia que a interoperabilidade sintática, garantida pelo uso comum de JSON, não assegura a interoperabilidade semântica, que exige significado compartilhado dos dados. Vocabulários controlados, dicionários de dados e contratos de interface documentados reduzem esse risco. Mudanças no contrato devem preservar a compatibilidade retroativa ou ser versionadas, para não quebrar consumidores existentes.",
+    "gabarito": "C",
+    "comentario": "Certo. Formato comum resolve a sintaxe; o significado depende de acordo semântico (vocabulários, catálogos de dados, padrões como os da e-PING). Contratos versionados e compatíveis com versões anteriores protegem os integradores.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.5.3-05",
+    "topicoId": "3.1.5.3",
+    "enunciado": "Em integrações, a compatibilidade retroativa (backward compatibility) é a capacidade de uma versão nova de um serviço continuar atendendo clientes construídos para a versão anterior. A compatibilidade progressiva (forward compatibility) é a capacidade de a versão nova do serviço rejeitar requisições de clientes antigos, forçando sua atualização. O padrão do leitor tolerante, que ignora campos desconhecidos, favorece a compatibilidade entre versões.",
+    "gabarito": "E",
+    "comentario": "Errado. A definição de compatibilidade retroativa e o leitor tolerante estão corretos. A compatibilidade progressiva é a capacidade de um componente antigo lidar com dados ou mensagens produzidos por versões mais novas, em geral ignorando o que não conhece. Rejeitar clientes antigos é quebra de compatibilidade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.1.5.4-01",
     "topicoId": "3.1.5.4",
     "enunciado": "Implantações graduais, como o canary release, expõem a nova versão inicialmente a uma pequena parcela dos usuários, o que limita o impacto de eventuais falhas e permite reverter a mudança antes que ela atinja todos.",
@@ -743,6 +1352,26 @@
     "enunciado": "Na degradação graciosa (graceful degradation), diante da falha de um componente não essencial, o sistema continua oferecendo suas funções principais, ainda que com recursos reduzidos.",
     "gabarito": "C",
     "comentario": "Certo. Exemplo: se o serviço de recomendações cai, a loja continua vendendo e apenas omite a seção \"você também pode gostar\". Isso exige identificar o que é essencial e isolar as dependências (timeouts, fallbacks).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.5.4-04",
+    "topicoId": "3.1.5.4",
+    "textoBase": "Uma equipe alterou o formato de data retornado por biblioteca compartilhada. A mudança passou nos testes do próprio sistema, mas interrompeu a emissão de certidões em outros três sistemas que usavam a biblioteca.",
+    "enunciado": "O incidente mostra a importância de avaliar o impacto das mudanças sobre os dependentes. Medidas como inventário de consumidores, testes de contrato, versionamento semântico, com incremento da versão maior em mudanças incompatíveis, e implantação gradual reduzem a chance de que falhas desse tipo comprometam a continuidade dos serviços.",
+    "gabarito": "C",
+    "comentario": "Certo. Mudanças em componentes compartilhados têm raio de impacto amplo. Testes de contrato detectam quebras para os consumidores. No versionamento semântico, mudança incompatível incrementa a versão MAJOR. Implantação gradual limita o dano.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.1.5.4-05",
+    "topicoId": "3.1.5.4",
+    "textoBase": "Uma alteração no cálculo de juros de um sistema de parcelamento foi implantada sem avaliar os relatórios gerenciais e a integração com o sistema contábil, que usavam o mesmo campo. Os relatórios passaram a apresentar valores divergentes.",
+    "enunciado": "A análise de impacto deve identificar os componentes, integrações, relatórios e usuários afetados pela mudança, e planos de reversão devem ser definidos antes da implantação. Mudanças de maior risco podem ser liberadas gradualmente ou protegidas por chaves de funcionalidade. A análise de impacto pode limitar-se ao código alterado, já que dependências externas são responsabilidade de seus mantenedores.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas, e a terceira as contradiz. O caso mostra que o impacto aparece nos consumidores do dado alterado. Quem muda um contrato ou um dado compartilhado deve identificar e avisar os dependentes, com apoio de inventário de integrações e testes de contrato.",
     "revisada": false,
     "origem": "ia"
   }

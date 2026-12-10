@@ -36,6 +36,35 @@
     "origem": "ia"
   },
   {
+    "id": "1.2.1.1-05",
+    "topicoId": "1.2.1.1",
+    "textoBase": "Uma pesquisa acompanhou filhos de trabalhadores rurais com baixa escolaridade. Mesmo entre os que concluíram o ensino superior, a renda média permaneceu inferior à de egressos do mesmo curso oriundos de famílias de profissionais liberais, diferença atribuída a redes de contatos e à familiaridade com códigos culturais valorizados no mercado.",
+    "enunciado": "Os achados dialogam com a noção de capital social, entendida por Pierre Bourdieu como o conjunto de recursos ligados à posse de uma rede durável de relações, e com a de capital cultural. Segundo essa perspectiva, a escolarização formal, embora relevante para a mobilidade, não neutraliza a transmissão intergeracional de vantagens, que opera também por meios não econômicos.",
+    "gabarito": "C",
+    "comentario": "Certo. Para Bourdieu, a reprodução das desigualdades combina capital econômico, cultural e social. O diploma é capital cultural institucionalizado, mas redes de relações e o domínio de códigos de classe continuam diferenciando os retornos, o que explica a mobilidade social incompleta.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.1.1-06",
+    "topicoId": "1.2.1.1",
+    "enunciado": "Émile Durkheim definiu fato social como as maneiras de agir, pensar e sentir exteriores ao indivíduo e dotadas de poder coercitivo, caracterizadas pela exterioridade, pela coercitividade e pela generalidade. Max Weber, por sua vez, adotou a mesma perspectiva, ao propor que a sociologia estude os fatos sociais como coisas, desconsiderando o sentido que os indivíduos atribuem às suas ações.",
+    "gabarito": "E",
+    "comentario": "Errado. A definição de fato social de Durkheim está correta, e tratar os fatos sociais como coisas também é preceito dele. Weber propôs uma sociologia compreensiva, centrada na ação social, ou seja, na ação orientada pelo sentido que o agente lhe atribui e pela conduta dos outros.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.1.1-07",
+    "topicoId": "1.2.1.1",
+    "textoBase": "Um programa de formação de novos servidores combina curso teórico com acompanhamento por servidores experientes, que transmitem não só procedimentos, mas também valores e formas de agir da instituição.",
+    "enunciado": "Na perspectiva de Peter Berger e Thomas Luckmann, a socialização primária ocorre na infância, em geral na família, e constitui o primeiro mundo do indivíduo. A socialização secundária, que inclui a interiorização de submundos institucionais, como os papéis profissionais, ocorre em etapas posteriores da vida. O programa descrito atua sobre a socialização secundária dos novos servidores.",
+    "gabarito": "C",
+    "comentario": "Certo. Em A construção social da realidade, Berger e Luckmann distinguem a socialização primária (o mundo básico, na infância) da secundária (submundos institucionais, como profissões e organizações). A formação de servidores com mentoria transmite papéis, valores e práticas da instituição.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.2.2.1-01",
     "topicoId": "1.2.2.1",
     "enunciado": "Na análise de José Murilo de Carvalho, a construção da cidadania no Brasil seguiu sequência diferente da descrita por T. H. Marshall para a Inglaterra, com a precedência dos direitos sociais, ampliados em período de restrição dos direitos políticos e civis.",
@@ -68,6 +97,33 @@
     "enunciado": "Mecanismos de exclusão institucional ocorrem apenas quando há normas que proíbem expressamente o acesso de determinados grupos a direitos.",
     "gabarito": "E",
     "comentario": "Errado. A exclusão ocorre também por barreiras indiretas: exigências documentais difíceis de cumprir, horários de atendimento incompatíveis, linguagem inacessível, distância dos postos, canais exclusivamente digitais. A regra é igual para todos, mas o acesso efetivo é desigual.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2.1-05",
+    "topicoId": "1.2.2.1",
+    "enunciado": "José Murilo de Carvalho sustenta que, no Brasil, a sequência dos direitos de cidadania descrita por T. H. Marshall para a Inglaterra foi invertida. Aqui, os direitos políticos foram implantados com destaque durante o regime autoritário de Vargas, os direitos sociais expandiram-se de forma irregular, e os direitos civis, base da sequência inglesa, permaneceram os mais frágeis para a maioria da população.",
+    "gabarito": "E",
+    "comentario": "Errado. Foram os direitos sociais, e não os políticos, que ganharam destaque no regime de Vargas (legislação trabalhista e previdenciária), num período de restrição dos direitos políticos. Em Cidadania no Brasil: o longo caminho, Carvalho mostra que, enquanto na Inglaterra a ordem foi civis, políticos e sociais, no Brasil os sociais vieram primeiro, concedidos por um Estado autoritário. Isso favoreceu uma cidadania dependente do Estado (estadania), com direitos civis frágeis.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2.1-06",
+    "topicoId": "1.2.2.1",
+    "enunciado": "Em Raízes do Brasil, Sérgio Buarque de Holanda formula a noção de homem cordial, expressão que designa a polidez, a civilidade e o apreço pelas formas e ritos sociais. Segundo o autor, essa disposição favoreceria a separação entre o público e o privado, por estimular o respeito a regras impessoais.",
+    "gabarito": "E",
+    "comentario": "Errado. Cordial vem de coração: o homem cordial age guiado pela emotividade e pelas relações pessoais, com aversão ao formalismo e às regras impessoais. Por isso, Sérgio Buarque vê nele um obstáculo à separação entre público e privado e à formação de um Estado burocrático moderno.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2.1-07",
+    "topicoId": "1.2.2.1",
+    "enunciado": "A Lei de Terras de 1850 estabeleceu que as terras devolutas só poderiam ser adquiridas por compra, o que dificultou o acesso à terra por ex-escravizados e imigrantes pobres. A abolição, em 1888, não foi acompanhada de políticas de integração da população liberta, como acesso à terra e à educação. Raymundo Faoro, em Os donos do poder, descreve o estamento burocrático como camada que se apropria do Estado, traço do patrimonialismo.",
+    "gabarito": "C",
+    "comentario": "Certo. A Lei nº 601/1850 restringiu o acesso à terra à compra; a abolição sem políticas de integração consolidou desigualdades raciais duradouras; e Faoro interpreta a formação brasileira pelo patrimonialismo e pelo estamento burocrático, herdados da tradição portuguesa.",
     "revisada": false,
     "origem": "ia"
   },
@@ -108,6 +164,36 @@
     "origem": "ia"
   },
   {
+    "id": "1.2.3.1-05",
+    "topicoId": "1.2.3.1",
+    "textoBase": "Projeções indicam que a razão de dependência de idosos no Brasil crescerá de forma acelerada nas próximas décadas, com redução da população em idade ativa e aumento da demanda por cuidados de longa duração, hoje providos majoritariamente por mulheres da família, sem remuneração.",
+    "enunciado": "O quadro decorre da transição demográfica, marcada pela queda da fecundidade e da mortalidade. O período anterior, em que a proporção de pessoas em idade ativa superava a de dependentes, foi denominado bônus demográfico. O envelhecimento acelerado converte a organização do cuidado em problema público, com implicações para a previdência, para a saúde e para a desigualdade de gênero.",
+    "gabarito": "C",
+    "comentario": "Certo. A transição demográfica brasileira foi rápida: a queda da fecundidade gerou uma janela de bônus demográfico, que está se fechando. Com o envelhecimento, cresce a demanda por cuidado, provido sobretudo por mulheres sem remuneração. Por isso o tema entrou na agenda pública, como mostra a Política Nacional de Cuidados (Lei nº 15.069/2024).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3.1-06",
+    "topicoId": "1.2.3.1",
+    "textoBase": "Em um trimestre, a taxa de desocupação calculada pelo IBGE caiu. No mesmo período, cresceu o número de pessoas que gostariam de trabalhar, mas não procuraram emprego por acreditarem que não encontrariam.",
+    "enunciado": "A queda da desocupação não indica, por si, melhora do mercado de trabalho, pois pode refletir a saída de pessoas da força de trabalho. As pessoas descritas no texto, chamadas desalentadas, estão incluídas no numerador da taxa de desocupação, de modo que o aumento do desalento contribui para elevar essa taxa.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira afirmação está correta. Mas os desalentados não estão na força de trabalho e não entram na taxa de desocupação, que considera quem procurou trabalho. Eles aparecem nos indicadores de subutilização. Por isso, o aumento do desalento pode fazer a desocupação cair sem melhora real.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3.1-07",
+    "topicoId": "1.2.3.1",
+    "textoBase": "Uma região metropolitana concentra empregos formais no centro, enquanto a população de baixa renda reside em periferias distantes, com deslocamentos diários superiores a duas horas e menor oferta de serviços públicos.",
+    "enunciado": "O quadro caracteriza segregação socioespacial, em que a distribuição desigual da população no território reproduz e reforça desigualdades de renda e de acesso a oportunidades. Políticas de habitação e de mobilidade que considerem a localização dos empregos e dos serviços são instrumentos para enfrentar o problema, que envolve a coordenação entre municípios da região metropolitana.",
+    "gabarito": "C",
+    "comentario": "Certo. A periferização da pobreza aumenta o tempo e o custo de deslocamento e reduz o acesso a empregos e serviços. Como as regiões metropolitanas envolvem vários municípios, o enfrentamento exige governança interfederativa (Estatuto da Metrópole, Lei nº 13.089/2015).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.2.4.1-01",
     "topicoId": "1.2.4.1",
     "enunciado": "Interseccionalidade, conceito associado a Kimberlé Crenshaw, refere-se à forma como diferentes marcadores sociais, como raça, gênero e classe, se combinam e produzem experiências específicas de discriminação, que não se reduzem à soma de cada um isoladamente.",
@@ -140,6 +226,34 @@
     "enunciado": "A oferta de serviços públicos exclusivamente em canais digitais garante igualdade de acesso, já que elimina a necessidade de deslocamento até os postos de atendimento.",
     "gabarito": "E",
     "comentario": "Errado. A digitalização exclusiva cria barreiras para quem não tem conexão ou aparelho adequado, tem baixo letramento digital, é idoso ou tem deficiência sem tecnologia assistiva. Canais digitais devem ser acessíveis e conviver com alternativas presenciais ou telefônicas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4.1-05",
+    "topicoId": "1.2.4.1",
+    "textoBase": "Em uma seleção para estágio, os candidatos tiveram desempenho equivalente nas provas. Na entrevista, a comissão atribuiu notas menores a mulheres negras, com a justificativa genérica de ausência de perfil adequado. Homens negros e mulheres brancas não tiveram redução de nota significativa.",
+    "enunciado": "A situação ilustra a noção de interseccionalidade, formulada por Kimberlé Crenshaw, segundo a qual a discriminação vivida por mulheres negras não se explica pela mera soma das discriminações de raça e de gênero, consideradas isoladamente. O critério vago de perfil adequado, por depender de juízo subjetivo, é espaço propício à manifestação de vieses, e sua substituição por critérios explícitos e registrados reduz esse risco.",
+    "gabarito": "C",
+    "comentario": "Certo. Crenshaw usou a interseccionalidade para mostrar que análises separadas de raça e de gênero deixam invisível a discriminação específica sofrida por mulheres negras. Critérios subjetivos e não registrados favorecem vieses; critérios explícitos, rubricas e registro das justificativas são medidas usuais de mitigação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4.1-06",
+    "topicoId": "1.2.4.1",
+    "enunciado": "Segundo a Lei Brasileira de Inclusão, considera-se pessoa com deficiência aquela que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas. A avaliação da deficiência, quando necessária, será biopsicossocial, realizada por equipe multiprofissional e interdisciplinar.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 2º, caput e § 1º, da Lei nº 13.146/2015, que adota o modelo social da deficiência: a deficiência resulta da interação entre o impedimento e as barreiras (urbanísticas, arquitetônicas, comunicacionais, tecnológicas, atitudinais), e não só da condição individual.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4.1-07",
+    "topicoId": "1.2.4.1",
+    "enunciado": "A Constituição Federal reconhece aos índios os direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las, protegê-las e fazer respeitar os seus bens. Essas terras são inalienáveis e indisponíveis, e os direitos sobre elas, imprescritíveis. Por serem de propriedade dos povos indígenas, cabe a estes o domínio pleno do solo e do subsolo, inclusive das riquezas minerais.",
+    "gabarito": "E",
+    "comentario": "Errado. O art. 231 da CF garante os direitos originários e a inalienabilidade, indisponibilidade e imprescritibilidade. Mas as terras tradicionalmente ocupadas são bens da União (art. 20, XI), com posse permanente e usufruto exclusivo das riquezas do solo, rios e lagos pelos indígenas. A mineração depende de autorização do Congresso (art. 231, § 3º).",
     "revisada": false,
     "origem": "ia"
   },
@@ -185,6 +299,35 @@
     "enunciado": "A vulnerabilidade a eventos climáticos extremos, como enchentes e secas, tende a ser maior entre populações de baixa renda, que frequentemente ocupam áreas de risco e dispõem de menos recursos para recuperação.",
     "gabarito": "C",
     "comentario": "Certo. A exposição ao risco e a capacidade de resposta são desiguais. Por isso adaptação climática também é política social: habitação, drenagem, alertas e proteção de renda após desastres.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.5.1-06",
+    "topicoId": "1.2.5.1",
+    "textoBase": "Entre dois anos, a renda média da população de um estado cresceu 6%, enquanto o índice de Gini passou de 0,52 para 0,56 e a proporção de pessoas abaixo da linha de pobreza permaneceu estável.",
+    "enunciado": "Os dados indicam que o crescimento da renda média foi acompanhado de piora na distribuição, já que o aumento do índice de Gini, que varia entre 0 e 1, sinaliza maior concentração. Esse padrão é compatível com ganhos concentrados nos estratos superiores, o que explica que o crescimento da média não tenha reduzido a pobreza.",
+    "gabarito": "C",
+    "comentario": "Certo. No Gini, 0 é a igualdade perfeita e 1 a concentração máxima, então passar de 0,52 para 0,56 é piora. Quando a média cresce e a desigualdade aumenta, os ganhos tendem a se concentrar no topo, e a pobreza pode não cair. Por isso a média não basta para avaliar o bem-estar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.5.1-07",
+    "topicoId": "1.2.5.1",
+    "enunciado": "O marco legal do saneamento básico, atualizado em 2020, estabeleceu metas de universalização a serem atingidas até 31 de dezembro de 2033: atendimento de 99% da população com água potável e de 90% com coleta e tratamento de esgotos. Os contratos de prestação dos serviços devem conter essas metas, além de metas de redução de perdas e de melhoria dos processos de tratamento.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 11-B da Lei nº 11.445/2007, incluído pela Lei nº 14.026/2020. O saneamento é tratado como problema público de saúde, desigualdade e meio ambiente, com o déficit concentrado em áreas rurais, periferias e regiões Norte e Nordeste.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.5.1-08",
+    "topicoId": "1.2.5.1",
+    "textoBase": "Uma idosa de 67 anos, que nunca contribuiu para a previdência e vive com renda familiar per capita inferior a um quarto do salário mínimo, buscou orientação sobre proteção social.",
+    "enunciado": "A idosa pode ter direito ao Benefício de Prestação Continuada, previsto na Lei Orgânica da Assistência Social, que garante um salário mínimo mensal à pessoa com deficiência e ao idoso com 65 anos ou mais que comprovem não possuir meios de prover a própria manutenção nem de tê-la provida pela família. A concessão do benefício pressupõe, contudo, contribuição prévia mínima de quinze anos ao regime geral.",
+    "gabarito": "E",
+    "comentario": "Errado. O BPC (art. 20 da Lei nº 8.742/1993) é benefício assistencial e não contributivo: independe de contribuição. O restante está correto: um salário mínimo, idoso a partir de 65 anos ou pessoa com deficiência, critério de renda de 1/4 do salário mínimo per capita, com possibilidade de outros elementos de vulnerabilidade.",
     "revisada": false,
     "origem": "ia"
   }

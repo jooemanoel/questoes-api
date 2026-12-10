@@ -36,6 +36,35 @@
     "origem": "ia"
   },
   {
+    "id": "2.2.1.1-05",
+    "topicoId": "2.2.1.1",
+    "textoBase": "Um cidadão pediu a um ministério cópia de contratos de publicidade. O pedido foi indeferido no 15º dia, com a justificativa de que o requerente não informou para que usaria as informações e de que a demanda exigiria trabalho adicional de consolidação.",
+    "enunciado": "Nos termos da Lei nº 12.527/2011, são vedadas exigências relativas aos motivos determinantes da solicitação de informações de interesse público, razão pela qual o primeiro fundamento é ilegítimo. Quanto ao segundo, o regulamento federal admite o indeferimento de pedidos que exijam trabalhos adicionais de análise, interpretação ou consolidação de dados, desde que o órgão indique, caso tenha conhecimento, o local onde se encontram as informações.",
+    "gabarito": "C",
+    "comentario": "Certo. A vedação de exigir motivos está no art. 10, § 3º, da LAI. O Decreto nº 7.724/2012 (art. 13, III, e parágrafo único) permite negar pedidos que exijam trabalho adicional de análise, interpretação ou consolidação, com indicação do local ou da fonte da informação, quando o órgão a conhecer. Cópia de contratos existentes, porém, dificilmente se enquadra nessa hipótese.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.1.1-06",
+    "topicoId": "2.2.1.1",
+    "textoBase": "Um cidadão pediu a uma autarquia federal cópia integral de 300 páginas de processos de fiscalização. No 18º dia, o órgão informou que precisaria de mais prazo e cobrou o custo das cópias impressas.",
+    "enunciado": "Segundo a Lei nº 12.527/2011, não sendo possível conceder o acesso imediato, o órgão deve fazê-lo em prazo não superior a vinte dias, prorrogável por mais vinte, mediante justificativa expressa, da qual será cientificado o requerente. O serviço de busca e fornecimento da informação é gratuito, mas pode ser cobrado o custo dos materiais de reprodução, salvo para quem declarar não ter condições de pagá-lo sem prejuízo do sustento próprio ou da família.",
+    "gabarito": "E",
+    "comentario": "Errado. A prorrogação prevista no art. 11, § 2º, da LAI é de dez dias, e não de vinte. As regras sobre gratuidade e custo de reprodução estão corretas (art. 12, caput e parágrafo único).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.1.1-07",
+    "topicoId": "2.2.1.1",
+    "enunciado": "Conforme a Lei de Acesso à Informação, é dever dos órgãos e entidades públicas promover, sem necessidade de requerimento, a divulgação de informações de interesse coletivo ou geral por eles produzidas ou custodiadas, sendo obrigatória a divulgação em sítios oficiais na internet. Os municípios com população de até dez mil habitantes ficam dispensados dessa divulgação obrigatória na internet, mantida a obrigatoriedade de divulgação, em tempo real, de informações relativas à execução orçamentária e financeira.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 8º, caput e §§ 2º e 4º, da LAI. Mesmo dispensados da divulgação ampla na internet, os pequenos municípios devem divulgar em tempo real a execução orçamentária e financeira, por força da LRF (art. 48-A da LC nº 101/2000).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.2.1.2-01",
     "topicoId": "2.2.1.2",
     "enunciado": "Segundo a Lei nº 12.527/2011, as informações classificadas nos graus ultrassecreto, secreto e reservado têm prazos máximos de restrição de acesso de 25, 15 e 5 anos, respectivamente.",
@@ -72,6 +101,36 @@
     "origem": "ia"
   },
   {
+    "id": "2.2.1.2-05",
+    "topicoId": "2.2.1.2",
+    "textoBase": "Um servidor recebeu pedido de acesso a três documentos: (I) relatório de inteligência classificado como secreto; (II) declaração de imposto de renda de um dirigente, em posse do órgão; (III) parecer jurídico preparatório de decisão já publicada.",
+    "enunciado": "O documento I está sob restrição por classificação, cujo prazo máximo para o grau secreto é de 25 anos; o II está protegido por sigilo previsto em legislação específica e contém informações pessoais; e o III, por ser documento preparatório de decisão já editada, tem o acesso assegurado, nos termos da Lei de Acesso à Informação.",
+    "gabarito": "E",
+    "comentario": "Errado. O prazo de 25 anos é o do grau ultrassecreto; o do secreto é de 15 anos. A LAI fixa prazos máximos de 25, 15 e 5 anos para os graus ultrassecreto, secreto e reservado (art. 24, § 1º). O sigilo fiscal tem base em lei específica (CTN, art. 198), ressalvado pela LAI (art. 22). O acesso a documento preparatório é assegurado com a edição do ato decisório (art. 7º, § 3º).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.1.2-06",
+    "topicoId": "2.2.1.2",
+    "textoBase": "Um pesquisador pediu acesso a prontuários funcionais de servidores de um órgão, com informações sobre afastamentos por doença, para estudo estatístico sobre saúde no trabalho.",
+    "enunciado": "As informações pessoais relativas à intimidade, à vida privada, à honra e à imagem têm acesso restrito a agentes públicos legalmente autorizados e à pessoa a que se referem, pelo prazo máximo de cinquenta anos a contar da data de sua produção. Podem, contudo, ser divulgadas sem consentimento quando necessárias à realização de estatísticas e pesquisas científicas de evidente interesse público, vedada a identificação da pessoa.",
+    "gabarito": "E",
+    "comentario": "Errado. O art. 31, § 1º, I, da LAI fixa o prazo máximo de cem anos, e não de cinquenta, contados da produção. A exceção para estatísticas e pesquisas de interesse público, sem identificação da pessoa, está correta (art. 31, § 3º, II).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.1.2-07",
+    "topicoId": "2.2.1.2",
+    "textoBase": "Familiares de uma pessoa desaparecida durante o regime militar pediram acesso a documentos de um órgão federal sobre sua prisão. O órgão negou, alegando que os documentos estavam classificados como secretos.",
+    "enunciado": "A negativa é incompatível com a Lei de Acesso à Informação, segundo a qual não pode ser negado acesso à informação necessária à tutela judicial ou administrativa de direitos fundamentais. Além disso, as informações ou documentos que versem sobre condutas que impliquem violação dos direitos humanos praticada por agentes públicos ou a mando de autoridades públicas não poderão ser objeto de restrição de acesso.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 21, caput e parágrafo único, da LAI. A classificação de sigilo não alcança informações sobre violações de direitos humanos cometidas por agentes públicos, nem impede o acesso necessário à tutela de direitos fundamentais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.2.2.1-01",
     "topicoId": "2.2.2.1",
     "enunciado": "A LAI e a LGPD são compatíveis: a proteção de dados pessoais não afasta o dever de transparência, devendo-se divulgar as informações de interesse público com as salvaguardas necessárias aos dados pessoais.",
@@ -95,6 +154,35 @@
     "enunciado": "O princípio da necessidade, previsto na LGPD, limita o tratamento de dados pessoais ao mínimo necessário para a realização de suas finalidades, abrangendo dados pertinentes, proporcionais e não excessivos.",
     "gabarito": "C",
     "comentario": "Certo. É o art. 6º, III, da Lei nº 13.709/2018. Ele se combina com os princípios da finalidade (propósitos legítimos e informados) e da adequação (compatibilidade com a finalidade).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.2.1-04",
+    "topicoId": "2.2.2.1",
+    "textoBase": "Um portal estadual publicou a lista de servidores com nome, cargo, lotação e remuneração bruta. Em seguida, passou a publicar também o endereço residencial e o CPF completo de cada servidor, sob o argumento de facilitar o controle social.",
+    "enunciado": "A divulgação individualizada de nome, cargo e remuneração de servidores é compatível com a Lei de Acesso à Informação, conforme entendimento do Supremo Tribunal Federal. A publicação do endereço residencial e do CPF completo, contudo, viola os princípios da finalidade e da necessidade da LGPD, porque esses dados não são necessários ao controle da remuneração e ampliam o risco de fraudes e de exposição pessoal.",
+    "gabarito": "C",
+    "comentario": "Certo. O STF (ARE 652.777, Tema 483) considerou legítima a divulgação do nome e da remuneração de servidores. A LGPD exige tratamento limitado ao mínimo necessário para a finalidade (art. 6º, I e III). Endereço e CPF completo não servem ao controle da remuneração e expõem os servidores a riscos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.2.1-05",
+    "topicoId": "2.2.2.1",
+    "textoBase": "Um ministério passou a tratar dados de renda e de composição familiar para selecionar beneficiários de um programa social previsto em lei. Um servidor sugeriu suspender o programa até que todos os beneficiários assinassem termo de consentimento.",
+    "enunciado": "Segundo a LGPD, o tratamento de dados pessoais pelo poder público deve atender à sua finalidade pública, na persecução do interesse público, com o objetivo de executar as competências legais. Para a execução de políticas públicas previstas em lei, a administração precisa obter o consentimento do titular, que é a base legal adequada ao caso. O órgão deve informar, em seus sítios, as hipóteses em que trata dados pessoais.",
+    "gabarito": "E",
+    "comentario": "Errado. O art. 23 da LGPD está corretamente descrito na primeira e na última frase. A base legal para executar políticas públicas previstas em lei é a do art. 7º, III, e dispensa o consentimento. Exigi-lo seria inadequado, porque o titular poderia revogá-lo, inviabilizando a política.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.2.1-06",
+    "topicoId": "2.2.2.1",
+    "enunciado": "No Portal da Transparência, os nomes dos beneficiários de programas sociais custeados com recursos públicos são divulgados com parte do número de identificação mascarada. A prática compatibiliza o controle social sobre a aplicação dos recursos, que depende de saber quem os recebe, com a proteção de dados pessoais, ao reduzir o risco de uso indevido dos identificadores completos.",
+    "gabarito": "C",
+    "comentario": "Certo. A LGPD não revogou a LAI. A divulgação de quem recebe recursos públicos tem interesse público e permite o controle social, enquanto o mascaramento parcial de identificadores aplica os princípios da necessidade e da segurança, sem impedir a fiscalização.",
     "revisada": false,
     "origem": "ia"
   },
@@ -135,6 +223,35 @@
     "origem": "ia"
   },
   {
+    "id": "2.2.2.2-05",
+    "topicoId": "2.2.2.2",
+    "textoBase": "Para publicar microdados de atendimentos de um programa social, uma equipe removeu nomes e CPFs, mas manteve data de nascimento completa, sexo, CEP com oito dígitos, município e tipo de deficiência de cada beneficiário.",
+    "enunciado": "A base resultante não pode ser considerada anonimizada, pois a combinação de quase-identificadores, como data de nascimento, sexo e CEP, permite reidentificar parte relevante dos indivíduos. Além disso, a informação sobre deficiência refere-se à saúde e, portanto, constitui dado pessoal sensível nos termos da LGPD, o que exige cautela adicional, como generalização das datas e agregação geográfica.",
+    "gabarito": "C",
+    "comentario": "Certo. Remover identificadores diretos não basta: estudos clássicos (Sweeney) mostram que data de nascimento, sexo e CEP identificam a maioria das pessoas. Pela LGPD, dado anonimizado é o que não permite identificação por meios razoáveis (art. 5º, III, e art. 12), e dado referente à saúde é sensível (art. 5º, II).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.2.2-06",
+    "topicoId": "2.2.2.2",
+    "enunciado": "Segundo a LGPD, é dado pessoal sensível o dado sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, bem como o dado referente à saúde ou à vida sexual e o dado genético ou biométrico, quando vinculados a uma pessoa natural. Também se incluem nessa categoria os dados financeiros, como renda e movimentação bancária.",
+    "gabarito": "E",
+    "comentario": "Errado. A lista do art. 5º, II, da LGPD está correta até a última frase. Dados financeiros não são sensíveis pela definição legal, embora sejam protegidos por outras normas, como o sigilo bancário (LC nº 105/2001), e mereçam cuidado reforçado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.2.2-07",
+    "topicoId": "2.2.2.2",
+    "textoBase": "Para atender pedido de acesso, um servidor converteu o documento em PDF e desenhou retângulos pretos sobre os nomes e CPFs de terceiros. O requerente copiou o texto do arquivo e colou-o em editor, recuperando os dados ocultos.",
+    "enunciado": "O tarjamento foi ineficaz, porque a sobreposição gráfica não removeu o texto subjacente do arquivo. O tarjamento adequado elimina de fato o conteúdo, com ferramentas próprias de redação ou com a geração de nova imagem do documento, e inclui a verificação dos metadados, que também podem conter informações pessoais. Concedido o acesso parcial, deve-se informar ao requerente que houve ocultação de partes sob sigilo.",
+    "gabarito": "C",
+    "comentario": "Certo. Retângulos desenhados sobre o texto não apagam o conteúdo. A ocultação deve remover os dados do arquivo e de seus metadados. A LAI (art. 7º, § 2º) prevê o acesso à parte não sigilosa, com a ocultação da parte sigilosa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.2.3.1-01",
     "topicoId": "2.2.3.1",
     "enunciado": "Nos termos da Lei nº 13.460/2017, manifestações são reclamações, denúncias, sugestões, elogios e demais pronunciamentos de usuários que tenham como objeto a prestação de serviços públicos e a conduta de agentes públicos na prestação e fiscalização desses serviços.",
@@ -158,6 +275,24 @@
     "enunciado": "Segundo a Lei nº 13.460/2017, a ouvidoria deverá elaborar e apresentar resposta conclusiva à manifestação do usuário no prazo de 30 dias, prorrogável de forma justificada uma única vez, por igual período.",
     "gabarito": "C",
     "comentario": "Certo. É o art. 16 da Lei nº 13.460/2017. Não confundir com a LAI, cujo prazo é de 20 dias prorrogáveis por mais 10.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.3.1-04",
+    "topicoId": "2.2.3.1",
+    "enunciado": "Segundo a Lei nº 13.460/2017, a ouvidoria deverá encaminhar a decisão administrativa final ao usuário no prazo de vinte dias, prorrogável de forma justificada uma única vez, por igual período. A identificação do requerente é informação pessoal protegida, e não pode ser exigida, entre outros requisitos, a comprovação de motivos para a apresentação da manifestação.",
+    "gabarito": "E",
+    "comentario": "Errado. O prazo é de 30 dias; 20 dias (prorrogáveis por 10) é o da LAI para pedidos de acesso. O prazo de 30 dias, prorrogável uma vez por igual período, está no art. 16 da Lei nº 13.460/2017. A proteção da identificação do requerente está no art. 10, § 7º. O art. 10, § 2º, veda exigências relativas aos motivos da manifestação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.3.1-05",
+    "topicoId": "2.2.3.1",
+    "enunciado": "Nas respostas de ouvidoria, a linguagem simples busca que o cidadão encontre, entenda e use a informação. Para isso, recomenda frases curtas, ordem direta e explicação dos termos técnicos indispensáveis. Recomenda também a preferência pela voz passiva e pelas nominalizações, como 'realização da análise', por conferirem impessoalidade ao texto.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. A linguagem simples recomenda o oposto da última: voz ativa (quem faz o quê) e verbos no lugar de substantivos abstratos ('analisamos' em vez de 'foi realizada a análise'). A impessoalidade administrativa não exige texto opaco.",
     "revisada": false,
     "origem": "ia"
   },
@@ -189,6 +324,36 @@
     "origem": "ia"
   },
   {
+    "id": "2.2.3.2-04",
+    "topicoId": "2.2.3.2",
+    "textoBase": "Uma servidora denunciou, por meio da plataforma Fala.BR, irregularidades em contrato de limpeza. A unidade apuradora solicitou à ouvidoria o nome da denunciante, alegando que precisaria ouvi-la como testemunha.",
+    "enunciado": "A ouvidoria deve preservar a identidade da denunciante, que é informação pessoal protegida. Nos termos da Lei nº 13.608/2018, a revelação da identidade do informante depende de comunicação prévia e de concordância formal do informante e pressupõe relevante interesse público ou interesse concreto para a apuração dos fatos. A alternativa usual é a ouvidoria intermediar o contato, consultando a denunciante sobre a disposição de colaborar.",
+    "gabarito": "C",
+    "comentario": "Certo. O art. 4º-B da Lei nº 13.608/2018 condiciona a revelação da identidade a relevante interesse público ou interesse concreto para a apuração, com comunicação prévia e concordância formal do informante. Intermediar o contato preserva a proteção sem impedir a apuração.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.3.2-05",
+    "topicoId": "2.2.3.2",
+    "textoBase": "A CGU recebeu, sem identificação do autor, denúncia detalhada sobre fraude em licitação, com números de processos, datas e nomes. Uma averiguação preliminar confirmou a existência dos processos e inconsistências nas propostas.",
+    "enunciado": "Denúncias anônimas podem ser recebidas e tratadas pelas ouvidorias. Segundo a Súmula nº 611 do STJ, desde que devidamente motivada e com amparo em investigação ou sindicância, é permitida a instauração de processo administrativo disciplinar com base em denúncia anônima, em face do poder-dever de autotutela imposto à administração.",
+    "gabarito": "C",
+    "comentario": "Certo. A Súmula 611 do STJ admite o PAD baseado em denúncia anônima, desde que precedido de apuração preliminar que confirme a verossimilhança. A denúncia anônima não pode, sozinha, fundamentar a punição, mas pode iniciar a averiguação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.3.2-06",
+    "topicoId": "2.2.3.2",
+    "textoBase": "O relato de um servidor sobre irregularidades em seu setor menciona que ele 'foi o único a ver o documento na reunião de terça-feira com o diretor'.",
+    "enunciado": "Ainda que o nome do denunciante seja mantido em sigilo, o encaminhamento do texto integral à área de apuração pode permitir sua identificação indireta, por conter detalhes que só ele conhece. A ouvidoria deve avaliar o conteúdo e, quando necessário, adaptar o relato antes de encaminhá-lo, preservando os fatos relevantes para a apuração e suprimindo elementos que identifiquem o denunciante.",
+    "gabarito": "C",
+    "comentario": "Certo. A proteção da identidade abrange elementos indiretos. A regulamentação federal (Decreto nº 10.153/2019) prevê a pseudonimização e a proteção dos elementos de identificação do denunciante. A ouvidoria pode editar o relato sem perder o conteúdo útil à apuração.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.2.3.3-01",
     "topicoId": "2.2.3.3",
     "enunciado": "Receber um relato, apurar os fatos e decidir sobre responsabilidade são etapas distintas: a ouvidoria acolhe e encaminha a manifestação, enquanto a apuração e a eventual responsabilização cabem às instâncias competentes.",
@@ -212,6 +377,26 @@
     "enunciado": "Toda denúncia recebida pela ouvidoria deve gerar, automaticamente, a instauração de processo disciplinar contra o servidor citado, independentemente da existência de elementos mínimos de autoria e materialidade.",
     "gabarito": "E",
     "comentario": "Errado. Há uma etapa de análise (juízo de admissibilidade) que verifica se o relato traz elementos mínimos. Instaurar processo sem base expõe o servidor indevidamente e desperdiça recursos; denúncias sem elementos podem ser arquivadas fundamentadamente ou complementadas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.3.3-04",
+    "topicoId": "2.2.3.3",
+    "textoBase": "Após receber denúncia de que um gestor teria desviado combustível, a ouvidoria de um órgão analisou os documentos anexados, concluiu que o fato estava comprovado e enviou ao denunciante resposta informando que o gestor seria punido.",
+    "enunciado": "A atuação da ouvidoria extrapolou sua função. Cabe a ela receber a manifestação, analisá-la preliminarmente quanto aos elementos mínimos e encaminhá-la à unidade competente para apuração, acompanhando o tratamento e respondendo ao usuário. A conclusão sobre a ocorrência dos fatos e sobre a responsabilidade depende de procedimento próprio, conduzido pela área correcional, com garantia de contraditório e ampla defesa.",
+    "gabarito": "C",
+    "comentario": "Certo. Ouvidoria recebe, analisa os elementos mínimos, encaminha e responde; quem apura é a área competente, e a responsabilização depende de processo com contraditório e ampla defesa (CF, art. 5º, LV). Anunciar punição antes disso viola a presunção de inocência e pode comprometer a apuração.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.3.3-05",
+    "topicoId": "2.2.3.3",
+    "textoBase": "Uma usuária registrou: 'O atendimento na agência foi demorado e o servidor me tratou com descaso.' Outro usuário registrou: 'Vi o gerente da agência receber dinheiro de um despachante para liberar benefícios fora da fila.'",
+    "enunciado": "A primeira manifestação é reclamação, pois expressa insatisfação com a prestação do serviço, e deve ser tratada pela área responsável pelo atendimento. A segunda é denúncia, pois comunica ato que indica a prática de irregularidade ou de ilícito cuja solução depende da atuação de órgão de controle ou de apuração. Embora sejam de naturezas diferentes, ambas devem ser encaminhadas à área correcional, que tem competência para apurar a responsabilidade pela demora no atendimento.",
+    "gabarito": "E",
+    "comentario": "Errado. As classificações estão corretas. O erro está no encaminhamento: a reclamação sobre a qualidade do atendimento vai para a área responsável pelo serviço, para correção e resposta. Só a denúncia, por indicar ilícito, segue para apuração correcional.",
     "revisada": false,
     "origem": "ia"
   },
@@ -243,6 +428,26 @@
     "origem": "ia"
   },
   {
+    "id": "2.2.4.1-04",
+    "topicoId": "2.2.4.1",
+    "textoBase": "Um conselho municipal de saúde reúne-se às 14 horas de dias úteis, em prédio sem acessibilidade, e suas pautas são divulgadas na véspera. A maioria das vagas de usuários é ocupada, há anos, pelas mesmas entidades.",
+    "enunciado": "O arranjo apresenta barreiras à participação que comprometem a representatividade, como horário incompatível com a rotina de trabalhadores, falta de acessibilidade, baixa antecedência na divulgação e pouca renovação. Nos conselhos de saúde, a Lei nº 8.142/1990 determina que a representação dos usuários corresponda a um terço do total de conselheiros.",
+    "gabarito": "E",
+    "comentario": "Errado. A lei não fala em um terço: o art. 1º, § 4º, da Lei nº 8.142/1990 estabelece a representação dos usuários paritária em relação ao conjunto dos demais segmentos (governo, prestadores e trabalhadores). Paridade formal, porém, não garante participação efetiva: barreiras de horário, acesso e informação esvaziam a representatividade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.4.1-05",
+    "topicoId": "2.2.4.1",
+    "textoBase": "Uma agência abriu consulta pública sobre minuta de norma. Uma associação de consumidores enviou contribuições e, ao ver a norma aprovada sem as alterações propostas, pediu para recorrer como parte do processo.",
+    "enunciado": "Nos termos da Lei nº 9.784/1999, quando a matéria do processo envolver assunto de interesse geral, o órgão competente poderá abrir período de consulta pública para manifestação de terceiros, antes da decisão do pedido, se não houver prejuízo para a parte interessada. O comparecimento à consulta pública confere ao participante a condição de interessado no processo, com direito de recorrer da decisão.",
+    "gabarito": "E",
+    "comentario": "Errado. O art. 31 da Lei nº 9.784/1999 está corretamente descrito na primeira frase. Mas o § 2º diz que o comparecimento à consulta não confere, por si, a condição de interessado. Confere o direito de obter resposta fundamentada, que pode ser comum a alegações substancialmente iguais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.2.4.2-01",
     "topicoId": "2.2.4.2",
     "enunciado": "A concentração de reclamações sobre uma mesma etapa de um serviço, ao longo do tempo, pode sinalizar problema estrutural no processo, e não apenas falhas pontuais de atendimento.",
@@ -266,6 +471,26 @@
     "enunciado": "Ao analisar recorrências em manifestações, é importante considerar que um aumento das reclamações pode decorrer de maior divulgação do canal, e não necessariamente da piora do serviço.",
     "gabarito": "C",
     "comentario": "Certo. O volume de manifestações depende da qualidade do serviço e também do acesso ao canal. Antes de concluir, é preciso considerar mudanças na divulgação, no público atendido e na forma de registro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.4.2-04",
+    "topicoId": "2.2.4.2",
+    "textoBase": "Uma ouvidoria federal classificou as manifestações do trimestre por assunto: 62% das reclamações sobre um benefício previdenciário mencionavam a mesma mensagem de erro no aplicativo, após a atualização de determinada versão.",
+    "enunciado": "A recorrência temática constitui sinal de falha sistêmica, e não de casos isolados. O tratamento adequado inclui responder individualmente aos usuários e comunicar o padrão identificado à área responsável pelo aplicativo, com dados que permitam reproduzir o erro. A análise agregada das manifestações é atribuição das ouvidorias, nos termos da Lei nº 13.460/2017, que lhes confere competência para sancionar os gestores responsáveis por falhas recorrentes.",
+    "gabarito": "E",
+    "comentario": "Errado. A leitura da recorrência e o tratamento proposto estão corretos, e a Lei nº 13.460/2017 dá às ouvidorias a função de propor aperfeiçoamentos (art. 13) e elaborar relatórios de gestão (art. 14). Não lhes dá, porém, competência sancionadora. A responsabilização de gestores cabe às instâncias correcionais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.4.2-05",
+    "topicoId": "2.2.4.2",
+    "textoBase": "Ao analisar 50 mil reclamações de um ano, uma ouvidoria verificou que quatro assuntos concentravam 78% dos registros. Notou, porém, que 22% das manifestações estavam classificadas como 'outros', categoria em que se encontravam relatos sobre o mesmo erro de cálculo em boletos.",
+    "enunciado": "A concentração em poucos assuntos sugere que ações sobre essas causas teriam grande efeito, raciocínio associado à análise de Pareto. A grande proporção de registros em 'outros', contudo, indica falha na classificação, que pode esconder problemas recorrentes. Rever as categorias e analisar o conteúdo dessa parcela é necessário para que a leitura das recorrências seja confiável.",
+    "gabarito": "C",
+    "comentario": "Certo. A análise de recorrências depende da qualidade da classificação. Categorias residuais grandes escondem padrões. Rever a taxonomia e analisar o texto (inclusive com apoio de ferramentas de classificação) evita que problemas sistêmicos fiquem invisíveis.",
     "revisada": false,
     "origem": "ia"
   },
@@ -297,6 +522,26 @@
     "origem": "ia"
   },
   {
+    "id": "2.2.4.3-04",
+    "topicoId": "2.2.4.3",
+    "textoBase": "Em uma pesquisa domiciliar, 18% dos entrevistados declararam ter sido vítimas de cobrança indevida em hospital público no último ano, mas os registros oficiais de reclamação sobre o tema correspondiam a menos de 1% dos atendimentos.",
+    "enunciado": "A discrepância é indicativa de subnotificação, fenômeno em que os registros administrativos captam uma fração dos eventos ocorridos. Entre as causas usuais estão o medo de retaliação, o desconhecimento dos canais, a descrença na resolução e o custo de reclamar. Por isso, a redução do número de registros após uma intervenção de melhoria demonstra a redução proporcional da ocorrência do problema.",
+    "gabarito": "E",
+    "comentario": "Errado. O diagnóstico de subnotificação e suas causas estão corretos. O erro é a conclusão: se os registros captam uma fração variável dos eventos, a queda dos registros pode refletir menos denúncias (por medo ou descrença), e não menos ocorrências. Para medir o efeito, é preciso uma fonte independente do canal, como nova pesquisa domiciliar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.4.3-05",
+    "topicoId": "2.2.4.3",
+    "textoBase": "Uma ouvidoria municipal recebe manifestações por telefone e por formulário eletrônico. Uma associação de pessoas surdas relatou que seus membros, usuários de Libras, quase nunca registram manifestações, embora enfrentem problemas frequentes nos serviços de saúde.",
+    "enunciado": "O caso sugere subnotificação associada a barreiras de acesso ao canal, de modo que o baixo número de registros desse grupo não reflete baixa ocorrência de problemas. Oferecer atendimento em Libras, inclusive por vídeo, e buscar a escuta ativa do grupo por meio de suas organizações são medidas compatíveis com o dever de acessibilidade das ouvidorias.",
+    "gabarito": "C",
+    "comentario": "Certo. Canais inacessíveis produzem subnotificação seletiva, ou seja, grupos inteiros ficam invisíveis nos dados. A Lei nº 13.460/2017 e a LBI exigem acessibilidade. Busca ativa e canais adequados (Libras por vídeo) corrigem a distorção.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.2.4.4-01",
     "topicoId": "2.2.4.4",
     "enunciado": "O Portal da Transparência do Governo Federal, mantido pela CGU, divulga informações sobre a aplicação de recursos públicos federais, como despesas, transferências, contratos, sanções e dados de servidores.",
@@ -320,6 +565,36 @@
     "enunciado": "Informações de transparência podem apresentar limitações de cobertura, atualização e qualidade, o que deve ser considerado ao utilizá-las como base para conclusões de controle social.",
     "gabarito": "C",
     "comentario": "Certo. Uma base pode não incluir todos os órgãos, estar defasada ou conter erros de registro. Conclusões a partir dela devem considerar essas limitações.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.4.4-04",
+    "topicoId": "2.2.4.4",
+    "textoBase": "Uma organização da sociedade civil, ao analisar dados de despesas publicados no Portal da Transparência, encontrou pagamentos com data de empenho posterior à data de pagamento e favorecidos com CNPJ inválido.",
+    "enunciado": "As inconsistências afetam a qualidade dos dados abertos e podem decorrer de erros de registro nos sistemas de origem, e não de irregularidade na despesa. O Portal da Transparência do Governo Federal reúne dados de diversas fontes, e sua confiabilidade depende da qualidade dos registros feitos pelos órgãos nos sistemas estruturantes. Por esse motivo, cabe à CGU, responsável pelo portal, corrigir diretamente os lançamentos inconsistentes nos sistemas de origem.",
+    "gabarito": "E",
+    "comentario": "Errado. O portal, mantido pela CGU, consolida dados de sistemas estruturantes alimentados pelos órgãos (como o Siafi), e a exatidão e a correção dos lançamentos cabem aos órgãos que os registram na origem; a CGU não altera esses registros. As inconsistências apontadas devem ser comunicadas para correção e podem indicar falhas de registro, não necessariamente irregularidades.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.4.4-05",
+    "topicoId": "2.2.4.4",
+    "textoBase": "Para cumprir seu plano de dados abertos, um órgão publicou no portal de dados uma tabela de contratos em PDF gerado a partir de digitalização de papel, sem dicionário de dados e sem data de atualização.",
+    "enunciado": "Dados abertos devem ser acessíveis ao público, estruturados em formato aberto, processáveis por máquina, referenciados na internet e disponibilizados sob licença aberta. O arquivo publicado atende a esses requisitos, pois o PDF é formato aberto e pode ser lido por programas de computador. A ausência de dicionário de dados e de data de atualização, contudo, prejudica a qualidade e a reutilização das informações.",
+    "gabarito": "E",
+    "comentario": "Errado. A definição (Decreto nº 8.777/2016, art. 2º, III) e a crítica final estão corretas. Mas um PDF de imagem digitalizada não é processável por máquina de forma estruturada: os dados precisam ser extraídos por OCR e reconstruídos. O adequado seria publicar em formatos como CSV ou JSON, com metadados.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.4.4-06",
+    "topicoId": "2.2.4.4",
+    "textoBase": "Uma organização civil cruzou dados do Portal da Transparência com bases da Receita Federal e identificou empresas sem empregados registrados que receberam contratos milionários de serviços de mão de obra.",
+    "enunciado": "O caso ilustra o potencial dos dados abertos para o controle social, pois o cruzamento de bases públicas permite identificar sinais de risco que justificam apuração pelas instâncias competentes. A utilidade desse controle depende da qualidade dos dados, como a atualização, a completude, a padronização dos identificadores e a documentação dos campos.",
+    "gabarito": "C",
+    "comentario": "Certo. Dados abertos de qualidade permitem que a sociedade produza alertas a partir de cruzamentos (como empresa de mão de obra sem empregados). São sinais de risco, não provas, e dependem de identificadores padronizados (CNPJ) e de metadados claros.",
     "revisada": false,
     "origem": "ia"
   },
@@ -351,6 +626,24 @@
     "origem": "ia"
   },
   {
+    "id": "2.2.4.5-04",
+    "topicoId": "2.2.4.5",
+    "enunciado": "No âmbito do Poder Executivo federal, a Controladoria-Geral da União atua no monitoramento da aplicação da Lei de Acesso à Informação e na promoção da transparência. Conforme a lei, negado o acesso a informação pelos órgãos ou entidades do Poder Executivo federal, o requerente poderá recorrer à CGU, que deliberará no prazo de dez dias, e, mantida a negativa de acesso a informação classificada, caberá recurso à Comissão Mista de Reavaliação de Informações.",
+    "gabarito": "E",
+    "comentario": "Errado. A CGU delibera em cinco dias, não em dez (dez dias é o prazo para o requerente recorrer, art. 15). O art. 16 da LAI prevê o recurso à CGU, com deliberação em cinco dias, e seu § 3º prevê o recurso à Comissão Mista de Reavaliação de Informações quando a CGU nega o acesso a informação classificada. O Decreto nº 7.724/2012 detalha a CGU como instância de monitoramento da LAI no Executivo federal.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.4.5-05",
+    "topicoId": "2.2.4.5",
+    "enunciado": "No Poder Executivo federal, a Controladoria-Geral da União monitora a aplicação da Lei de Acesso à Informação, promove campanhas e capacitações sobre transparência e decide recursos contra negativas de acesso. Em relação aos estados e municípios, a CGU tem competência para aplicar sanções aos entes que descumprirem a LAI, como a suspensão de transferências voluntárias.",
+    "gabarito": "E",
+    "comentario": "Errado. As competências da CGU no Executivo federal estão corretas (LAI, art. 16, e Decreto nº 7.724/2012, art. 68). Em relação a estados e municípios, a CGU atua por orientação, capacitação e avaliação, como na Escala Brasil Transparente. Não tem competência para sancionar esses entes, que têm autonomia federativa e seus próprios órgãos de controle.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.2.5.1-01",
     "topicoId": "2.2.5.1",
     "enunciado": "Distinguir fato, alegação e interpretação é essencial na análise de informações: um fato é verificável; uma alegação é uma afirmação que ainda precisa ser verificada; e uma interpretação atribui sentido aos fatos.",
@@ -374,6 +667,26 @@
     "enunciado": "Avaliar a confiabilidade de uma fonte envolve considerar sua origem, seus possíveis interesses, a data e o contexto em que a informação foi produzida.",
     "gabarito": "C",
     "comentario": "Certo. Uma informação verdadeira em 2015 pode estar desatualizada; um dado correto pode ser apresentado fora de contexto. Saber quem produziu e por quê ajuda a avaliar possíveis vieses.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.5.1-04",
+    "topicoId": "2.2.5.1",
+    "textoBase": "Uma reportagem afirma: 'O programa X fracassou: segundo dados oficiais, a evasão escolar entre beneficiários subiu de 4% para 6% em dois anos, o que prova a má gestão do ministério.'",
+    "enunciado": "A frase mistura um dado verificável, a variação da evasão entre beneficiários, uma alegação, a de que o programa fracassou, e uma interpretação causal, a de que a variação decorre de má gestão. A verificação adequada exige conferir a fonte e a definição do indicador e investigar fatores concorrentes, como mudanças no perfil dos beneficiários ou choques econômicos no período.",
+    "gabarito": "C",
+    "comentario": "Certo. Fato, alegação e interpretação são planos diferentes. O dado pode ser verdadeiro sem que a conclusão causal o seja: a evasão pode ter subido por fatores externos ou por mudança na composição do público. Checar a fonte, a definição do indicador e explicações alternativas é o caminho adequado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.5.1-05",
+    "topicoId": "2.2.5.1",
+    "textoBase": "Um analista recebeu, por aplicativo de mensagens, tabela atribuída a um instituto de pesquisa reconhecido, segundo a qual 40% das obras federais de um estado estariam paralisadas.",
+    "enunciado": "Antes de usar a informação, o analista deve localizar a fonte primária, no sítio do instituto, e verificar a data, a metodologia e a definição de obra paralisada. A leitura lateral, que consiste em consultar outras fontes sobre a origem e a credibilidade da informação, é técnica útil de verificação. A reputação do instituto a quem a tabela é atribuída dispensa, contudo, a conferência da fonte primária.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases descrevem boas práticas de verificação. A atribuição a fonte respeitada é justamente um recurso comum de desinformação: a tabela pode ser falsa, adulterada ou estar fora de contexto. É preciso conferir na fonte primária.",
     "revisada": false,
     "origem": "ia"
   },
@@ -405,6 +718,26 @@
     "origem": "ia"
   },
   {
+    "id": "2.2.5.2-04",
+    "topicoId": "2.2.5.2",
+    "textoBase": "Durante surto de doença infecciosa, um órgão de saúde divulgou estimativa preliminar de letalidade de 2%, com intervalo de incerteza amplo. Duas semanas depois, com mais testes, a estimativa caiu para 0,8%. Opositores acusaram o órgão de mentir na primeira divulgação.",
+    "enunciado": "Comunicar estimativas com sua margem de incerteza e corrigi-las publicamente à luz de novos dados é prática recomendada de comunicação de risco e tende a preservar a confiança institucional no longo prazo. A revisão da estimativa, por si, não caracteriza desinformação, que pressupõe conteúdo falso ou enganoso disseminado, em regra, com potencial de causar dano.",
+    "gabarito": "C",
+    "comentario": "Certo. A ciência e a gestão trabalham com evidência provisória, e expor a incerteza e corrigir de forma transparente é boa prática de comunicação de risco. A desinformação envolve conteúdo falso ou enganoso; uma estimativa revisada de boa-fé com novos dados não se enquadra nisso.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.5.2-05",
+    "topicoId": "2.2.5.2",
+    "textoBase": "Antes de uma campanha de vacinação, uma secretaria de saúde divulgou vídeos curtos explicando as técnicas usuais de boatos sobre vacinas, como depoimentos falsos de especialistas e uso de dados fora de contexto, sem citar boatos específicos.",
+    "enunciado": "A estratégia corresponde à chamada pré-desmentida (prebunking), baseada na teoria da inoculação, que busca aumentar a resistência das pessoas à desinformação antes da exposição a ela. Estudos indicam que expor as pessoas a versões enfraquecidas das técnicas de manipulação, com explicação de seu funcionamento, pode reduzir a suscetibilidade a conteúdos enganosos.",
+    "gabarito": "C",
+    "comentario": "Certo. O prebunking antecipa as técnicas de manipulação, em vez de responder a cada boato depois que ele circula (debunking). A desinformação sobre vacinas reduz a cobertura vacinal, um efeito direto sobre a política pública.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.2.5.3-01",
     "topicoId": "2.2.5.3",
     "enunciado": "A Constituição Federal assegura a livre manifestação do pensamento, sendo vedado o anonimato.",
@@ -432,6 +765,25 @@
     "origem": "ia"
   },
   {
+    "id": "2.2.5.3-04",
+    "topicoId": "2.2.5.3",
+    "textoBase": "Um jornalista publicou artigo opinativo acusando o diretor de uma autarquia de incompetência na condução de política de habitação, com base em dados públicos. O diretor determinou à assessoria que solicitasse à plataforma a remoção do conteúdo, alegando ofensa à honra.",
+    "enunciado": "A crítica, ainda que contundente, a agente público no exercício da função, fundada em dados públicos, está protegida pela liberdade de expressão e de imprensa. A Constituição veda a censura de natureza política, ideológica e artística, e a jurisprudência do Supremo Tribunal Federal reconhece que agentes públicos se submetem a escrutínio mais intenso, o que não afasta a responsabilização posterior por abusos, como imputações falsas de crimes.",
+    "gabarito": "C",
+    "comentario": "Certo. O art. 220, § 2º, da CF veda a censura de natureza política, ideológica e artística. No julgamento da ADPF 130, o STF afirmou a liberdade de imprensa e a preferência por mecanismos de responsabilização posterior. Agentes públicos se sujeitam a crítica mais intensa, mas calúnia e difamação continuam sancionáveis.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.5.3-05",
+    "topicoId": "2.2.5.3",
+    "enunciado": "A Constituição Federal assegura a livre manifestação do pensamento, sendo assegurado também o anonimato a quem a exerce, como garantia contra represálias. É assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem, e é vedada a censura de natureza política, ideológica e artística.",
+    "gabarito": "E",
+    "comentario": "Errado. O art. 5º, IV, da CF assegura a livre manifestação do pensamento, mas veda o anonimato, justamente para permitir a responsabilização por abusos. O direito de resposta e a indenização (art. 5º, V) e a vedação de censura (art. 220, § 2º) estão corretos. A proteção de denunciantes anônimos em canais de ouvidoria é outro regime.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.2.5.4-01",
     "topicoId": "2.2.5.4",
     "enunciado": "A crítica a políticas públicas, ainda que contundente, é manifestação legítima no debate democrático e não se confunde com desinformação.",
@@ -455,6 +807,26 @@
     "enunciado": "Desinformação pode ser caracterizada como conteúdo falso ou enganoso, frequentemente disseminado de forma deliberada e capaz de causar dano, ao passo que a crítica legítima expressa avaliação ou opinião sobre fatos.",
     "gabarito": "C",
     "comentario": "Certo. Os critérios usuais são a falsidade ou o caráter enganoso (inclusive fatos verdadeiros fora de contexto) e o potencial de dano. Opiniões não são verdadeiras nem falsas; fatos sim.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.5.4-04",
+    "topicoId": "2.2.5.4",
+    "textoBase": "Uma postagem viral afirma que um programa de vacinação 'esconde mortes', usando dados reais do sistema de notificação de eventos adversos, que registra suspeitas, e não casos confirmados, e omitindo esse esclarecimento. Outra postagem critica o mesmo programa por atrasos na distribuição, com base em dados corretos.",
+    "enunciado": "A segunda postagem constitui crítica legítima, ainda que dura, porque se funda em fatos verificáveis. A primeira caracteriza desinformação, porque, embora utilize dados reais, apresenta-os de modo descontextualizado e enganoso, já que notificações de suspeita não equivalem a eventos causados pela vacina. Para manter essa classificação, contudo, seria preciso demonstrar que os números divulgados na primeira postagem são falsos.",
+    "gabarito": "E",
+    "comentario": "Errado. A análise das duas postagens está correta, mas a última frase não: dados verdadeiros usados fora de contexto ou de modo enganoso também são desinformação (conteúdo enganoso ou descontextualizado). O que importa é o efeito de induzir a erro, não apenas a veracidade isolada dos números.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.2.5.4-05",
+    "topicoId": "2.2.5.4",
+    "textoBase": "Um perfil humorístico publicou montagem em que um ministro aparece como personagem de desenho animado, com legenda exagerada sobre atrasos de obras. Outro perfil publicou vídeo editado em que a fala do mesmo ministro foi cortada de modo a parecer que ele admitira desvio de recursos.",
+    "enunciado": "A primeira publicação tem caráter satírico, reconhecível como tal, e insere-se no campo da crítica e do humor político, protegidos pela liberdade de expressão. A segunda caracteriza desinformação, porque a edição descontextualizada atribui ao ministro afirmação que ele não fez e induz o público a erro sobre fato concreto.",
+    "gabarito": "C",
+    "comentario": "Certo. Sátira reconhecível não pretende ser tomada como fato e é forma legítima de crítica. A edição enganosa de fala real cria um fato falso e é desinformação, ainda que use imagens verdadeiras.",
     "revisada": false,
     "origem": "ia"
   }

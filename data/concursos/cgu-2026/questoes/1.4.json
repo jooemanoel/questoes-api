@@ -45,6 +45,35 @@
     "origem": "ia"
   },
   {
+    "id": "1.4.1.1-06",
+    "topicoId": "1.4.1.1",
+    "textoBase": "A União criou, por lei específica, entidade com personalidade jurídica de direito público para fiscalizar o setor de mineração. Em seguida, o ministério supervisor reorganizou suas secretarias internas, criando uma diretoria regional sem personalidade jurídica própria.",
+    "enunciado": "A criação da entidade fiscalizadora configura descentralização por outorga, com transferência da titularidade e da execução do serviço a uma autarquia. A criação da diretoria regional configura desconcentração, pois a distribuição de competências ocorre dentro da mesma pessoa jurídica. Entre o ministério e a autarquia há subordinação hierárquica, o que permite ao ministro rever de ofício os atos da entidade.",
+    "gabarito": "E",
+    "comentario": "Errado. Descentralização por outorga para a autarquia e desconcentração na diretoria regional estão corretas. O erro está na relação: entre ente e autarquia não há hierarquia, e sim vinculação, com controle finalístico (tutela ou supervisão ministerial) nos limites da lei. A revisão hierárquica ampla não cabe; o recurso hierárquico impróprio só existe se a lei o previr.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.1.1-07",
+    "topicoId": "1.4.1.1",
+    "textoBase": "Um estado pretende criar uma entidade para administrar o metrô da capital, com capital integralmente público e atuação em regime de mercado, e outra para fiscalizar o transporte intermunicipal, com poder de polícia.",
+    "enunciado": "Para a fiscalização com poder de polícia, a forma adequada é a autarquia, pessoa jurídica de direito público criada por lei específica. Para a operação do metrô, pode-se adotar empresa pública, pessoa jurídica de direito privado que, conforme a Constituição Federal, também é criada diretamente por lei específica, dispensando-se o registro de seus atos constitutivos.",
+    "gabarito": "E",
+    "comentario": "Errado. A escolha da autarquia para a fiscalização e da empresa pública para o metrô está correta. Mas, pelo art. 37, XIX, da CF, a lei específica cria a autarquia e apenas autoriza a instituição da empresa pública, da sociedade de economia mista e da fundação. A empresa pública só adquire personalidade jurídica com o registro de seus atos constitutivos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.1.1-08",
+    "topicoId": "1.4.1.1",
+    "enunciado": "Segundo a Lei nº 13.848/2019, a natureza especial conferida às agências reguladoras federais caracteriza-se pela ausência de tutela ou de subordinação hierárquica, pela autonomia funcional, decisória, administrativa e financeira e pela investidura a termo de seus dirigentes e estabilidade durante os mandatos. Os membros do conselho diretor ou da diretoria colegiada têm mandato de cinco anos, vedada a recondução.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 3º da Lei nº 13.848/2019 e o art. 6º da Lei nº 9.986/2000, com a redação dada pela lei de 2019. O mandato fixo e não coincidente, sem recondução, protege a autonomia técnica contra pressões políticas de curto prazo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.4.2.1-01",
     "topicoId": "1.4.2.1",
     "enunciado": "O modelo patrimonialista de administração caracteriza-se pela confusão entre o patrimônio público e o privado do governante, com cargos tratados como prebendas e ampla prática de nepotismo.",
@@ -77,6 +106,35 @@
     "enunciado": "A adoção do modelo gerencial no Brasil eliminou completamente as características burocráticas da administração pública, como o concurso público e a estabilidade.",
     "gabarito": "E",
     "comentario": "Errado. Os modelos se sobrepõem: a administração gerencial preservou fundamentos burocráticos como concurso, carreiras e estabilidade (flexibilizada, mas não extinta). Traços patrimonialistas também persistem. Modelos posteriores, como a governança pública, acrescentam participação e coordenação em rede.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.2.1-05",
+    "topicoId": "1.4.2.1",
+    "textoBase": "Um órgão adotou contratos de gestão com metas para suas unidades. Após três anos, as metas quantitativas foram cumpridas, mas houve aumento de reclamações sobre qualidade, e servidores relataram que casos complexos vinham sendo preteridos por consumirem mais tempo.",
+    "enunciado": "O caso ilustra uma limitação conhecida da gestão orientada a resultados: indicadores mal desenhados induzem comportamentos oportunistas, como a seleção de casos mais fáceis (creaming). O fenômeno relaciona-se à lei de Campbell, segundo a qual, quanto mais um indicador quantitativo é usado para a tomada de decisão social, mais ele se sujeita a pressões de corrupção e mais distorce os processos que pretende monitorar.",
+    "gabarito": "C",
+    "comentario": "Certo. A lei de Campbell (próxima da lei de Goodhart) descreve a degradação de indicadores usados como alvo. Escolher casos fáceis (creaming ou cream skimming) é efeito típico de metas só quantitativas. A mitigação combina indicadores de qualidade, ponderação por complexidade e avaliação qualitativa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.2.1-06",
+    "topicoId": "1.4.2.1",
+    "enunciado": "O Plano Diretor da Reforma do Aparelho do Estado, de 1995, distinguiu quatro setores: o núcleo estratégico, as atividades exclusivas, os serviços não exclusivos e a produção de bens e serviços para o mercado. Para as atividades exclusivas de Estado, como fiscalização e regulação, o plano propôs a publicização, com transferência da execução a organizações sociais, entidades privadas sem fins lucrativos.",
+    "gabarito": "E",
+    "comentario": "Errado. Os quatro setores estão corretos. A publicização por organizações sociais foi proposta para os serviços não exclusivos (saúde, educação, cultura, pesquisa). Para as atividades exclusivas, o plano propôs agências executivas e reguladoras, que continuam estatais, com mais autonomia de gestão.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.2.1-07",
+    "topicoId": "1.4.2.1",
+    "textoBase": "Uma prefeitura substituiu o atendimento por senha e balcão por um modelo em que os moradores participam da definição dos horários e dos serviços prioritários das unidades e avaliam periodicamente o atendimento recebido.",
+    "enunciado": "A iniciativa aproxima-se do Novo Serviço Público, proposto por Janet e Robert Denhardt, segundo o qual a administração deve servir a cidadãos, e não a clientes, e o interesse público é resultado de diálogo sobre valores compartilhados. Essa perspectiva critica a Nova Gestão Pública por reduzir o cidadão a consumidor de serviços e o governo a um prestador orientado pelo mercado.",
+    "gabarito": "C",
+    "comentario": "Certo. O Novo Serviço Público enfatiza a cidadania, a participação e o interesse público construído coletivamente, em contraposição à visão do cidadão-cliente da Nova Gestão Pública. Não rejeita a eficiência, mas a subordina a valores democráticos.",
     "revisada": false,
     "origem": "ia"
   },
@@ -126,6 +184,36 @@
     "origem": "ia"
   },
   {
+    "id": "1.4.3.1-06",
+    "topicoId": "1.4.3.1",
+    "textoBase": "Após uma tragédia com chuvas que matou dezenas de pessoas em área de encosta, propostas de mapeamento de risco que tramitavam havia anos na burocracia ganharam prioridade, em contexto de troca de governo e de forte cobertura da imprensa.",
+    "enunciado": "No modelo de múltiplos fluxos de John Kingdon, a tragédia funciona como evento focalizador no fluxo dos problemas, as propostas preexistentes compõem o fluxo das soluções (policies) e a troca de governo integra o fluxo dos problemas. A convergência desses fluxos abre uma janela de oportunidade, que tende a ser aproveitada por empreendedores de políticas.",
+    "gabarito": "E",
+    "comentario": "Errado. A troca de governo pertence ao fluxo da política (politics), ao lado do humor nacional e das forças organizadas. Kingdon descreve três fluxos relativamente independentes: problemas (indicadores, eventos focalizadores, feedback), soluções (alternativas geradas por especialistas) e política (humor nacional, grupos organizados, mudanças de governo). Quando convergem, abre-se a janela, aproveitada por empreendedores de políticas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.3.1-07",
+    "topicoId": "1.4.3.1",
+    "textoBase": "Um governo analisa duas propostas: a ampliação de programa de transferência de renda financiado por novo imposto sobre grandes patrimônios; e a destinação de recursos para obras de pavimentação em municípios indicados por parlamentares.",
+    "enunciado": "Na tipologia de Theodore Lowi, a primeira proposta é redistributiva, por retirar recursos de um grupo para transferi-los a outro, e a segunda é distributiva, por concentrar benefícios em grupos ou localidades e diluir custos pelo conjunto dos contribuintes. As políticas redistributivas tendem a gerar baixo grau de conflito, já que seus custos não são percebidos com clareza pelos grupos afetados.",
+    "gabarito": "E",
+    "comentario": "Errado. A classificação das duas propostas está correta. Mas, para Lowi, as políticas redistributivas são as de maior conflito, porque opõem grupos sociais que identificam claramente quem ganha e quem perde. Custos difusos e pouco percebidos são marca das políticas distributivas, de baixo conflito.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.3.1-08",
+    "topicoId": "1.4.3.1",
+    "textoBase": "Antes de criar um programa de qualificação profissional, um ministério elaborou diagnóstico do problema, modelo lógico e estimativa de custos. Três anos depois, encomendou estudo que comparou a empregabilidade dos participantes com a de não participantes de perfil semelhante.",
+    "enunciado": "O primeiro trabalho corresponde à avaliação ex ante, que examina o desenho, a justificativa e a viabilidade da política antes de sua implementação. O estudo posterior corresponde à avaliação de impacto, que busca estimar o efeito causal do programa por meio de um contrafactual, isto é, do que teria ocorrido com os participantes sem o programa. O monitoramento, por sua vez, acompanha de forma contínua a execução e os indicadores durante a implementação.",
+    "gabarito": "C",
+    "comentario": "Certo. A avaliação ex ante (como no guia da Casa Civil) qualifica o desenho; a de impacto estima o efeito causal comparando com um grupo de controle que representa o contrafactual; e o monitoramento é contínuo e gerencial. As três se complementam no ciclo da política.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.4.4.1-01",
     "topicoId": "1.4.4.1",
     "enunciado": "O plano plurianual tem vigência de quatro anos, iniciando-se no segundo ano do mandato presidencial e encerrando-se no primeiro ano do mandato subsequente.",
@@ -171,6 +259,34 @@
     "origem": "ia"
   },
   {
+    "id": "1.4.4.1-06",
+    "topicoId": "1.4.4.1",
+    "enunciado": "Conforme a Constituição Federal, a lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração pública federal, estabelecerá as diretrizes de política fiscal e respectivas metas, orientará a elaboração da lei orçamentária anual e disporá sobre as alterações na legislação tributária. A lei orçamentária anual, por sua vez, não poderá conter autorização para abertura de créditos suplementares, sob pena de violação ao princípio da exclusividade.",
+    "gabarito": "E",
+    "comentario": "Errado. O conteúdo da LDO corresponde ao art. 165, § 2º, da CF. O erro está na exceção ao princípio da exclusividade: o art. 165, § 8º, permite que a LOA autorize a abertura de créditos suplementares e a contratação de operações de crédito, ainda que por antecipação de receita.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.4.1-07",
+    "topicoId": "1.4.4.1",
+    "enunciado": "O plano plurianual, instituído por lei, estabelece de forma regionalizada as diretrizes, os objetivos e as metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada. Sua vigência coincide com o mandato presidencial, abrangendo do primeiro ao quarto ano de governo.",
+    "gabarito": "E",
+    "comentario": "Errado. O conteúdo do PPA (art. 165, § 1º, da CF) está correto. Mas, pelo art. 35, § 2º, I, do ADCT, ele vigora do segundo ano do mandato até o fim do primeiro ano do mandato seguinte. Isso garante continuidade na transição e dá ao novo governo o primeiro ano para elaborar o seu plano.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.4.1-08",
+    "topicoId": "1.4.4.1",
+    "textoBase": "Em novembro, um órgão emitiu nota de empenho para aquisição de computadores. Os equipamentos foram entregues e atestados em dezembro, mas o pagamento só ocorreu em fevereiro do exercício seguinte.",
+    "enunciado": "Nos termos da Lei nº 4.320/1964, é vedada a realização de despesa sem prévio empenho, ato que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição. A liquidação consiste na verificação do direito adquirido pelo credor, com base nos documentos comprobatórios do crédito. Ao fim do exercício, a despesa do caso foi inscrita em restos a pagar processados, por já ter sido liquidada.",
+    "gabarito": "C",
+    "comentario": "Certo. Empenho (arts. 58 e 60), liquidação (art. 63) e pagamento (art. 64) são os estágios da despesa. Restos a pagar são despesas empenhadas e não pagas até 31 de dezembro (art. 36): processados, se já liquidadas; não processados, se não.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.4.5.1-01",
     "topicoId": "1.4.5.1",
     "enunciado": "Nos termos da Lei nº 13.460/2017, que dispõe sobre a participação, a proteção e a defesa dos direitos do usuário dos serviços públicos, a presunção de boa-fé do usuário é uma das diretrizes a serem observadas pelos agentes públicos e prestadores de serviços.",
@@ -212,6 +328,35 @@
     "enunciado": "A automação de etapas repetitivas do atendimento pode liberar servidores para casos complexos, mas também pode criar barreiras para pessoas com baixo letramento digital, caso não haja canais alternativos.",
     "gabarito": "C",
     "comentario": "Certo. A automação traz ganhos de eficiência, mas o serviço deve ser desenhado para todos os usuários. Manter canais de atendimento humano e testar com públicos diversos evita que a eficiência para a maioria se converta em exclusão de uma minoria.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.5.1-06",
+    "topicoId": "1.4.5.1",
+    "textoBase": "Um órgão automatizou a análise de pedidos de benefício por meio de regras que cruzam bases de dados. A taxa de indeferimento aumentou entre idosos de áreas rurais, cujos registros cadastrais costumam estar desatualizados, e o canal de recurso passou a exigir acesso a aplicativo e conta digital de nível avançado.",
+    "enunciado": "O caso mostra que a transformação digital orientada ao usuário exige considerar a qualidade das bases que alimentam a automação e as barreiras de acesso de grupos vulneráveis. Manter canais alternativos de atendimento e permitir a revisão das decisões automatizadas são medidas compatíveis com a Lei do Governo Digital, que prevê a possibilidade de atendimento presencial ao cidadão.",
+    "gabarito": "C",
+    "comentario": "Certo. A Lei nº 14.129/2021 prevê, entre os princípios do Governo Digital, a possibilidade de o cidadão ser atendido presencialmente (art. 3º, XXIII) e a acessibilidade. A automação sobre dados desatualizados gera falsos indeferimentos que atingem os mais vulneráveis, e exigir um canal só digital agrava a exclusão. A LGPD (art. 20) assegura a revisão de decisões automatizadas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.5.1-07",
+    "topicoId": "1.4.5.1",
+    "textoBase": "Para requerer um benefício, um cidadão foi orientado pelo atendente a trazer cópia autenticada em cartório do documento de identidade e procuração com firma reconhecida, embora estivesse presente no balcão com o documento original.",
+    "enunciado": "A Lei nº 13.726/2018 dispensa o reconhecimento de firma, cabendo ao agente confrontar a assinatura com a do documento de identidade ou lavrar a autenticidade quando o signatário assina em sua presença. A mesma lei mantém, contudo, a obrigatoriedade da autenticação de cópias em cartório, por ser ato privativo de tabelião, que não pode ser substituído pela conferência do servidor.",
+    "gabarito": "E",
+    "comentario": "Errado. A regra sobre o reconhecimento de firma está correta (art. 3º, I). A lei também dispensa a autenticação de cópia em cartório: o próprio agente compara a cópia com o original e atesta a autenticidade (art. 3º, II). Exigir as duas coisas de quem está presente com o original contraria a lei.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.5.1-08",
+    "topicoId": "1.4.5.1",
+    "enunciado": "A Lei nº 14.534/2023 adotou o número de inscrição no Cadastro de Pessoas Físicas como número único e suficiente para a identificação do cidadão nos bancos de dados de serviços públicos. A medida favorece a interoperabilidade entre bases e a coordenação de serviços, mas amplia a responsabilidade dos órgãos pela segurança e pelo uso adequado dos dados, nos termos da LGPD.",
+    "gabarito": "C",
+    "comentario": "Certo. A lei fez do CPF o identificador único nos cadastros e documentos públicos, o que facilita cruzamentos e simplifica a vida do cidadão. Por outro lado, um identificador comum amplia o efeito de vazamentos e o risco de cruzamentos indevidos, o que reforça a necessidade de controles de acesso e de finalidade.",
     "revisada": false,
     "origem": "ia"
   }

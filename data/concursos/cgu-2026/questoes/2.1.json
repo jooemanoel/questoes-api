@@ -36,6 +36,35 @@
     "origem": "ia"
   },
   {
+    "id": "2.1.1.1-05",
+    "topicoId": "2.1.1.1",
+    "textoBase": "Em uma autarquia federal, o conselho diretor aprovou o plano estratégico e passou a acompanhar trimestralmente os indicadores. A diretoria executiva conduz as operações, e a auditoria interna reporta-se funcionalmente ao conselho.",
+    "enunciado": "No arranjo descrito, a direção, exercida pelo conselho, envolve avaliar, direcionar e monitorar a gestão, enquanto a gestão, a cargo da diretoria executiva, planeja, executa e controla as operações. Segundo o Decreto nº 9.203/2017, os mecanismos para o exercício da governança pública são a liderança, a estratégia e a transparência.",
+    "gabarito": "E",
+    "comentario": "Errado. A distinção entre governança (avaliar, direcionar, monitorar) e gestão (planejar, executar, controlar) está correta. O erro está no Decreto nº 9.203/2017: o art. 5º prevê como mecanismos a liderança, a estratégia e o controle. A transparência é princípio da governança (art. 3º, VI), não mecanismo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.1.1-06",
+    "topicoId": "2.1.1.1",
+    "enunciado": "Segundo o Decreto nº 9.203/2017, são princípios da governança pública a capacidade de resposta, a integridade, a economicidade, a melhoria regulatória, a prestação de contas e responsabilidade e a transparência. Entre as diretrizes, figuram direcionar ações para a busca de resultados para a sociedade e manter processo decisório orientado pelas evidências, pela conformidade legal, pela qualidade regulatória, pela desburocratização e pelo apoio à participação da sociedade.",
+    "gabarito": "E",
+    "comentario": "Errado. O art. 3º do Decreto nº 9.203/2017 lista a confiabilidade, e não a economicidade, ao lado dos demais princípios citados. As diretrizes mencionadas estão no art. 4º, I e VII.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.1.1-07",
+    "topicoId": "2.1.1.1",
+    "textoBase": "Uma fundação pública publica relatórios anuais detalhados de gestão. Quando o conselho curador identificou metas não cumpridas, porém, não houve consequência para os dirigentes nem revisão dos planos.",
+    "enunciado": "Andreas Schedler decompõe a accountability em duas dimensões: a answerability, obrigação de informar e justificar decisões, e o enforcement, capacidade de impor consequências. No caso, a fundação cumpre a primeira dimensão, mas a ausência de consequências diante do descumprimento de metas indica fragilidade na segunda, o que enfraquece a responsabilização.",
+    "gabarito": "C",
+    "comentario": "Certo. Para Schedler, prestar contas sem consequências é accountability incompleta. Transparência e justificação são necessárias, mas a responsabilização exige mecanismos de correção, sanção ou revisão quando o desempenho não é satisfatório.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.1.2.1-01",
     "topicoId": "2.1.2.1",
     "enunciado": "Em gestão de riscos, risco pode ser descrito como a possibilidade de ocorrência de um evento que afete o alcance de objetivos, sendo usualmente avaliado em termos de probabilidade e impacto.",
@@ -72,6 +101,36 @@
     "origem": "ia"
   },
   {
+    "id": "2.1.2.1-05",
+    "topicoId": "2.1.2.1",
+    "textoBase": "Em um programa de concessão de bolsas, um mesmo servidor cadastra beneficiários, aprova a concessão e autoriza o pagamento. A unidade argumenta que o volume é baixo, com cerca de 40 bolsas por ano e valor total de R$ 300 mil, e que contratar mais pessoal seria desproporcional.",
+    "enunciado": "A concentração das etapas de cadastro, aprovação e pagamento em um único agente viola a segregação de funções e eleva o risco de fraude não detectada. Em contexto de baixo volume, em que a segregação plena é onerosa, controles compensatórios, como revisão independente periódica por amostragem e conciliação entre cadastro e pagamentos, podem reduzir o risco a nível aceitável, em atenção à proporcionalidade dos controles.",
+    "gabarito": "C",
+    "comentario": "Certo. A segregação de funções separa autorizar, executar, registrar e custodiar. Quando ela é inviável por escala, usam-se controles compensatórios (revisão independente, conciliação, rodízio). O custo do controle deve ser proporcional ao risco que ele mitiga, o que não autoriza deixar o risco sem tratamento.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.2.1-06",
+    "topicoId": "2.1.2.1",
+    "textoBase": "Na gestão de riscos de um programa de crédito estudantil, a equipe identificou o risco de concessão a estudantes inelegíveis. Antes de qualquer controle, avaliou-o como alto; após o cruzamento automático com a base de renda, como moderado. A direção decidiu contratar seguro para parte das perdas.",
+    "enunciado": "A avaliação feita antes dos controles corresponde ao risco inerente, e a feita depois, ao risco residual. A contratação de seguro é resposta de compartilhamento, ou transferência, do risco. O risco residual é o nível de risco a que a organização estaria exposta caso a administração não adotasse ações para alterar a probabilidade ou o impacto dos eventos.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. A definição da última é a de risco inerente; o risco residual é o que permanece depois da resposta da gestão (IN Conjunta MP/CGU nº 1/2016, art. 2º). As respostas usuais são evitar, mitigar, compartilhar ou transferir e aceitar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.2.1-07",
+    "topicoId": "2.1.2.1",
+    "textoBase": "No setor de pagamentos de um órgão há três controles: senha individual com perfil que impede o operador de aprovar os próprios lançamentos; conciliação mensal entre pagamentos e contratos, feita por servidor de outra unidade; e procedimento de estorno e recuperação de valores pagos indevidamente.",
+    "enunciado": "O primeiro controle é preventivo, pois busca evitar que o evento indesejado ocorra. O segundo é detectivo, pois identifica falhas ou irregularidades depois de ocorridas. O terceiro é corretivo, pois atua para reparar os efeitos do evento já identificado. A combinação dos três tipos é desejável, porque cada um deles, isoladamente, não elimina o risco.",
+    "gabarito": "C",
+    "comentario": "Certo. Controles preventivos evitam, detectivos identificam e corretivos remediam. Uma estrutura equilibrada combina os três, já que os preventivos falham e os detectivos não evitam o dano. A conciliação feita por outra unidade reforça a independência do controle detectivo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.1.2.2-01",
     "topicoId": "2.1.2.2",
     "enunciado": "Em um setor em que o mesmo servidor cadastra fornecedores, atesta o recebimento de mercadorias e autoriza pagamentos, há vulnerabilidade relevante, e a segregação dessas funções entre pessoas distintas é um controle compatível com o risco.",
@@ -95,6 +154,36 @@
     "enunciado": "Para um processo de concessão de diárias com alto volume e baixo valor unitário, controles automatizados de validação e verificações por amostragem podem ser mais proporcionais do que a conferência manual integral de cada pedido.",
     "gabarito": "C",
     "comentario": "Certo. A conferência manual de tudo teria custo alto e pouco ganho. Validações automáticas (limites, datas, duplicidades) combinadas com amostragem focada em riscos equilibram custo e efetividade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.2.2-04",
+    "topicoId": "2.1.2.2",
+    "textoBase": "Planilha de pagamentos de diárias de um órgão: 18 dos 22 servidores que mais receberam diárias no ano estavam lotados na mesma coordenação; em 31 casos, as datas das viagens coincidiram com registros de ponto eletrônico presencial na sede; o mesmo servidor aprovou as próprias diárias em 9 ocasiões.",
+    "enunciado": "Os dados apontam ao menos duas vulnerabilidades de controle: a ausência de cruzamento entre diárias e registro de frequência e a possibilidade de autoaprovação. Um controle compatível seria a vedação sistêmica de aprovação pelo próprio beneficiário, associada à conciliação automatizada entre períodos de viagem e registros de ponto. A concentração na mesma coordenação, por si, já comprova a ocorrência de fraude.",
+    "gabarito": "E",
+    "comentario": "Errado. As vulnerabilidades (falta de cruzamento e autoaprovação) e os controles propostos estão corretos. O erro é a conclusão final: a concentração em uma coordenação é sinal de risco que justifica aprofundar a análise, mas pode ter explicação legítima, como uma área de fiscalização externa. Indício não é prova.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.2.2-05",
+    "topicoId": "2.1.2.2",
+    "textoBase": "Na análise das compras diretas de um órgão, a equipe encontrou: empresa contratada com CNPJ aberto 12 dias antes da primeira contratação; endereço da empresa idêntico ao de um servidor do setor de compras; e 14 dispensas de valor ao mesmo fornecedor no mesmo mês, cada uma pouco abaixo do limite legal.",
+    "enunciado": "Os dados indicam ao menos três sinais de risco: empresa recém-constituída, possível vínculo entre fornecedor e servidor e possível fracionamento de despesa para fugir do procedimento adequado. Controles compatíveis incluem o cruzamento automático de endereços e sócios de fornecedores com o cadastro de servidores, o planejamento anual das compras e o monitoramento das dispensas por objeto e fornecedor em períodos agregados.",
+    "gabarito": "C",
+    "comentario": "Certo. Os três sinais são clássicos em trilhas de auditoria. O fracionamento é combatido com planejamento e com o somatório das despesas de mesma natureza no exercício (Lei nº 14.133/2021, art. 75, § 1º). O cruzamento com o cadastro de servidores detecta conflitos e vínculos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.2.2-06",
+    "topicoId": "2.1.2.2",
+    "textoBase": "Em um almoxarifado, o mesmo servidor recebe os materiais, guarda-os, registra entradas e saídas no sistema e faz o inventário anual. O último inventário não apontou diferenças, mas um levantamento surpresa feito por outra equipe encontrou faltas de 18% em itens de informática.",
+    "enunciado": "O caso revela falta de segregação entre a custódia e o registro, o que permitiu que diferenças fossem ocultadas no próprio inventário. Um controle compatível é atribuir o inventário a pessoa independente da custódia, com contagens rotativas e sem aviso prévio. As contagens rotativas classificam-se como controle preventivo, já que impedem a ocorrência de desvios.",
+    "gabarito": "E",
+    "comentario": "Errado. O diagnóstico e o controle proposto estão corretos. Mas o inventário rotativo é controle detectivo: identifica diferenças depois que elas ocorreram. Ele tem efeito dissuasório, mas não impede o desvio. A segregação entre custódia e registro é que atua como controle preventivo.",
     "revisada": false,
     "origem": "ia"
   },
@@ -126,6 +215,25 @@
     "origem": "ia"
   },
   {
+    "id": "2.1.3.1-04",
+    "topicoId": "2.1.3.1",
+    "enunciado": "Nos termos do Decreto nº 9.203/2017, os programas de integridade da administração pública federal devem ser estruturados nos seguintes eixos: comprometimento e apoio da alta administração; existência de unidade responsável pela implementação no órgão ou entidade; análise, avaliação e gestão dos riscos associados ao tema da integridade; e certificação externa anual dos atributos do programa de integridade.",
+    "gabarito": "E",
+    "comentario": "Errado. O quarto eixo do art. 19 do Decreto nº 9.203/2017 é o monitoramento contínuo dos atributos do programa, e não uma certificação externa anual. Os quatro eixos mostram que integridade não se resume a um código de conduta: requer patrocínio da liderança, uma unidade responsável, gestão de riscos específicos (como nepotismo, conflito de interesses e uso indevido de cargo) e monitoramento.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.3.1-05",
+    "topicoId": "2.1.3.1",
+    "textoBase": "Um ministério elaborou seu plano de integridade com levantamento de riscos como nepotismo, uso indevido de informação privilegiada e pressões indevidas em processos de concessão, com medidas de tratamento, responsáveis e prazos. O plano foi aprovado pela alta administração e é monitorado pela unidade de gestão da integridade.",
+    "enunciado": "A iniciativa está alinhada às finalidades dos programas de integridade, que buscam prevenir, detectar e remediar fraudes, corrupção e desvios de conduta. Os riscos para a integridade, diferentemente dos riscos operacionais em geral, envolvem condutas que comprometem a imparcialidade e o interesse público. O patrocínio da alta administração e a existência de unidade responsável pelo monitoramento são elementos estruturantes do programa.",
+    "gabarito": "C",
+    "comentario": "Certo. O plano de integridade organiza o tratamento dos riscos para a integridade (abuso de posição, nepotismo, conflito de interesses, pressões indevidas). Comprometimento da alta administração e unidade de gestão da integridade são eixos previstos no Decreto nº 9.203/2017.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.1.3.2-01",
     "topicoId": "2.1.3.2",
     "enunciado": "Ambientes de trabalho seguros contra assédio e discriminação fazem parte da integridade pública, pois condutas abusivas toleradas afetam pessoas, desempenho institucional e confiança nos canais de relato.",
@@ -149,6 +257,36 @@
     "enunciado": "Proteger o denunciante contra retaliação é medida acessória, que pode ser dispensada quando a denúncia se revelar improcedente após a apuração.",
     "gabarito": "E",
     "comentario": "Errado. Quem relata de boa-fé deve ser protegido mesmo que a apuração não confirme os fatos. Caso contrário, ninguém relataria por receio de errar. A proteção não alcança a denúncia sabidamente falsa, que pode configurar ilícito.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.3.2-04",
+    "topicoId": "2.1.3.2",
+    "textoBase": "Um servidor relatou, pelo canal de denúncias, favorecimento na distribuição de horas extras. Uma semana depois, foi transferido para unidade distante, por ato motivado em necessidade de serviço genérica, e teve o pedido de capacitação negado sem justificativa.",
+    "enunciado": "A sucessão temporal entre o relato e as medidas desfavoráveis é indicativa de possível retaliação e merece apuração. Nos termos da Lei nº 13.608/2018, o informante que relatar ilícitos administrativos é protegido contra ações ou omissões praticadas em retaliação ao exercício do direito de relatar, como a remoção ou a negativa de fornecimento de referências profissionais positivas.",
+    "gabarito": "C",
+    "comentario": "Certo. O art. 4º-C da Lei nº 13.608/2018 (incluído pela Lei nº 13.964/2019) protege o informante contra retaliações e cita exemplos como demissão arbitrária, alteração injustificada de funções, imposição de sanções e prejuízos remuneratórios. A proximidade temporal não prova a retaliação, mas é sinal clássico que justifica apurar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.3.2-05",
+    "topicoId": "2.1.3.2",
+    "textoBase": "Em uma autarquia, chefes indicam livremente servidores para funções gratificadas, sem critérios divulgados. Pesquisa interna mostrou que 70% das funções foram ocupadas por servidores com relação pessoal próxima ao respectivo chefe.",
+    "enunciado": "O quadro configura risco de favorecimento, que pode comprometer a meritocracia e o ambiente organizacional, ainda que as nomeações sejam formalmente legais. Medidas preventivas compatíveis incluem divulgar perfis e critérios de seleção, publicar as designações e registrar as justificativas das escolhas, o que reduz a discricionariedade sem eliminá-la.",
+    "gabarito": "C",
+    "comentario": "Certo. Favorecimento pode ocorrer dentro da legalidade formal, o que o torna um risco para a integridade, e não necessariamente uma ilegalidade. Critérios públicos, transparência das designações e motivação das escolhas tornam a discricionariedade controlável.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.3.2-06",
+    "topicoId": "2.1.3.2",
+    "textoBase": "Uma servidora relatou ao canal de denúncias suspeita de favorecimento em escala de plantões. A apuração concluiu que não houve irregularidade. Em seguida, a chefia a excluiu de grupo de trabalho, alegando que ela 'criara problemas sem fundamento'.",
+    "enunciado": "A exclusão da servidora configura possível retaliação, que é vedada. A proteção ao denunciante não depende de que a denúncia seja confirmada pela apuração; abrange quem relata de boa-fé fatos que considera irregulares. A proteção contra retaliação é condicionada à comprovação da veracidade da denúncia, sem a qual o denunciante fica sujeito às medidas que a chefia julgar adequadas.",
+    "gabarito": "E",
+    "comentario": "Errado. A frase final contradiz as anteriores, que estão corretas: a proteção alcança quem relata de boa-fé, mesmo que a apuração não confirme os fatos. Condicioná-la à comprovação desestimularia relatos. Responde apenas quem faz denúncia sabidamente falsa (denunciação caluniosa, má-fé).",
     "revisada": false,
     "origem": "ia"
   },
@@ -180,6 +318,35 @@
     "origem": "ia"
   },
   {
+    "id": "2.1.4.1-04",
+    "topicoId": "2.1.4.1",
+    "textoBase": "Empresa investigada em processo administrativo de responsabilização apresentou programa de integridade com código de ética, canal de denúncias e treinamentos, implantados três meses após a ocorrência do ilícito e um mês antes da instauração do processo.",
+    "enunciado": "Na dosimetria da multa prevista na Lei nº 12.846/2013, a existência de mecanismos e procedimentos internos de integridade é circunstância considerada na aplicação das sanções. Embora implantado depois do fato, o programa pode ser avaliado, porque o regulamento admite valorar o programa existente e aplicado à época, sendo o seu efetivo funcionamento, e não a mera existência formal, o aspecto determinante para a redução.",
+    "gabarito": "C",
+    "comentario": "Certo. O art. 7º, VIII, da Lei nº 12.846/2013 manda considerar o programa de integridade na dosimetria. O Decreto nº 11.129/2022 avalia o programa quanto à existência e à aplicação, segundo parâmetros de efetividade. Programa só no papel (programa de prateleira) não atenua a sanção.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.4.1-05",
+    "topicoId": "2.1.4.1",
+    "enunciado": "Conforme o Decreto nº 11.129/2022, o programa de integridade de pessoa jurídica é avaliado, quanto à existência e à aplicação, segundo parâmetros como o comprometimento da alta direção, os padrões de conduta aplicáveis a empregados e a terceiros, os treinamentos periódicos, a gestão adequada de riscos, os registros contábeis completos e precisos, os canais de denúncia, as medidas disciplinares, os procedimentos de remediação e as diligências apropriadas para contratação e supervisão de terceiros.",
+    "gabarito": "C",
+    "comentario": "Certo. São parâmetros do art. 57 do Decreto nº 11.129/2022. O decreto também prevê que a avaliação considere o porte e as especificidades da empresa, como o número de empregados, a complexidade da estrutura e a interação com o setor público.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.4.1-06",
+    "topicoId": "2.1.4.1",
+    "textoBase": "Uma construtora venceu licitação de obra de grande vulto e assinou o contrato em março. Ela ainda não possui programa de integridade.",
+    "enunciado": "Segundo a Lei nº 14.133/2021, nas contratações de obras, serviços e fornecimentos de grande vulto, o edital deverá prever a obrigatoriedade de implantação de programa de integridade pelo licitante vencedor, no prazo de um ano, contado da celebração do contrato. O desenvolvimento de programa de integridade é também critério de desempate entre propostas.",
+    "gabarito": "E",
+    "comentario": "Errado. O prazo previsto no art. 25, § 4º, da Lei nº 14.133/2021 é de seis meses contados da celebração do contrato. O programa de integridade como critério de desempate (art. 60, IV) está correto.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.1.4.2-01",
     "topicoId": "2.1.4.2",
     "enunciado": "Um programa de integridade pode existir formalmente, com código de conduta publicado, sem estar implementado na prática, e pode estar implementado sem ser efetivo, isto é, sem prevenir ou detectar desvios.",
@@ -203,6 +370,26 @@
     "enunciado": "Para avaliar a efetividade de um canal de denúncias, é pertinente examinar se os relatos recebidos são tratados, se geram apurações e medidas corretivas e se os denunciantes ficam protegidos contra retaliação.",
     "gabarito": "C",
     "comentario": "Certo. Um canal que existe, mas não trata os relatos ou expõe quem denuncia, é ineficaz. Avaliar o fluxo completo (recebimento, tratamento, resultado, proteção) revela se o mecanismo funciona.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.4.2-04",
+    "topicoId": "2.1.4.2",
+    "textoBase": "Na avaliação do programa de integridade de uma fornecedora, a comissão verificou que o código de conduta estava publicado no sítio da empresa, que 100% dos empregados assinaram termo de ciência e que o canal de denúncias recebeu zero relatos em cinco anos, apesar de a empresa ter 3 mil empregados e atuar em setor de alto risco.",
+    "enunciado": "Os elementos apresentados comprovam a existência documental do programa, mas não sua efetividade. A ausência total de relatos em organização de grande porte e alto risco tende a indicar baixa confiança ou baixo conhecimento do canal, e não ausência de problemas. A assinatura de termos de ciência, por sua vez, é evidência suficiente de que o treinamento foi compreendido e incorporado às práticas.",
+    "gabarito": "E",
+    "comentario": "Errado. O item distingue bem existência e efetividade e interpreta bem o silêncio do canal. O erro está na última frase: assinar termo de ciência prova o recebimento do documento, não a compreensão nem a mudança de comportamento. Isso se avalia com testes, entrevistas, análise de casos e indicadores de uso.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.4.2-05",
+    "topicoId": "2.1.4.2",
+    "textoBase": "A política de integridade de uma empresa exige diligência prévia sobre intermediários que atuam junto a órgãos públicos. Na verificação, constatou-se que 40% dos intermediários contratados no ano não passaram pela diligência, por pressão das áreas comerciais.",
+    "enunciado": "A política existe formalmente, mas sua implementação é incompleta, o que compromete a efetividade do mecanismo, já que intermediários são fonte frequente de pagamentos indevidos a agentes públicos. Na avaliação de programas de integridade, a constatação pesa contra a empresa, porque mostra que a regra é contornada quando conflita com metas comerciais.",
+    "gabarito": "C",
+    "comentario": "Certo. Existência documental, implementação e efetividade são níveis distintos. Diligência sobre terceiros é parâmetro do Decreto nº 11.129/2022, e intermediários são um vetor clássico de corrupção. A regra cumprida só quando convém indica cultura frágil.",
     "revisada": false,
     "origem": "ia"
   },
@@ -234,6 +421,25 @@
     "origem": "ia"
   },
   {
+    "id": "2.1.5.1-04",
+    "topicoId": "2.1.5.1",
+    "textoBase": "A CGU apoia a implantação de programas de integridade em municípios de portes muito distintos. Uma capital tem corregedoria, ouvidoria e unidade de riscos estruturadas; um município de 8 mil habitantes conta com dois servidores na área administrativa.",
+    "enunciado": "Exigir de ambos os municípios o mesmo conjunto de estruturas e procedimentos seria desproporcional e tenderia a produzir conformidade meramente formal no município menor. Uma abordagem compatível com as diferenças de capacidade prioriza riscos mais relevantes e medidas simples e exequíveis, como fluxos claros de compras e publicidade de despesas, e prevê apoio técnico e orientação, em vez de foco preponderante na punição.",
+    "gabarito": "C",
+    "comentario": "Certo. A proporcionalidade é princípio central das ações de integridade: estruturas complexas em organizações de baixa capacidade viram programas de papel. Priorizar riscos, adotar medidas simples e oferecer orientação e apoio técnico tende a gerar mudanças reais e sustentáveis.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.5.1-05",
+    "topicoId": "2.1.5.1",
+    "enunciado": "Medidas de integridade proporcionais consideram as diferenças de porte, de capacidade e de exposição a riscos entre organizações. Sob essa ótica, a proporcionalidade implica que a intensidade das medidas e a severidade das exigências sejam idênticas entre organizações de portes distintos, como forma de assegurar a isonomia de tratamento.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta, e a segunda a contradiz. Proporcionalidade é adequar as medidas ao porte, à capacidade e ao risco. Exigências idênticas para organizações muito diferentes produzem conformidade de fachada nas pequenas e insuficiência nas de alto risco. Isonomia é tratar desigualmente os desiguais, na medida da desigualdade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.1.5.2-01",
     "topicoId": "2.1.5.2",
     "enunciado": "Denúncias recorrentes sobre o mesmo processo de trabalho podem indicar fragilidade de controles e servir de insumo para a revisão do processo, além de eventual apuração de responsabilidades individuais.",
@@ -261,6 +467,26 @@
     "origem": "ia"
   },
   {
+    "id": "2.1.5.2-04",
+    "topicoId": "2.1.5.2",
+    "textoBase": "Uma ouvidoria recebeu, em um semestre, 47 denúncias sobre atrasos na liberação de alvarás em uma secretaria. As denúncias não traziam indícios individualizados de corrupção. Auditoria anterior apontara ausência de ordem cronológica na análise dos pedidos.",
+    "enunciado": "Mesmo sem indícios individualizados, o conjunto de manifestações, cruzado com o achado de auditoria, é insumo relevante para a melhoria institucional, porque sugere vulnerabilidade sistêmica que favorece a venda de facilidades. Diante da falta de indício individualizado, o encaminhamento adequado é o arquivamento do conjunto, sem comunicação à gestão, pois a ouvidoria não deve interferir no funcionamento da secretaria.",
+    "gabarito": "E",
+    "comentario": "Errado. A leitura agregada das denúncias está correta. O erro é o encaminhamento: o padrão recorrente deve ser levado à gestão (e às áreas de controle e integridade) como subsídio para corrigir o processo, por exemplo com fila cronológica e transparência dos prazos. Usar as manifestações para melhorar o serviço é função da ouvidoria e não é interferência indevida.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.5.2-05",
+    "topicoId": "2.1.5.2",
+    "textoBase": "Em auditorias realizadas em oito superintendências regionais de um mesmo órgão, a CGU encontrou o mesmo achado: pagamento de diárias sem comprovação de deslocamento, causado pela ausência de campo obrigatório no sistema nacional de concessão.",
+    "enunciado": "A recorrência do achado em várias unidades aponta causa sistêmica, ligada ao sistema e às normas centrais, e não a falhas isoladas de cada superintendência. Nesse caso, uma recomendação estruturante dirigida ao órgão central, para alterar o sistema e a norma, tende a ser mais efetiva que recomendações repetidas a cada unidade regional.",
+    "gabarito": "C",
+    "comentario": "Certo. Os resultados de controle servem à melhoria institucional quando se identifica a causa raiz. Achados repetidos indicam falha de desenho, e a correção na origem (sistema, norma) resolve para todas as unidades de uma vez.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.1.5.3-01",
     "topicoId": "2.1.5.3",
     "enunciado": "Um órgão que registra poucas denúncias não pode, apenas com base nesse dado, ser considerado de baixo risco, pois o baixo número pode refletir desconhecimento ou desconfiança em relação aos canais.",
@@ -284,6 +510,26 @@
     "enunciado": "Para avaliar se uma medida de integridade funcionou, é útil comparar a situação antes e depois de sua adoção e considerar explicações alternativas para eventuais mudanças nos indicadores.",
     "gabarito": "C",
     "comentario": "Certo. Comparações antes e depois são um ponto de partida, mas outras mudanças simultâneas (nova chefia, outro sistema, sazonalidade) podem explicar a variação. Leitura cuidadosa de evidências evita conclusões precipitadas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.5.3-04",
+    "topicoId": "2.1.5.3",
+    "textoBase": "Dois órgãos de porte semelhante registraram, em um ano, as seguintes ocorrências de assédio: o órgão A, 2 casos; o órgão B, 19 casos. O órgão B havia feito campanha de divulgação do canal, criado acolhimento especializado e passado a admitir relatos sem identificação.",
+    "enunciado": "Não se pode concluir, pelos números, que o órgão A tenha ambiente mais íntegro que o órgão B. A diferença pode refletir maior capacidade de detecção e maior confiança no canal do órgão B, de modo que baixa ocorrência registrada pode significar baixa detecção. Pesquisas de vitimização ou de clima ajudariam a distinguir as duas hipóteses.",
+    "gabarito": "C",
+    "comentario": "Certo. Registros administrativos medem a detecção, não a ocorrência real. Melhorar o canal tende a aumentar os registros no curto prazo. Para estimar a ocorrência, usam-se fontes independentes do canal, como pesquisas anônimas de vitimização e de clima.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.1.5.3-05",
+    "topicoId": "2.1.5.3",
+    "textoBase": "Um órgão com orçamento bilionário e milhares de contratos não instaurou processo disciplinar nem registrou denúncia de irregularidade nos últimos cinco anos. Seu dirigente cita esses números como prova da integridade da gestão.",
+    "enunciado": "A ausência de registros pode refletir baixa ocorrência, mas também baixa detecção, por exemplo por canais desconhecidos, medo de retaliação ou controles internos frágeis. Para distinguir as hipóteses, é útil comparar o órgão com outros de porte e risco semelhantes e examinar a existência e o funcionamento dos mecanismos de detecção. A ausência de processos e denúncias por cinco anos comprova a efetividade dos controles do órgão.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas e mostram por que a última não procede. Em organização desse porte e risco, zero registro é antes um sinal de alerta de baixa detecção, a investigar, do que prova de efetividade. Comparar com pares e testar os mecanismos de detecção ajuda a esclarecer.",
     "revisada": false,
     "origem": "ia"
   }

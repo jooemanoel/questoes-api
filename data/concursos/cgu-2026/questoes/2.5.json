@@ -27,6 +27,25 @@
     "origem": "ia"
   },
   {
+    "id": "2.5.1.1-04",
+    "topicoId": "2.5.1.1",
+    "enunciado": "Segundo o Referencial Técnico da Atividade de Auditoria Interna Governamental do Poder Executivo Federal, a auditoria interna tem o propósito de aumentar e proteger o valor organizacional, fornecendo avaliação, assessoria e aconselhamento baseados em risco. Ela contribui para o alcance dos objetivos da organização ao adotar abordagem sistemática e disciplinada para avaliar e melhorar a eficácia dos processos de governança, de gerenciamento de riscos e de controles internos.",
+    "gabarito": "C",
+    "comentario": "Certo. É o que dispõe a IN SFC nº 3/2017, alinhada à definição do IIA. A auditoria interna não se limita a apontar falhas: agrega valor ao avaliar e melhorar governança, riscos e controles, com abordagem sistemática e disciplinada.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.1.1-05",
+    "topicoId": "2.5.1.1",
+    "textoBase": "Uma auditoria sobre o processo de concessão de bolsas de pesquisa não encontrou irregularidades relevantes e concluiu que os controles eram adequados, com duas recomendações pontuais de melhoria.",
+    "enunciado": "Mesmo sem achados graves, o trabalho agrega valor, pois fornece à alta administração e à sociedade avaliação independente sobre a adequação dos controles e permite direcionar esforços a áreas de maior risco. A contribuição da auditoria interna para a governança mede-se essencialmente pelo número de irregularidades identificadas e pelo valor dos prejuízos apontados em cada trabalho.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta, e a segunda a contradiz. A auditoria contribui ao dar segurança razoável sobre governança, riscos e controles, ao apoiar melhorias e ao prevenir problemas. Medir o valor só por irregularidades encontradas incentiva trabalhos punitivos e ignora a função de avaliação e de melhoria.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.5.1.2-01",
     "topicoId": "2.5.1.2",
     "enunciado": "Avaliação e consultoria são os serviços típicos da auditoria interna governamental: a avaliação fornece análise objetiva de evidências, e a consultoria presta assessoramento, aconselhamento e serviços relacionados, com escopo acordado com a gestão.",
@@ -54,6 +73,35 @@
     "origem": "ia"
   },
   {
+    "id": "2.5.1.2-04",
+    "topicoId": "2.5.1.2",
+    "textoBase": "A unidade de auditoria interna de uma autarquia foi procurada pela diretoria, que pretende redesenhar o processo de concessão de bolsas e quer apoio para identificar riscos e controles adequados.",
+    "enunciado": "O pedido configura serviço de consultoria, cuja natureza e cujo escopo são acordados previamente com a gestão. Nesse tipo de serviço, para não comprometer a objetividade, a auditoria pode assessorar e recomendar, e a equipe pode assumir a implementação e a operação dos controles desenhados, desde que a diretoria concorde formalmente.",
+    "gabarito": "E",
+    "comentario": "Errado. A caracterização como consultoria, com escopo acordado, está correta. O erro está na implementação: o auditor não deve assumir responsabilidades de gestão, como implantar e operar controles, mesmo com concordância da gestão, porque isso compromete a independência e a objetividade em avaliações futuras do mesmo processo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.1.2-05",
+    "topicoId": "2.5.1.2",
+    "enunciado": "Segundo o Referencial Técnico da Atividade de Auditoria Interna Governamental do Poder Executivo Federal, a avaliação consiste na obtenção e na análise de evidências para fornecer opiniões ou conclusões independentes sobre um objeto de auditoria. A consultoria consiste em atividades de assessoramento, aconselhamento, treinamento e facilitação, cuja natureza e cujo escopo devem ser acordados previamente, destinadas a adicionar valor e aperfeiçoar os processos, sem que o auditor assuma responsabilidades de gestão.",
+    "gabarito": "C",
+    "comentario": "Certo. São as definições da IN SFC nº 3/2017. As duas modalidades preservam a independência: na consultoria, o auditor aconselha, mas a decisão e a implementação continuam com a gestão.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.1.2-06",
+    "topicoId": "2.5.1.2",
+    "textoBase": "Durante a avaliação de um contrato, a equipe da SFC identificou indícios de pagamentos por serviços não prestados e decidiu aprofundar o exame em procedimento de apuração.",
+    "enunciado": "A apuração busca examinar atos e fatos com indícios de ilegalidade ou irregularidade e produzir informações que subsidiem as instâncias competentes. Por isso, nessa etapa, a equipe da SFC deve assegurar contraditório e ampla defesa plenos aos envolvidos e concluir pela responsabilidade disciplinar individual de cada servidor, com indicação da penalidade cabível.",
+    "gabarito": "E",
+    "comentario": "Errado. A finalidade da apuração está correta. Mas a apuração pela auditoria não é processo sancionador: ela levanta e qualifica os fatos e os encaminha. A responsabilidade disciplinar e a penalidade são definidas em sindicância ou PAD, conduzidos pela correição, com contraditório e ampla defesa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.5.1.3-01",
     "topicoId": "2.5.1.3",
     "enunciado": "As três formas de atuação da SFC — avaliação, consultoria e apuração — possuem finalidades distintas, o que exige definir, no início de cada trabalho, qual delas é adequada ao problema.",
@@ -77,6 +125,24 @@
     "enunciado": "Achados de auditoria podem subsidiar a avaliação de políticas públicas e a atuação correcional, respeitadas as finalidades e as garantias de cada função.",
     "gabarito": "C",
     "comentario": "Certo. O mesmo achado pode alimentar a melhoria da política (gestão), a avaliação de resultados e, quando há indícios de ilícito, a admissibilidade correcional. Cada uso segue regras próprias.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.1.3-04",
+    "topicoId": "2.5.1.3",
+    "enunciado": "A Secretaria Federal de Controle Interno atua por meio de avaliação, consultoria e apuração. A avaliação fornece análise objetiva e opinião independente sobre governança, riscos e controles. A consultoria presta assessoramento com escopo acordado com a gestão. A apuração examina atos e fatos com indícios de ilegalidade ou irregularidade, e seus resultados podem subsidiar procedimentos correcionais e de responsabilização.",
+    "gabarito": "C",
+    "comentario": "Certo. As três formas de atuação têm finalidades diferentes: opinião independente (avaliação), apoio à melhoria com escopo negociado (consultoria) e exame de situações com indícios de irregularidade (apuração), cujos resultados alimentam a correição, a responsabilização de entes privados e outros órgãos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.1.3-05",
+    "topicoId": "2.5.1.3",
+    "enunciado": "Os trabalhos da Secretaria Federal de Controle Interno podem ter como objeto políticas públicas, programas de governo, órgãos e entidades, processos de trabalho e contratos. Seus resultados são comunicados aos gestores responsáveis e, conforme o caso, compartilhados com outras instâncias, como a área de correição da CGU, o Tribunal de Contas da União e o Ministério Público, respeitadas as restrições legais de acesso.",
+    "gabarito": "C",
+    "comentario": "Certo. A SFC atua sobre objetos variados, de políticas inteiras a contratos específicos. Os resultados servem à melhoria da gestão e, quando há indícios de irregularidade, alimentam as instâncias de responsabilização, com compartilhamento lícito.",
     "revisada": false,
     "origem": "ia"
   },
@@ -117,6 +183,34 @@
     "origem": "ia"
   },
   {
+    "id": "2.5.1.4-05",
+    "topicoId": "2.5.1.4",
+    "enunciado": "No Modelo das Três Linhas do Instituto dos Auditores Internos (2020), a gestão desempenha papéis de primeira e de segunda linha, voltados à entrega de produtos e serviços e ao apoio especializado no gerenciamento de riscos. A auditoria interna, como terceira linha, presta avaliação e assessoria independentes e objetivas e reporta-se primariamente à gestão executiva, de quem recebe as diretrizes de trabalho.",
+    "gabarito": "E",
+    "comentario": "Errado. A descrição dos papéis da gestão e da terceira linha está correta. O erro está no reporte: no modelo de 2020, a auditoria interna presta contas ao órgão de governança (como o conselho), e é essa relação que lhe garante independência em relação à gestão.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.1.4-06",
+    "topicoId": "2.5.1.4",
+    "textoBase": "Um servidor coordenou, até o mês passado, a área de pagamentos de um órgão. Ao ser lotado na auditoria interna, foi designado para avaliar justamente os controles do processo de pagamentos referentes ao período em que era coordenador.",
+    "enunciado": "A designação compromete a objetividade individual, pois o auditor avaliaria operações pelas quais foi responsável, situação de autorrevisão. A independência, por sua vez, refere-se à posição organizacional da atividade de auditoria, que deve reportar-se a instância que lhe permita atuar sem interferências. Segundo as normas internacionais, essa restrição se aplica a operações sob responsabilidade do auditor nos cinco anos anteriores.",
+    "gabarito": "E",
+    "comentario": "Errado. A autorrevisão e a distinção entre objetividade (individual) e independência (organizacional) estão corretas. Mas as normas do IIA presumem prejudicada a objetividade quando o auditor avalia atividade pela qual foi responsável no ano anterior, e não nos cinco anos anteriores.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.1.4-07",
+    "topicoId": "2.5.1.4",
+    "enunciado": "O ceticismo profissional é atitude que inclui mente questionadora e avaliação crítica das evidências, com atenção a condições que indiquem possíveis distorções, fraudes ou erros. Ele não pressupõe que a administração seja desonesta, nem que seja incontestavelmente honesta, e leva o auditor a buscar evidências corroborativas quando as explicações recebidas forem inconsistentes com outras informações.",
+    "gabarito": "C",
+    "comentario": "Certo. Ceticismo não é desconfiança sistemática: é exigir evidência suficiente e não aceitar explicações sem corroboração. A diligência profissional e a objetividade completam os atributos esperados do auditor.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.5.2.1-01",
     "topicoId": "2.5.2.1",
     "enunciado": "O ciclo de um trabalho de auditoria compreende o planejamento, a execução, a comunicação dos resultados e o monitoramento das recomendações.",
@@ -140,6 +234,35 @@
     "enunciado": "As questões de auditoria orientam a definição dos procedimentos e das evidências necessárias e devem estar alinhadas ao objetivo e ao escopo do trabalho.",
     "gabarito": "C",
     "comentario": "Certo. Na matriz de planejamento, cada questão se desdobra em informações requeridas, fontes, procedimentos e limitações. Questões vagas geram trabalho disperso.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.2.1-04",
+    "topicoId": "2.5.2.1",
+    "textoBase": "Na fase de planejamento de uma auditoria sobre o programa de distribuição de cestas básicas, a equipe definiu: objetivo, verificar se as cestas chegam às famílias elegíveis no prazo; escopo, entregas do último exercício em três estados; critérios, portaria do programa e prazos contratuais.",
+    "enunciado": "A partir do objetivo, a equipe deve formular questões de auditoria que orientem a coleta de evidências, como as que indagam se os beneficiários atendidos cumprem os requisitos de elegibilidade e se as entregas ocorrem nos prazos contratados. A matriz de planejamento costuma relacionar cada questão às informações requeridas, às fontes, aos procedimentos e às possíveis limitações.",
+    "gabarito": "C",
+    "comentario": "Certo. Objetivo, escopo, critérios e questões estruturam o planejamento. A matriz de planejamento liga cada questão às informações necessárias, às fontes, aos procedimentos e às limitações, o que dá foco ao trabalho e permite controlar sua qualidade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.2.1-05",
+    "topicoId": "2.5.2.1",
+    "enunciado": "O trabalho de auditoria interna governamental compreende as etapas de planejamento, execução, comunicação dos resultados e monitoramento. O monitoramento é etapa da execução, anterior à comunicação dos resultados, na qual a equipe verifica se os procedimentos planejados foram aplicados adequadamente.",
+    "gabarito": "E",
+    "comentario": "Errado. As quatro etapas estão corretas. O monitoramento ocorre depois da comunicação: acompanha a implementação das recomendações e os resultados alcançados pela gestão. Verificar a aplicação dos procedimentos é supervisão e controle de qualidade do próprio trabalho.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.2.1-06",
+    "topicoId": "2.5.2.1",
+    "textoBase": "Auditoria em programa de distribuição de cisternas constatou que 35% das cisternas entregues no último ano não estavam instaladas, embora o termo de execução exigisse a instalação em até 60 dias da entrega. A causa apontada foi a falta de equipes técnicas nos municípios, e o efeito, a manutenção das famílias sem acesso a água no período de seca.",
+    "enunciado": "Na estrutura do achado, a exigência de instalação em 60 dias é o critério, a situação de 35% das cisternas não instaladas é a condição, a falta de equipes técnicas é a causa, e a permanência das famílias sem acesso a água é o efeito. O achado resulta da diferença entre a condição encontrada e o critério estabelecido.",
+    "gabarito": "C",
+    "comentario": "Certo. Critério (o que deveria ser), condição (o que é), causa (por que ocorre) e efeito (consequência) são os atributos do achado. Identificar a causa orienta a recomendação; o efeito mostra a relevância.",
     "revisada": false,
     "origem": "ia"
   },
@@ -171,6 +294,24 @@
     "origem": "ia"
   },
   {
+    "id": "2.5.2.2-04",
+    "topicoId": "2.5.2.2",
+    "enunciado": "Na priorização de trabalhos de auditoria, o risco combina a probabilidade de eventos indesejados e seu impacto sobre os objetivos. A materialidade relaciona-se ao volume de recursos envolvidos, e a relevância diz respeito à importância do objeto para a sociedade e para a organização. Assim, pelo critério da relevância, priorizam-se os objetos com maior montante orçamentário.",
+    "gabarito": "E",
+    "comentario": "Errado. As definições de risco, materialidade e relevância estão corretas, mas a conclusão aplica o critério errado: priorizar pelo maior montante é materialidade. Pela relevância, um programa de pequeno orçamento pode ter prioridade alta, por exemplo quando afeta direitos de grupos vulneráveis.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.2.2-05",
+    "topicoId": "2.5.2.2",
+    "enunciado": "O plano anual de auditoria interna deve ser elaborado com base em avaliação de riscos, considerando o universo de objetos auditáveis, a materialidade, a relevância e a criticidade, além das expectativas da alta administração e de outras partes interessadas. Ao final do exercício, a unidade de auditoria elabora relatório anual que presta contas da execução do plano e dos resultados alcançados.",
+    "gabarito": "C",
+    "comentario": "Certo. O Plano Anual de Auditoria Interna (PAINT) e o Relatório Anual (RAINT) estruturam o ciclo de planejamento e de prestação de contas da auditoria interna no Executivo federal. A priorização por riscos orienta onde aplicar a capacidade limitada da unidade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.5.2.3-01",
     "topicoId": "2.5.2.3",
     "enunciado": "Ao apoiar a melhoria da gestão, a auditoria deve preservar a autonomia técnica dos gestores, que permanecem responsáveis pelas decisões e pela execução das medidas.",
@@ -194,6 +335,26 @@
     "enunciado": "Recomendações elaboradas em diálogo com a gestão tendem a ser mais exequíveis, sem que isso comprometa a independência das conclusões da auditoria.",
     "gabarito": "C",
     "comentario": "Certo. Ouvir a gestão (por exemplo, na discussão de achados e na manifestação sobre o relatório preliminar) melhora a qualidade das recomendações. As conclusões, porém, continuam sendo da auditoria, baseadas em evidências.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.2.3-04",
+    "topicoId": "2.5.2.3",
+    "textoBase": "Durante consultoria sobre controles de folha de pagamento, o gestor pediu à equipe da CGU que redigisse e assinasse a nova norma interna de concessão de adicionais, para garantir que a norma fosse 'à prova de auditoria'.",
+    "enunciado": "A equipe pode contribuir com análise de riscos, boas práticas e comentários à minuta elaborada pela gestão, mas não deve redigir e assinar a norma como se fosse responsável por ela. A decisão sobre o conteúdo e a responsabilidade pela norma permanecem com o gestor, e essa separação preserva a autonomia técnica do controle para avaliar, no futuro, a aplicação da norma.",
+    "gabarito": "C",
+    "comentario": "Certo. Apoiar a melhoria da gestão não significa cogerir. Quem decide e assina responde. Se a auditoria redigisse a norma, ficaria impedida de avaliá-la com objetividade (autorrevisão) e diluiria a responsabilidade do gestor.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.2.3-05",
+    "topicoId": "2.5.2.3",
+    "textoBase": "Um diretor pediu à unidade de auditoria interna que passasse a examinar e aprovar previamente as minutas de todos os contratos acima de R$ 1 milhão, como condição para a assinatura.",
+    "enunciado": "A auditoria interna pode, em consultoria, orientar a gestão sobre riscos e controles das contratações e contribuir para o aperfeiçoamento dos modelos de contrato. A aprovação prévia de atos de gestão, como condição para sua prática, é forma recomendada de consultoria, porque compartilha a responsabilidade pela decisão entre gestor e auditoria.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta. A aprovação prévia como condição para o ato insere a auditoria no processo decisório (cogestão), compromete a independência para avaliar depois e dilui a responsabilidade do gestor. A orientação deve preservar a decisão com quem tem a competência.",
     "revisada": false,
     "origem": "ia"
   },
@@ -225,6 +386,35 @@
     "origem": "ia"
   },
   {
+    "id": "2.5.3.1-04",
+    "topicoId": "2.5.3.1",
+    "enunciado": "A evidência de auditoria deve ser suficiente e adequada. A suficiência refere-se à quantidade de evidência, e a adequação, à sua relevância e confiabilidade. Em regra, a evidência obtida pelo próprio auditor, como em inspeção física, é mais confiável que a obtida indiretamente, e a evidência testemunhal obtida em entrevista com o gestor tende a ser mais confiável que a documental produzida por fonte externa independente.",
+    "gabarito": "E",
+    "comentario": "Errado. As definições e a primeira regra de confiabilidade estão corretas. O erro está no fim: a evidência testemunhal do próprio gestor é, em regra, menos confiável que a documental de fonte externa independente, porque o gestor tem interesse no resultado e a prova oral é mais frágil. Ela deve ser corroborada.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.3.1-05",
+    "topicoId": "2.5.3.1",
+    "textoBase": "Para verificar saldos de contas de um fundo, a equipe solicitou diretamente ao banco depositário a confirmação dos valores. Também recalculou os rendimentos e observou a rotina de conciliação executada pelos servidores.",
+    "enunciado": "A solicitação ao banco corresponde à confirmação externa, procedimento em que a evidência é obtida diretamente de terceiro independente, em regra com alta confiabilidade. O recálculo consiste em verificar a exatidão matemática de documentos ou registros, e a observação consiste em acompanhar a execução de um processo ou procedimento por outras pessoas.",
+    "gabarito": "C",
+    "comentario": "Certo. Inspeção, observação, indagação, confirmação externa, recálculo, reexecução e procedimentos analíticos são técnicas usuais. A confirmação externa tende a ser muito confiável, porque vem de fonte independente e chega diretamente ao auditor.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.3.1-06",
+    "topicoId": "2.5.3.1",
+    "textoBase": "O auditado negou à equipe acesso aos processos de pagamento de um dos contratos selecionados, alegando sigilo comercial.",
+    "enunciado": "A negativa caracteriza limitação de escopo, que deve ser registrada e comunicada, inclusive no relatório, com a indicação de seus efeitos sobre as conclusões. Quanto às evidências obtidas nos demais contratos, a suficiência diz respeito à sua relevância e confiabilidade, e a adequação, à quantidade de evidências necessária para sustentar as conclusões.",
+    "gabarito": "E",
+    "comentario": "Errado. O tratamento da limitação de escopo está correto (e o sigilo comercial não é oponível ao controle interno, conforme a Lei nº 10.180/2001). As definições estão trocadas: suficiência é a quantidade de evidência; adequação é a relevância e a confiabilidade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.5.3.2-01",
     "topicoId": "2.5.3.2",
     "enunciado": "Um sinal de risco, como um pagamento atípico identificado por cruzamento de dados, indica necessidade de aprofundamento, mas não constitui, por si só, conclusão de irregularidade.",
@@ -248,6 +438,26 @@
     "enunciado": "Quando as evidências obtidas são limitadas, o auditor deve reduzir o alcance de sua afirmação ou declarar a limitação, em vez de apresentar conclusão categórica.",
     "gabarito": "C",
     "comentario": "Certo. É a proporcionalidade da afirmação. Limitações de escopo ou de acesso a informações devem constar do relatório, para que o leitor saiba o grau de segurança da conclusão.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.3.2-04",
+    "topicoId": "2.5.3.2",
+    "textoBase": "Um painel de dados mostrou que uma empresa venceu 80% das licitações de um órgão em dois anos. A equipe verificou, em seguida, que três concorrentes frequentes tinham sócios em comum com a vencedora e apresentavam propostas com os mesmos erros de digitação.",
+    "enunciado": "A concentração de vitórias, isoladamente, é sinal de risco que justifica aprofundamento, mas pode ter explicação legítima, como a eficiência da empresa ou a escassez de fornecedores. Os vínculos societários e os erros idênticos nas propostas constituem evidências que reforçam a hipótese de conluio. A conclusão deve ser proporcional ao que as evidências sustentam, indicando indícios de fraude a serem apurados pelas instâncias competentes.",
+    "gabarito": "C",
+    "comentario": "Certo. O caso segue a gradação de sinal de risco, evidência e conclusão. Erros idênticos e sócios em comum são indícios fortes de propostas combinadas, mas a qualificação jurídica (fraude, ato lesivo) é feita em processo próprio. A afirmação deve ser proporcional à evidência.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.3.2-05",
+    "topicoId": "2.5.3.2",
+    "textoBase": "Uma trilha automatizada apontou 300 pagamentos de benefícios após a data de óbito registrada em cartório. A verificação de campo, em amostra, revelou que 80% dos casos decorriam de erros de registro do óbito, com o beneficiário vivo.",
+    "enunciado": "O resultado da trilha era sinal de risco, que precisava de verificação antes de se chegar a conclusões. A verificação mostrou que a maior parte dos alertas eram falsos positivos, o que recomenda calibrar a trilha e corrigir a fonte de dados. A conclusão do relatório deve ser proporcional às evidências, distinguindo os casos confirmados dos que permanecem pendentes de análise.",
+    "gabarito": "C",
+    "comentario": "Certo. Trilhas de dados geram alertas, não conclusões. Comunicar os 300 casos como fraude teria exposto pessoas vivas e comprometido a credibilidade do trabalho. A proporcionalidade da afirmação depende do aprofundamento feito.",
     "revisada": false,
     "origem": "ia"
   },
@@ -279,6 +489,26 @@
     "origem": "ia"
   },
   {
+    "id": "2.5.4.1-04",
+    "topicoId": "2.5.4.1",
+    "textoBase": "Um relatório de auditoria sobre concessão de benefícios relacionou nominalmente os 1.200 beneficiários com indício de pagamento indevido, com CPF e endereço, e foi publicado na íntegra no sítio do órgão.",
+    "enunciado": "A publicidade dos relatórios de auditoria é regra e favorece o controle social, mas deve ser compatibilizada com a proteção de dados pessoais. A listagem nominal com CPF e endereço de pessoas sobre as quais há meros indícios extrapola o necessário para comunicar o achado e expõe indevidamente pessoas que podem não ter cometido irregularidade. Comunicar o achado de modo agregado e restringir a lista nominal às áreas que farão a apuração atende à finalidade sem essa exposição.",
+    "gabarito": "C",
+    "comentario": "Certo. Publicidade e proteção de dados são compatíveis: o achado pode ser comunicado com números agregados e exemplos anonimizados, e a lista nominal fica com quem vai apurar. A LGPD (art. 6º, III) exige necessidade, e indício não é culpa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.4.1-05",
+    "topicoId": "2.5.4.1",
+    "textoBase": "Antes de finalizar o relatório, a equipe enviou ao gestor os achados preliminares. O gestor discordou de dois achados e apresentou documentos novos.",
+    "enunciado": "Ouvir o gestor sobre os achados preliminares favorece a precisão do relatório e a construção conjunta de soluções. Os documentos novos devem ser analisados e podem levar à revisão ou à manutenção dos achados. Para preservar a independência da auditoria, a manifestação do gestor deve ser excluída do relatório final, que deve trazer a posição da equipe sem o contraponto do auditado.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. A manifestação do gestor costuma constar do relatório final, com a análise da equipe, o que dá transparência ao contraditório e permite ao leitor conhecer as duas posições. Isso não fere a independência, já que a conclusão continua sendo da auditoria.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.5.4.2-01",
     "topicoId": "2.5.4.2",
     "enunciado": "Recomendações de auditoria devem atacar as causas dos problemas identificados, e não apenas seus sintomas, para reduzir a probabilidade de recorrência.",
@@ -302,6 +532,35 @@
     "enunciado": "Plano de ação, implementação, resultado e benefício são etapas distintas no acompanhamento de recomendações, e cada uma delas exige evidência própria.",
     "gabarito": "C",
     "comentario": "Certo. Plano: o que se pretende fazer. Implementação: o que foi feito. Resultado: o que mudou. Benefício: o valor gerado (financeiro ou não). O monitoramento deve verificar cada etapa com a evidência adequada.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.4.2-04",
+    "topicoId": "2.5.4.2",
+    "textoBase": "A CGU recomendou a um órgão que implantasse controle automatizado de óbitos na folha de pensões. O órgão apresentou plano de ação com prazos, implantou o controle seis meses depois e, no ano seguinte, deixou de pagar R$ 4 milhões a pensionistas falecidos.",
+    "enunciado": "No caso, o plano de ação é o compromisso do gestor com as medidas e os prazos; a implantação do controle corresponde à implementação da recomendação; e a redução de pagamentos indevidos é o resultado, que permite mensurar o benefício financeiro. O benefício decorrente da atuação do controle é contabilizado no momento em que o gestor aprova o plano de ação, por ser este o marco do compromisso formal.",
+    "gabarito": "E",
+    "comentario": "Errado. A distinção entre plano de ação, implementação e resultado está correta. O erro está no momento da contabilização: o benefício deve ser registrado quando efetivado e comprovado, depois da implementação, e não com a mera aprovação do plano, que é promessa e pode não se concretizar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.4.2-05",
+    "topicoId": "2.5.4.2",
+    "textoBase": "Uma auditoria identificou pagamentos em duplicidade a fornecedores, causados pela ausência de validação no sistema que impedisse o lançamento da mesma nota fiscal duas vezes.",
+    "enunciado": "Uma recomendação para que os servidores redobrem a atenção ao lançar notas fiscais tende a ser pouco efetiva, pois não ataca a causa identificada. Recomendação mais adequada é a implementação de validação sistêmica que impeça o lançamento em duplicidade, associada à recuperação dos valores pagos indevidamente. Recomendações vinculadas às causas aumentam a probabilidade de que o problema não se repita.",
+    "gabarito": "C",
+    "comentario": "Certo. Recomendações genéricas ('maior atenção', 'capacitar') raramente resolvem falhas de desenho. Se a causa é a ausência de um controle no sistema, a recomendação deve tratá-la. A recuperação dos valores corrige o efeito.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.4.2-06",
+    "topicoId": "2.5.4.2",
+    "enunciado": "Após a emissão das recomendações, o gestor elabora plano de ação, com medidas, responsáveis e prazos para implementá-las. O plano de ação deve ser elaborado pela equipe de auditoria, que fixa as medidas e os prazos a serem cumpridos pelo gestor, sob pena de responsabilização. O monitoramento verifica a implementação e os resultados, que podem gerar benefícios financeiros e não financeiros.",
+    "gabarito": "E",
+    "comentario": "Errado. A segunda frase contradiz a primeira, que está correta: o plano de ação é do gestor, que conhece a operação e responde pela implementação. A auditoria pode discutir o plano e avaliar se ele trata as causas, mas não o elabora nem o impõe.",
     "revisada": false,
     "origem": "ia"
   },
@@ -333,6 +592,26 @@
     "origem": "ia"
   },
   {
+    "id": "2.5.5.1-04",
+    "topicoId": "2.5.5.1",
+    "textoBase": "A ouvidoria da CGU registrou aumento de denúncias sobre um programa de transferência a municípios. A SFC usou a informação na seleção de municípios para avaliação, e a avaliação encontrou indícios de direcionamento de licitações.",
+    "enunciado": "O fluxo ilustra a integração entre as funções da CGU. As manifestações de ouvidoria funcionam como insumo para a matriz de riscos da auditoria, e os achados da auditoria podem subsidiar o juízo de admissibilidade correcional e a instauração de processos de responsabilização de pessoas jurídicas, observado o compartilhamento lícito de informações e a proteção da identidade dos denunciantes.",
+    "gabarito": "C",
+    "comentario": "Certo. Ouvidoria, auditoria, correição e integridade se alimentam mutuamente: as denúncias apontam riscos, a auditoria produz evidências e a correição e a responsabilização de entes privados tratam as condutas. A identidade dos denunciantes continua protegida ao longo do fluxo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.5.1-05",
+    "topicoId": "2.5.5.1",
+    "textoBase": "Relatório de auditoria da CGU apontou pagamento de horas extras não trabalhadas a doze servidores de uma superintendência, com base em cruzamento entre a folha e os registros de catraca.",
+    "enunciado": "O relatório é insumo relevante para o juízo de admissibilidade da área correcional, que avaliará se há elementos para instaurar procedimento disciplinar. Por ter sido produzido por equipe técnica com acesso a bases oficiais, o relatório de auditoria constitui, por si, prova suficiente para a aplicação de penalidades aos doze servidores, dispensando nova instrução.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta. A responsabilização disciplinar exige processo com contraditório e ampla defesa, no qual cada servidor pode explicar sua situação (compensações autorizadas, falhas da catraca). O relatório é notícia de fato e elemento de prova, não condenação pronta.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.5.5.2-01",
     "topicoId": "2.5.5.2",
     "enunciado": "Resultados de auditoria podem retroalimentar programas de integridade e a melhoria de serviços, por exemplo, ao revelar riscos recorrentes em determinados processos.",
@@ -356,6 +635,26 @@
     "enunciado": "O compartilhamento de informações entre as áreas da CGU deve ser lícito e observar a proteção da identidade de denunciantes e de dados pessoais.",
     "gabarito": "C",
     "comentario": "Certo. A integração entre auditoria, ouvidoria, correição e integridade é valiosa, mas cada dado compartilhado deve ter finalidade legítima e acesso restrito a quem precisa conhecê-lo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.5.2-04",
+    "topicoId": "2.5.5.2",
+    "textoBase": "Após avaliação que identificou falhas recorrentes no atendimento de um serviço, a CGU compartilhou os resultados com a ouvidoria do órgão avaliado e com a área de integridade, e informou à sociedade, em painel público, o estágio de implementação das recomendações.",
+    "enunciado": "A iniciativa usa os resultados do controle como insumo de melhoria de serviços e de integridade. O painel público de acompanhamento das recomendações funciona como devolutiva à sociedade e reforça o controle social, além de incentivar a implementação pelo gestor. Esse compartilhamento entre áreas é lícito, desde que respeite as restrições legais de acesso, como o sigilo de informações pessoais e de apurações em curso.",
+    "gabarito": "C",
+    "comentario": "Certo. A devolutiva pública e o compartilhamento com ouvidoria e integridade transformam achados em melhoria e geram pressão por implementação. O compartilhamento precisa respeitar sigilos legais, como dados pessoais e informações que comprometam apurações em andamento.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.5.5.2-05",
+    "topicoId": "2.5.5.2",
+    "textoBase": "A CGU firmou acordo de cooperação com a Polícia Federal e o Ministério Público Federal para atuação conjunta em casos de desvio de recursos federais transferidos a municípios.",
+    "enunciado": "A atuação integrada permite combinar as competências técnicas de auditoria da CGU com as competências investigativas e de persecução dos órgãos parceiros. O compartilhamento de informações deve observar as regras legais, de modo que dados sob sigilo continuem protegidos por quem os recebe e que o uso se vincule à finalidade que justificou o compartilhamento.",
+    "gabarito": "C",
+    "comentario": "Certo. Operações conjuntas são uma forma típica de integração da CGU com outros órgãos. O compartilhamento lícito exige base legal e preservação do sigilo, e o órgão que recebe a informação passa a responder por sua proteção.",
     "revisada": false,
     "origem": "ia"
   }

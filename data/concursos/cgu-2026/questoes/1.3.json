@@ -36,6 +36,25 @@
     "origem": "ia"
   },
   {
+    "id": "1.3.1.1-05",
+    "topicoId": "1.3.1.1",
+    "textoBase": "Uma auditora concluiu que a divulgação imediata de um relatório preliminar aumentaria a pressão pública sobre um gestor suspeito. Ela ponderou, porém, que o relatório continha dados ainda não confirmados e que a exposição precipitada poderia causar danos irreversíveis à reputação de pessoas possivelmente inocentes.",
+    "enunciado": "A ponderação da auditora combina elementos de distintas tradições éticas. A preocupação com os efeitos da divulgação remete ao consequencialismo, enquanto o respeito à dignidade das pessoas, que não devem ser tratadas como meio para pressionar alguém, remete à ética deontológica de matriz kantiana, segundo a qual certos deveres limitam a busca de bons resultados.",
+    "gabarito": "C",
+    "comentario": "Certo. O consequencialismo julga a ação pelos efeitos; a deontologia kantiana, por deveres e pela máxima de tratar a pessoa sempre como fim, nunca como mero meio. A ética pública aplicada costuma integrar as duas tradições, e também a ética das virtudes, como a prudência profissional da auditora.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.1.1-06",
+    "topicoId": "1.3.1.1",
+    "enunciado": "Na ética das virtudes, de matriz aristotélica, a virtude moral é disposição adquirida pelo hábito, consiste em um meio-termo entre o excesso e a falta e é orientada pela prudência (phronesis), a sabedoria prática de deliberar bem em situações concretas. Para Aristóteles, as virtudes morais são inatas e independem da prática, cabendo à educação revelá-las.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase descreve bem a ética das virtudes, e a última a contradiz: para Aristóteles, as virtudes morais não são inatas. Formam-se pelo hábito (tornamo-nos justos praticando atos justos). Na ética pública, isso sustenta a importância da prática reiterada e do exemplo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.3.2.1-01",
     "topicoId": "1.3.2.1",
     "enunciado": "Nos termos da Lei nº 8.112/1990, é dever do servidor cumprir as ordens superiores, exceto quando manifestamente ilegais.",
@@ -63,6 +82,35 @@
     "origem": "ia"
   },
   {
+    "id": "1.3.2.1-04",
+    "topicoId": "1.3.2.1",
+    "textoBase": "Um analista recebeu do chefe imediato ordem escrita para excluir de relatório de fiscalização um achado sobre sobrepreço, sob o argumento de que o tema seria tratado em outro trabalho. Não havia registro desse outro trabalho.",
+    "enunciado": "Nos termos da Lei nº 8.112/1990, é dever do servidor cumprir as ordens superiores, exceto quando manifestamente ilegais. Diante da ordem recebida, o analista deve abster-se de cumpri-la se a considerar manifestamente ilegal e levar as irregularidades de que tiver ciência ao conhecimento da autoridade superior ou, quando houver suspeita de envolvimento desta, a outra autoridade competente para apuração.",
+    "gabarito": "C",
+    "comentario": "Certo. São deveres do art. 116 da Lei nº 8.112/1990: cumprir ordens superiores, exceto quando manifestamente ilegais (IV), e levar irregularidades ao conhecimento da autoridade superior ou, se houver suspeita de envolvimento desta, de outra autoridade competente (VI, com redação da Lei nº 12.527/2011). A obediência hierárquica não alcança a ordem manifestamente ilegal.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2.1-05",
+    "topicoId": "1.3.2.1",
+    "enunciado": "Segundo a Lei nº 8.112/1990, é proibido ao servidor valer-se do cargo para lograr proveito pessoal ou de outrem, em detrimento da dignidade da função pública, e aceitar comissão, emprego ou pensão de estado estrangeiro. É vedado, ainda, participar de gerência ou administração de sociedade privada, personificada ou não personificada, bem como participar de sociedade privada na qualidade de acionista, cotista ou comanditário.",
+    "gabarito": "E",
+    "comentario": "Errado. O art. 117, X, da Lei nº 8.112/1990 proíbe a gerência ou administração de sociedade privada, mas ressalva expressamente a participação como acionista, cotista ou comanditário. As demais proibições estão corretas (art. 117, IX e XIII).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2.1-06",
+    "topicoId": "1.3.2.1",
+    "textoBase": "Um auditor concluiu, com base em evidências, que um programa não atingira suas metas. O coordenador da equipe, discordando, alterou a conclusão no relatório final sem registrar a divergência nem a justificativa.",
+    "enunciado": "A hierarquia permite ao superior revisar e decidir sobre o conteúdo final de um trabalho, mas a alteração de conclusões técnicas deve ser motivada e registrada, de modo a preservar a rastreabilidade e a manifestação técnica divergente. A autonomia técnica não equivale à insubordinação, e o dever de obediência não autoriza o superior a suprimir, sem fundamentação, o juízo técnico de seus subordinados.",
+    "gabarito": "C",
+    "comentario": "Certo. Autonomia técnica e hierarquia convivem: o superior decide, mas precisa motivar, e a divergência técnica deve ficar registrada nos papéis de trabalho. Alterar conclusões sem justificativa compromete a integridade do trabalho e a responsabilização de cada um.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.3.2.2-01",
     "topicoId": "1.3.2.2",
     "enunciado": "Se um colega solicita acesso a informações sigilosas de uma auditoria sem necessidade relacionada ao seu trabalho, a conduta ética esperada do servidor da CGU é negar o acesso e, se for o caso, orientar o colega sobre as regras de sigilo.",
@@ -86,6 +134,26 @@
     "enunciado": "Ao receber de gestor auditado convite para almoço custeado pela entidade durante os trabalhos de auditoria, o auditor deve recusá-lo, pois a situação pode comprometer a imparcialidade do trabalho ou a percepção de imparcialidade.",
     "gabarito": "C",
     "comentario": "Certo. Em controle, a aparência de independência importa tanto quanto a independência de fato: um benefício oferecido por quem será avaliado cria, no mínimo, risco reputacional e suspeita sobre as conclusões. A recusa educada é a conduta adequada.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2.2-04",
+    "topicoId": "1.3.2.2",
+    "textoBase": "Um servidor da CGU foi convidado por empresa auditada a proferir palestra remunerada sobre controle interno, em evento interno da empresa, enquanto a auditoria ainda estava em curso.",
+    "enunciado": "A aceitação do convite, ainda que fora do horário de expediente e mediante declaração de que não trataria da auditoria, não suscita questão ética relevante, porque a atividade de docência é compatível com o cargo e a remuneração seria paga em contrapartida a serviço efetivamente prestado.",
+    "gabarito": "E",
+    "comentario": "Errado. Atividades docentes podem ser compatíveis com o cargo, mas o contexto pesa: prestar serviço remunerado a quem está sob auditoria do próprio servidor compromete a imparcialidade e sua aparência. A Lei nº 12.813/2013 (art. 5º) trata como conflito prestar serviço a quem tenha interesse em decisão do agente. O caminho é recusar ou consultar previamente a área de ética.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2.2-05",
+    "topicoId": "1.3.2.2",
+    "textoBase": "Um servidor da CGU publicou em rede social pessoal comentários sobre auditoria em andamento em determinado município, com críticas ao prefeito e a menção a achados ainda não comunicados ao gestor.",
+    "enunciado": "A conduta é incompatível com os deveres de conduta de quem atua no controle, pois expõe informações de trabalho não concluído, antecipa juízos antes do contraditório do gestor e compromete a imagem de imparcialidade da instituição. O fato de a manifestação ter sido feita em perfil pessoal não afasta esses deveres, já que a conduta se relaciona diretamente com as atribuições do cargo.",
+    "gabarito": "C",
+    "comentario": "Certo. O servidor tem liberdade de expressão, mas não pode divulgar informações de trabalho em curso nem antecipar conclusões. O perfil pessoal não afasta os deveres de sigilo e de imparcialidade quando o conteúdo decorre do exercício do cargo.",
     "revisada": false,
     "origem": "ia"
   },
@@ -126,6 +194,35 @@
     "origem": "ia"
   },
   {
+    "id": "1.3.3.1-05",
+    "topicoId": "1.3.3.1",
+    "textoBase": "Uma servidora que integra comissão de planejamento de contratação de software recebe proposta para, depois de deixar o cargo, assumir diretoria em empresa do mesmo ramo, que pretende participar da licitação.",
+    "enunciado": "Conforme a Lei nº 12.813/2013, configura conflito de interesses, após o exercício do cargo, aceitar cargo de administrador ou conselheiro em pessoa jurídica que desempenhe atividade relacionada à área de competência do cargo ocupado, no período de doze meses contado da dispensa ou exoneração, salvo quando expressamente autorizado pela Comissão de Ética Pública ou pela Controladoria-Geral da União, conforme o caso.",
+    "gabarito": "E",
+    "comentario": "Errado. O art. 6º, II, da Lei nº 12.813/2013 fixa a quarentena em seis meses, e não doze. O restante está correto (alínea b), inclusive a autorização, da CEP ou da CGU, conforme o cargo. Enquanto está no cargo, a servidora deve comunicar a proposta e se afastar da contratação, porque negociar emprego com interessado já é situação de conflito.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3.1-06",
+    "topicoId": "1.3.3.1",
+    "enunciado": "Conforme a Lei nº 12.813/2013, configura conflito de interesses no exercício do cargo, entre outras situações, praticar ato em benefício de interesse de pessoa jurídica de que participe o agente público, seu cônjuge, companheiro ou parentes, consanguíneos ou afins, em linha reta ou colateral, até o terceiro grau, e que possa ser por ele beneficiada ou influir em seus atos de gestão. A ocorrência de conflito de interesses independe da existência de lesão ao patrimônio público.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 5º, IV, e parágrafo único, da Lei nº 12.813/2013. O conflito se configura sem lesão ao erário e sem recebimento de vantagem: o que a lei protege é a imparcialidade e a confiança na decisão pública.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3.1-07",
+    "topicoId": "1.3.3.1",
+    "textoBase": "Um analista técnico de nível superior de um ministério quer saber se pode prestar consultoria, nas horas vagas, a uma associação privada do setor em que atua.",
+    "enunciado": "Nos termos da Lei nº 12.813/2013, as consultas sobre conflito de interesses dos ocupantes de cargos de ministro, de natureza especial e de alta direção são avaliadas pela Comissão de Ética Pública. Nos demais casos, como o do analista, a competência é da comissão de ética setorial do respectivo órgão, a quem a consulta deve ser dirigida por meio do sistema eletrônico próprio.",
+    "gabarito": "E",
+    "comentario": "Errado. A competência da CEP para a alta administração (art. 8º, caput) está correta. Nos demais casos, a competência é da Controladoria-Geral da União (art. 8º, parágrafo único), e não das comissões de ética setoriais. A consulta e o pedido de autorização são feitos pelo SeCI.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.3.3.2-01",
     "topicoId": "1.3.3.2",
     "enunciado": "De acordo com a Lei nº 9.784/1999, a autoridade ou o servidor que incorrer em impedimento deve comunicar o fato à autoridade competente e abster-se de atuar, e a omissão do dever de comunicar o impedimento constitui falta grave para efeitos disciplinares.",
@@ -162,6 +259,35 @@
     "origem": "ia"
   },
   {
+    "id": "1.3.3.2-05",
+    "topicoId": "1.3.3.2",
+    "textoBase": "Em processo administrativo federal, a autoridade julgadora é casada com prima de segundo grau da parte interessada. Outro membro da comissão mantém inimizade pública e notória com o advogado do interessado.",
+    "enunciado": "Segundo a Lei nº 9.784/1999, há impedimento quando o servidor estiver litigando judicial ou administrativamente com o interessado ou com seu cônjuge ou companheiro, e suspeição quando tiver amizade íntima ou inimizade notória com algum dos interessados ou com os respectivos cônjuges, companheiros, parentes e afins até o terceiro grau. O indeferimento de alegação de suspeição poderá ser objeto de recurso, com efeito suspensivo.",
+    "gabarito": "E",
+    "comentario": "Errado. As hipóteses de impedimento (art. 18, III) e de suspeição (art. 20) estão corretas. O erro está no art. 21: o indeferimento da alegação de suspeição pode ser objeto de recurso, sem efeito suspensivo. Observe também que a prima de segundo grau (parente em 4º grau) não gera impedimento pela regra do terceiro grau.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3.2-06",
+    "topicoId": "1.3.3.2",
+    "textoBase": "Em processo administrativo para aplicação de multa a uma empresa, o servidor designado para decidir havia atuado, meses antes, como perito em processo judicial movido pela mesma empresa.",
+    "enunciado": "Segundo a Lei nº 9.784/1999, é impedido de atuar em processo administrativo o servidor que tenha participado ou venha a participar como perito, testemunha ou representante, ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parente e afins até o terceiro grau. A autoridade ou servidor que incorrer em impedimento deve comunicar o fato à autoridade competente, abstendo-se de atuar, e a omissão do dever de comunicar constitui falta grave, para efeitos disciplinares.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 18, II, e o art. 19 da Lei nº 9.784/1999. O impedimento gera presunção absoluta de parcialidade e impõe ao próprio servidor o dever de declará-lo. Omiti-lo é falta grave.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3.2-07",
+    "topicoId": "1.3.3.2",
+    "enunciado": "Na Lei nº 9.784/1999, as hipóteses de impedimento e de suspeição visam assegurar a imparcialidade de quem atua no processo. O impedimento estabelece presunção relativa de parcialidade, que pode ser afastada por prova em contrário apresentada pelo próprio servidor, ao passo que a suspeição, por envolver amizade íntima ou inimizade notória, estabelece presunção absoluta e obriga o afastamento ainda que não haja arguição.",
+    "gabarito": "E",
+    "comentario": "Errado. A finalidade dos institutos está correta, mas a natureza das presunções está invertida. O impedimento é objetivo e gera presunção absoluta: o servidor deve se afastar e comunicar. A suspeição é subjetiva, de presunção relativa, e pode ser arguida pelo interessado (art. 20), com recurso sem efeito suspensivo contra o indeferimento (art. 21).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.3.4.1-01",
     "topicoId": "1.3.4.1",
     "enunciado": "O assédio moral no trabalho caracteriza-se, em regra, por condutas abusivas reiteradas, como humilhações, isolamento e desqualificação, que atentam contra a dignidade do trabalhador e degradam o ambiente de trabalho.",
@@ -185,6 +311,35 @@
     "enunciado": "Garantir que quem relata assédio ou discriminação não sofra retaliação é condição para que os canais de denúncia sejam utilizados e para que os casos cheguem ao conhecimento da instituição.",
     "gabarito": "C",
     "comentario": "Certo. Se relatar gera represália, as pessoas se calam e o problema fica invisível (subnotificação). Proteção da identidade, medidas protetivas e responsabilização por retaliação são parte essencial de qualquer política de enfrentamento.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4.1-04",
+    "topicoId": "1.3.4.1",
+    "textoBase": "Uma coordenadora passou a designar sistematicamente um subordinado para tarefas incompatíveis com sua formação, criticá-lo em reuniões diante dos colegas e excluí-lo de comunicações da equipe, depois que ele recusou convite para participar de campanha política interna.",
+    "enunciado": "As condutas, por sua repetição e pela finalidade de desestabilizar e isolar o servidor, configuram assédio moral, que se distingue do conflito pontual de trabalho pela reiteração e pelo efeito degradante sobre as condições laborais. O fato de não haver conotação sexual nem ganho material para a coordenadora não afasta a caracterização.",
+    "gabarito": "C",
+    "comentario": "Certo. O assédio moral se caracteriza por condutas abusivas e reiteradas que atentam contra a dignidade e degradam as condições de trabalho. Não exige conotação sexual (traço do assédio sexual) nem vantagem para o assediador. Conflitos pontuais e críticas respeitosas ao desempenho, por si, não configuram assédio.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4.1-05",
+    "topicoId": "1.3.4.1",
+    "textoBase": "Um órgão federal pretende estruturar ações de prevenção ao assédio sexual, com capacitação de gestores, canais de acolhimento e campanhas periódicas.",
+    "enunciado": "A Lei nº 14.540/2023 instituiu o Programa de Prevenção e Enfrentamento ao Assédio Sexual e demais Crimes contra a Dignidade Sexual e à Violência Sexual no âmbito da administração pública, direta e indireta, da União, dos estados, do Distrito Federal e dos municípios, prevendo, entre outras medidas, a capacitação de agentes públicos e a divulgação de canais de denúncia. A iniciativa do órgão está alinhada às diretrizes desse programa.",
+    "gabarito": "C",
+    "comentario": "Certo. A Lei nº 14.540/2023 alcança a administração direta e indireta da União, dos estados, do DF e dos municípios e prevê capacitação, campanhas e canais de denúncia e acolhimento. Prevenir exige ações contínuas, não só punir.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4.1-06",
+    "topicoId": "1.3.4.1",
+    "enunciado": "No Código Penal, o crime de assédio sexual consiste em constranger alguém com o intuito de obter vantagem ou favorecimento sexual, prevalecendo-se o agente de sua condição de superior hierárquico ou de ascendência inerentes ao exercício de emprego, cargo ou função. Na esfera administrativa, adota-se o mesmo requisito de hierarquia, de modo que condutas de conotação sexual indesejada praticadas entre colegas de mesmo nível não se enquadram como assédio sexual.",
+    "gabarito": "E",
+    "comentario": "Errado. O tipo penal do art. 216-A do CP está correto. Na esfera administrativa e trabalhista, porém, o conceito é mais amplo: guias como o da CGU reconhecem o assédio sexual por intimidação ou ambiental, que pode ocorrer entre colegas sem relação hierárquica e gera responsabilização disciplinar.",
     "revisada": false,
     "origem": "ia"
   },
@@ -216,6 +371,26 @@
     "origem": "ia"
   },
   {
+    "id": "1.3.4.2-04",
+    "topicoId": "1.3.4.2",
+    "textoBase": "Uma servidora procurou a área de integridade e relatou, emocionada, que vinha sofrendo comentários humilhantes do chefe. O servidor que a atendeu ouviu o relato, explicou as opções de encaminhamento e as medidas de proteção disponíveis e registrou a manifestação.",
+    "enunciado": "A conduta do servidor está adequada. Na etapa de acolhimento, cabe escutar sem julgar, informar direitos e caminhos e registrar o relato, o que difere da verificação dos fatos, feita em procedimento próprio, e da eventual atribuição de responsabilidade. Acolher a pessoa não implica reconhecer, desde logo, a veracidade das imputações nem antecipar juízo sobre o acusado.",
+    "gabarito": "C",
+    "comentario": "Certo. Acolher, apurar e responsabilizar são etapas distintas. O acolhimento é humanizado e orientador e não exige provas. A apuração busca a verdade dos fatos com garantias a ambas as partes. A responsabilização decorre de processo com contraditório e ampla defesa. Misturar as etapas prejudica a vítima ou o acusado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4.2-05",
+    "topicoId": "1.3.4.2",
+    "textoBase": "Ao receber de uma servidora o relato de que sofria comentários de cunho sexual de um colega, a chefia convocou reunião com a equipe, expôs o caso e pediu ao acusado que se explicasse diante de todos.",
+    "enunciado": "A conduta da chefia é inadequada, pois mistura acolhimento, apuração e julgamento e expõe tanto a pessoa que relatou quanto o acusado. O encaminhamento adequado seria acolher a servidora de forma reservada, informá-la sobre canais e medidas de proteção e levar o relato à instância competente para apuração, que deve ouvir o acusado com garantia de defesa.",
+    "gabarito": "C",
+    "comentario": "Certo. A exposição pública revitimiza quem relatou, desestimula novos relatos e viola a presunção de inocência do acusado. Acolher em reserva, encaminhar e deixar a apuração com a instância competente protege ambos e preserva a prova.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.3.5.1-01",
     "topicoId": "1.3.5.1",
     "enunciado": "Quando as regras de integridade são formalmente adotadas, mas a liderança tolera ou pratica condutas contrárias a elas, a tendência é que os servidores sigam o exemplo observado, e não a norma escrita.",
@@ -239,6 +414,25 @@
     "enunciado": "Canais de orientação permitem que servidores esclareçam dúvidas éticas antes de agir, enquanto canais de relato permitem comunicar irregularidades; ambos contribuem para a integridade institucional.",
     "gabarito": "C",
     "comentario": "Certo. A orientação é preventiva (evita o desvio por desconhecimento) e o relato é detectivo (traz à tona o que já ocorreu). Programas de integridade maduros oferecem os dois, com confidencialidade e proteção contra retaliação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.5.1-04",
+    "topicoId": "1.3.5.1",
+    "textoBase": "Um órgão publicou código de conduta detalhado e criou canal de denúncias. Pesquisa de clima, porém, mostrou que 70% dos servidores acreditam que denunciantes sofrem represálias veladas, e que metas de produtividade são cobradas sem considerar a qualidade das análises.",
+    "enunciado": "O caso mostra desalinhamento entre as regras formais e as práticas organizacionais. A integridade como responsabilidade institucional exige coerência entre o que se declara e os incentivos efetivos, como metas, reconhecimento e tratamento de quem relata problemas. Nesse contexto, a efetividade do canal depende menos de sua existência formal que da confiança dos servidores na proteção contra retaliação.",
+    "gabarito": "C",
+    "comentario": "Certo. Códigos e canais são condições necessárias, não suficientes. Se os servidores temem retaliação e os incentivos premiam a quantidade em detrimento da qualidade, a cultura real contradiz a declarada. A medida de efetividade está na confiança e no comportamento, não na existência documental.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.5.1-05",
+    "topicoId": "1.3.5.1",
+    "enunciado": "A liderança exerce papel decisivo no ambiente ético das organizações, pois o exemplo dos dirigentes, chamado de tom no topo, sinaliza o que de fato é valorizado. As comissões de ética do Poder Executivo federal têm atuação educativa e consultiva, além de apurar desvios. Nos termos do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, a pena aplicável pela comissão de ética é a suspensão por até trinta dias.",
+    "gabarito": "E",
+    "comentario": "Errado. O papel da liderança e a função educativa e consultiva das comissões estão corretos. Mas a pena aplicável pela comissão de ética, segundo o Decreto nº 1.171/1994 (Capítulo II, XXII), é a censura. Suspensão é penalidade disciplinar da Lei nº 8.112/1990, aplicada em processo próprio.",
     "revisada": false,
     "origem": "ia"
   }

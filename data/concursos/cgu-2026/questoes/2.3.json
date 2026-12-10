@@ -27,6 +27,36 @@
     "origem": "ia"
   },
   {
+    "id": "2.3.1.1-04",
+    "topicoId": "2.3.1.1",
+    "textoBase": "Uma autoridade federal delegou a um diretor a competência para aplicar penalidades em contratos. O diretor aplicou multa a uma empresa, que recorreu. A autoridade delegante, então, avocou o julgamento do recurso.",
+    "enunciado": "Nos termos da Lei nº 9.784/1999, o ato de delegação especificará as matérias e os poderes transferidos e é revogável pela autoridade delegante, e as decisões adotadas por delegação considerar-se-ão editadas pelo delegante. A avocação temporária de competência atribuída a órgão hierarquicamente inferior é permitida em caráter excepcional e por motivos relevantes devidamente justificados.",
+    "gabarito": "E",
+    "comentario": "Errado. Pelo art. 14, § 3º, da Lei nº 9.784/1999, as decisões adotadas por delegação devem mencionar essa qualidade e consideram-se editadas pelo delegado, e não pelo delegante. O restante está correto: especificação e revogabilidade da delegação (art. 14, §§ 1º e 2º) e avocação excepcional (art. 15).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.1.1-05",
+    "topicoId": "2.3.1.1",
+    "textoBase": "Um secretário-executivo de ministério, sobrecarregado, pretende delegar ao diretor de uma autarquia vinculada, que não lhe é hierarquicamente subordinada, a análise de pedidos técnicos de credenciamento. Pretende também delegar ao seu chefe de gabinete a decisão dos recursos administrativos que lhe são dirigidos.",
+    "enunciado": "Segundo a Lei nº 9.784/1999, um órgão administrativo e seu titular podem delegar parte de sua competência a outros órgãos ou titulares, ainda que estes não lhe sejam hierarquicamente subordinados, quando for conveniente em razão de circunstâncias de índole técnica, social, econômica, jurídica ou territorial. Também podem ser objeto de delegação a decisão de recursos administrativos e a edição de atos de caráter normativo, desde que o ato de delegação seja publicado.",
+    "gabarito": "E",
+    "comentario": "Errado. A delegação a órgão não subordinado é admitida (art. 12), e a primeira pretensão é possível. Mas o art. 13 veda a delegação da edição de atos normativos, da decisão de recursos administrativos e das matérias de competência exclusiva. A segunda pretensão é ilegal.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.1.1-06",
+    "topicoId": "2.3.1.1",
+    "textoBase": "Por dez anos, um órgão aceitou determinado documento como comprovação de experiência em credenciamentos. Uma nova chefia passou a entender que o documento era insuficiente e propôs anular os credenciamentos concedidos com base nele.",
+    "enunciado": "Segundo a LINDB, a revisão, nas esferas administrativa, controladora ou judicial, quanto à validade de ato cuja produção já se houver completado levará em conta as orientações gerais da época, sendo vedado que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas. A nova interpretação pode valer para os casos futuros, com regime de transição quando indispensável.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 24 da LINDB, que protege a segurança jurídica contra a aplicação retroativa de nova interpretação. O art. 23 exige regime de transição quando a nova orientação impõe novo dever ou condicionamento de direito.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.3.1.2-01",
     "topicoId": "2.3.1.2",
     "enunciado": "Nos termos da Lei nº 9.784/1999, a motivação deve ser explícita, clara e congruente, podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, nesse caso, serão parte integrante do ato.",
@@ -50,6 +80,36 @@
     "enunciado": "A administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
     "gabarito": "C",
     "comentario": "Certo. É o art. 53 da Lei nº 9.784/1999, em linha com a Súmula 473 do STF (autotutela). Anulação: vício de legalidade, dever. Revogação: mérito, faculdade, apenas para atos válidos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.1.2-04",
+    "topicoId": "2.3.1.2",
+    "textoBase": "Em 2019, um órgão concedeu a um servidor gratificação calculada de forma incorreta, sem que houvesse má-fé do beneficiário. Em 2025, auditoria identificou o erro, e o órgão instaurou processo para anular o ato e cobrar os valores.",
+    "enunciado": "Segundo a Lei nº 9.784/1999, o direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé. No caso de efeitos patrimoniais contínuos, o prazo de decadência contar-se-á da percepção do primeiro pagamento. Assim, na situação narrada, a anulação ainda seria possível.",
+    "gabarito": "E",
+    "comentario": "Errado. A regra (art. 54 e § 1º da Lei nº 9.784/1999) está correta, mas a conclusão não: entre a concessão e o primeiro pagamento, em 2019, e a instauração em 2025 passaram mais de cinco anos, e não houve má-fé. O prazo decadencial se consumou, e a anulação já não é possível.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.1.2-05",
+    "topicoId": "2.3.1.2",
+    "textoBase": "Uma comissão de licitação desclassificou uma proposta em sessão pública, e a decisão foi comunicada verbalmente aos presentes. Não houve registro escrito dos fundamentos.",
+    "enunciado": "Segundo a Lei nº 9.784/1999, devem ser motivados os atos administrativos que neguem, limitem ou afetem direitos ou interesses e os que dispensem ou declarem a inexigibilidade de processo licitatório, entre outros. A motivação das decisões de órgãos colegiados e comissões ou de decisões orais constará da respectiva ata ou de termo escrito. Na situação narrada, a falta de registro dos fundamentos compromete a validade da decisão e o direito de recorrer.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 50, I e IV, e § 3º, da Lei nº 9.784/1999. Sem os fundamentos registrados, o licitante não sabe o que contestar, e o controle da decisão fica prejudicado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.1.2-06",
+    "topicoId": "2.3.1.2",
+    "textoBase": "Uma licença para exercício de atividade foi concedida a empresa que cumpria todos os requisitos legais. Meses depois, o novo gestor considerou a atividade inconveniente para a região e quis revogar a licença.",
+    "enunciado": "A administração pode anular seus próprios atos quando eivados de vício de legalidade e revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos. Atos com defeitos sanáveis que não acarretem lesão ao interesse público nem prejuízo a terceiros podem ser convalidados. No caso, a licença, por ser ato vinculado, pode ser revogada por razões de conveniência, desde que motivadamente.",
+    "gabarito": "E",
+    "comentario": "Errado. As regras de anulação, revogação e convalidação (arts. 53 e 55 da Lei nº 9.784/1999; Súmula 473 do STF) estão corretas. Mas atos vinculados, como a licença concedida a quem cumpre os requisitos, não se sujeitam a revogação por conveniência, porque não há margem de mérito a reavaliar e geram direito ao particular.",
     "revisada": false,
     "origem": "ia"
   },
@@ -81,6 +141,35 @@
     "origem": "ia"
   },
   {
+    "id": "2.3.2.1-04",
+    "topicoId": "2.3.2.1",
+    "textoBase": "Em processo administrativo disciplinar, a comissão ouviu cinco testemunhas sem intimar o acusado nem seu procurador. Depois, indeferiu pedido de perícia contábil formulado pela defesa, sob o fundamento genérico de que a prova seria protelatória.",
+    "enunciado": "A oitiva de testemunhas sem intimação do acusado viola o contraditório, porque lhe retira a possibilidade de acompanhar a produção da prova e de reinquiri-las. O indeferimento da perícia, por sua vez, é legítimo quando a prova for impertinente, desnecessária ou protelatória, mediante decisão fundamentada, e não com base em afirmação genérica. A ausência de advogado constituído pelo acusado também gera nulidade, por violação à ampla defesa.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras afirmações estão corretas (Lei nº 8.112/1990, art. 156, caput e § 1º). O erro está na última: pela Súmula Vinculante nº 5 do STF, a falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.2.1-05",
+    "topicoId": "2.3.2.1",
+    "enunciado": "No processo administrativo federal, o interessado pode, na fase instrutória e antes da tomada da decisão, juntar documentos e pareceres, requerer diligências e perícias e aduzir alegações. As provas propostas pelos interessados podem ser recusadas, mediante decisão fundamentada, quando ilícitas, impertinentes, desnecessárias ou protelatórias. Encerrada a instrução, o interessado tem o direito de manifestar-se no prazo máximo de quinze dias.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas (art. 38, caput e § 2º, da Lei nº 9.784/1999). O prazo para manifestação após o encerramento da instrução é de dez dias, salvo outro prazo legal (art. 44).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.2.1-06",
+    "topicoId": "2.3.2.1",
+    "textoBase": "Uma empresa multada em processo administrativo federal interpôs recurso pedindo a redução do valor. A autoridade julgadora, ao reexaminar os autos, entendeu que a multa deveria ser maior.",
+    "enunciado": "Segundo a Lei nº 9.784/1999, o órgão competente para decidir o recurso pode confirmar, modificar, anular ou revogar, total ou parcialmente, a decisão recorrida. Se da aplicação dessa regra puder decorrer gravame à situação do recorrente, este deverá ser cientificado para que formule suas alegações antes da decisão. Já na revisão do processo de que resulte sanção, não poderá resultar agravamento da sanção.",
+    "gabarito": "C",
+    "comentario": "Certo. O art. 64 admite a reformatio in pejus no recurso, desde que o recorrente seja ouvido antes. O art. 65, parágrafo único, a proíbe na revisão, cabível a qualquer tempo diante de fatos novos ou circunstâncias que justifiquem a inadequação da sanção.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.3.2.2-01",
     "topicoId": "2.3.2.2",
     "enunciado": "Procedimentos investigativos de natureza preparatória, como a sindicância investigativa, destinam-se a reunir informações sobre fatos e autoria e não resultam diretamente em sanção, razão pela qual não exigem contraditório pleno.",
@@ -104,6 +193,34 @@
     "enunciado": "Da sindicância prevista na Lei nº 8.112/1990 poderá resultar o arquivamento do processo, a aplicação de penalidade de advertência ou de suspensão de até 30 dias ou a instauração de processo disciplinar.",
     "gabarito": "C",
     "comentario": "Certo. É o art. 145 da Lei nº 8.112/1990. Essa sindicância, por poder resultar em penalidade, é acusatória (punitiva) e exige contraditório, diferentemente da sindicância meramente investigativa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.2.2-04",
+    "topicoId": "2.3.2.2",
+    "textoBase": "Uma corregedoria recebeu notícia de possível acumulação ilícita de cargos. Antes de instaurar processo disciplinar, realizou investigação preliminar sumária, consultando bases de dados e solicitando informações a outros órgãos, sem notificar o servidor.",
+    "enunciado": "A investigação preliminar tem natureza inquisitorial e finalidade de reunir elementos para o juízo de admissibilidade, razão pela qual dispensa contraditório e ampla defesa, que serão assegurados no processo acusatório eventualmente instaurado. Dela não pode resultar a aplicação de penalidade, e seu caráter sigiloso protege tanto a apuração quanto a reputação do investigado.",
+    "gabarito": "C",
+    "comentario": "Certo. Procedimentos investigativos (como a investigação preliminar sumária, regulada pela Portaria Normativa CGU nº 27/2022) servem para formar o juízo de admissibilidade, sem contraditório e sem sanção. O processo sancionador (sindicância acusatória ou PAD) exige contraditório e ampla defesa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.2.2-05",
+    "topicoId": "2.3.2.2",
+    "enunciado": "Nos termos da Lei nº 8.112/1990, da sindicância poderá resultar o arquivamento do processo, a aplicação de penalidade de advertência ou suspensão de até sessenta dias ou a instauração de processo disciplinar. O prazo para conclusão da sindicância não excederá trinta dias, podendo ser prorrogado por igual período, a critério da autoridade superior.",
+    "gabarito": "E",
+    "comentario": "Errado. Pelo art. 145, II, da Lei nº 8.112/1990, a sindicância pode resultar em suspensão de até trinta dias, e não de sessenta. Penalidades mais graves exigem PAD. O prazo de 30 dias, prorrogável por igual período (art. 145, parágrafo único), está correto.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.2.2-06",
+    "topicoId": "2.3.2.2",
+    "enunciado": "O processo administrativo disciplinar da Lei nº 8.112/1990 desenvolve-se nas fases de instauração, com a publicação do ato que constitui a comissão, de inquérito administrativo, que compreende instrução, defesa e relatório, e de julgamento. O prazo para a conclusão do processo não excederá sessenta dias, contados da publicação do ato que constituir a comissão, admitida a sua prorrogação por igual prazo.",
+    "gabarito": "C",
+    "comentario": "Certo. São os arts. 151 e 152 da Lei nº 8.112/1990. Diferentemente da investigação preliminar, o PAD é acusatório: após a instrução, há indiciação, citação para defesa escrita em dez dias (art. 161, § 1º), relatório e julgamento.",
     "revisada": false,
     "origem": "ia"
   },
@@ -135,6 +252,24 @@
     "origem": "ia"
   },
   {
+    "id": "2.3.3.1-04",
+    "topicoId": "2.3.3.1",
+    "enunciado": "Conforme a Constituição Federal, a fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder. Os responsáveis pelo controle interno, ao tomarem conhecimento de irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas da União, sob pena de responsabilidade subsidiária.",
+    "gabarito": "E",
+    "comentario": "Errado. O caput do art. 70 da CF está correto. O erro está no art. 74, § 1º: a omissão em dar ciência ao TCU gera responsabilidade solidária, e não subsidiária. Na solidariedade, o responsável pelo controle interno pode responder pelo débito juntamente com o gestor, sem benefício de ordem.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.3.1-05",
+    "topicoId": "2.3.3.1",
+    "enunciado": "O controle interno do Poder Executivo federal tem como órgão central a Controladoria-Geral da União, que atua também como órgão central dos sistemas de correição, de ouvidoria e de integridade no âmbito federal. A CGU integra a estrutura do Tribunal de Contas da União, como unidade auxiliar do controle externo exercido pelo Congresso Nacional.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta. A CGU integra o Poder Executivo federal; não faz parte do TCU, que é órgão de controle externo auxiliar do Congresso (art. 71 da CF). O controle interno apoia o controle externo (art. 74, IV), mas são estruturas distintas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.3.3.2-01",
     "topicoId": "2.3.3.2",
     "enunciado": "Entre as finalidades do sistema de controle interno previstas na Constituição Federal estão avaliar o cumprimento das metas do plano plurianual, a execução dos programas de governo e dos orçamentos, bem como avaliar os resultados quanto à eficácia e à eficiência da gestão orçamentária, financeira e patrimonial.",
@@ -158,6 +293,26 @@
     "enunciado": "A avaliação de políticas públicas pelo controle interno pode subsidiar decisões sobre a continuidade, o redesenho ou a ampliação de programas governamentais.",
     "gabarito": "C",
     "comentario": "Certo. Avaliações sobre desenho, implementação e resultados geram evidências úteis para a alocação de recursos e para o aperfeiçoamento das políticas, em apoio à tomada de decisão dos gestores.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.3.2-04",
+    "topicoId": "2.3.3.2",
+    "textoBase": "A CGU avaliou um programa de fomento à agricultura familiar e constatou que 30% dos recursos foram destinados a produtores fora do público-alvo, por falha na regra de elegibilidade do sistema, sem indício de dolo.",
+    "enunciado": "No contexto da avaliação da ação governamental, o resultado mais útil desse trabalho tende a ser a recomendação de aperfeiçoamento da regra de elegibilidade e dos controles do sistema, com acompanhamento de sua implementação, e não a instauração imediata de processos de responsabilização. A avaliação de políticas públicas busca subsidiar decisões de gestão, voltando-se para a eficácia, a eficiência e a efetividade da ação estatal.",
+    "gabarito": "C",
+    "comentario": "Certo. A avaliação produz informação para melhorar a política: diagnostica a causa (falha de regra), recomenda a correção e monitora a implementação. A responsabilização exige indícios de conduta irregular, que não aparecem no caso. Sem dolo, o problema é de desenho e de controles.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.3.2-05",
+    "topicoId": "2.3.3.2",
+    "textoBase": "Um programa de alfabetização de adultos tinha meta de formar 10 mil alunos por ano. Formou 10,5 mil, a um custo por aluno 30% inferior ao de programas semelhantes. Avaliação posterior mostrou que, dois anos depois, a maioria dos egressos não conseguia ler textos simples.",
+    "enunciado": "No caso, o programa foi eficiente, pois obteve os resultados com custo menor que o de referência. Foi também efetivo, pois superou a meta física de formandos. A eficácia, por sua vez, foi baixa, porque o programa não produziu a transformação esperada na vida dos participantes, que era a alfabetização duradoura.",
+    "gabarito": "E",
+    "comentario": "Errado. A eficiência está bem identificada, mas eficácia e efetividade estão trocadas. Superar a meta física é eficácia (alcance das metas). Não gerar alfabetização duradoura é falta de efetividade, isto é, de impacto na realidade que motivou a política.",
     "revisada": false,
     "origem": "ia"
   },
@@ -198,6 +353,25 @@
     "origem": "ia"
   },
   {
+    "id": "2.3.3.3-05",
+    "topicoId": "2.3.3.3",
+    "textoBase": "Em auditoria sobre a gestão de um hospital universitário, a equipe da CGU recomendou a substituição de um sistema de prontuário eletrônico por outro, que considerava superior, e fixou prazo para que o reitor assinasse o novo contrato.",
+    "enunciado": "A recomendação extrapola os limites do controle interno, porque a escolha da solução e a decisão de contratar cabem ao gestor, que detém autonomia e responde por suas decisões. A auditoria pode apontar riscos e deficiências do sistema atual e recomendar que o gestor avalie alternativas, sem lhe substituir a decisão. As recomendações do controle interno têm natureza vinculante, cabendo ao gestor que delas discorde pedir sua revisão ao órgão de controle antes de deixar de cumpri-las.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas: o controle não substitui a decisão do gestor (cogestão). O erro está na última: recomendações não são ordens. O gestor pode deixar de adotá-las, de modo fundamentado, assumindo o risco e a responsabilidade, sem depender de autorização do órgão de controle. O controle monitora e registra o risco assumido.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.3.3-06",
+    "topicoId": "2.3.3.3",
+    "enunciado": "No processo de prestação de contas anual ao Tribunal de Contas da União, quando exigido o exame pelo controle interno, este emite relatório e certificado de auditoria e parecer do dirigente do órgão de controle interno, e o ministro supervisor manifesta-se sobre as contas. O julgamento das contas cabe ao TCU, de modo que a atuação do controle interno subsidia, mas não substitui, a decisão do controle externo.",
+    "gabarito": "C",
+    "comentario": "Certo. A Lei nº 8.443/1992 (art. 9º) prevê relatório, certificado de auditoria e parecer do controle interno, além do pronunciamento do ministro. O TCU julga as contas (art. 71, II, da CF). As funções se complementam sem se confundir.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.3.3.4-01",
     "topicoId": "2.3.3.4",
     "enunciado": "Avaliar a gestão, apurar fatos e aplicar sanções são atividades distintas: a avaliação examina desempenho e controles, a apuração esclarece a ocorrência de irregularidades e a sanção depende de processo próprio, com garantias de defesa.",
@@ -225,6 +399,26 @@
     "origem": "ia"
   },
   {
+    "id": "2.3.3.4-04",
+    "topicoId": "2.3.3.4",
+    "textoBase": "Durante auditoria de contratos de tecnologia, a equipe encontrou e-mails sugerindo combinação de preços entre licitantes e participação de um servidor no esquema.",
+    "enunciado": "Diante dos achados, cabe à equipe de auditoria comunicar os indícios às instâncias competentes para apuração correcional, de responsabilização de pessoas jurídicas e, se for o caso, ao Ministério Público e à Polícia Federal, observando o compartilhamento lícito de informações. Compete à própria equipe, porém, aplicar as sanções cabíveis ao servidor e às empresas ao final da auditoria, para assegurar a celeridade.",
+    "gabarito": "E",
+    "comentario": "Errado. A comunicação às instâncias competentes e o compartilhamento lícito estão corretos. O erro está na última frase: a auditoria avalia e reporta. A sanção ao servidor depende de processo disciplinar e a sanção às empresas, de processo administrativo de responsabilização, ambos com contraditório e conduzidos por autoridades competentes.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.3.4-05",
+    "topicoId": "2.3.3.4",
+    "textoBase": "Durante auditoria, servidores da CGU obtiveram dados bancários de uma fundação de apoio, encaminhados pelo órgão auditado com indicação de sigilo, e os usaram para calcular despesas sem comprovação.",
+    "enunciado": "Segundo a Lei nº 10.180/2001, é vedado sonegar processo, documento ou informação aos servidores do Sistema de Controle Interno no exercício das atribuições inerentes às atividades de auditoria e fiscalização. O servidor deve guardar sigilo sobre os dados e informações a que tiver acesso em razão das funções, utilizando-os para a elaboração de pareceres e relatórios destinados à autoridade competente, sob pena de responsabilidade.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 26 da Lei nº 10.180/2001. O acesso amplo vem acompanhado do dever de sigilo e da vinculação do uso à finalidade do controle. Relatórios públicos devem apresentar os achados sem expor os dados protegidos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.3.4.1-01",
     "topicoId": "2.3.4.1",
     "enunciado": "Indício é um sinal que sugere a possível ocorrência de irregularidade, mas que ainda precisa ser confirmado ou afastado por meio de evidências adicionais.",
@@ -248,6 +442,35 @@
     "enunciado": "Uma falha de gestão pode decorrer de deficiências de processos, sistemas ou capacitação, sem que haja irregularidade dolosa ou responsabilidade pessoal a apurar.",
     "gabarito": "C",
     "comentario": "Certo. Nesses casos, a resposta adequada é a correção (recomendação de melhoria), e não a punição. Distinguir falha de gestão de irregularidade evita tanto a impunidade quanto a punição injusta.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.4.1-04",
+    "topicoId": "2.3.4.1",
+    "textoBase": "Uma equipe identificou que um contrato de manutenção predial foi pago sem a comprovação de parte dos serviços. Os fiscais alegaram excesso de contratos sob sua responsabilidade e falta de capacitação. Não havia indicação de benefício pessoal.",
+    "enunciado": "O pagamento sem comprovação dos serviços constitui irregularidade, pois contraria a exigência legal de liquidação da despesa. O fato de haver irregularidade não basta, porém, para imputar responsabilidade aos fiscais. Para isso, é preciso examinar a conduta de cada agente, o nexo causal com o resultado e a culpabilidade, consideradas as circunstâncias práticas, como a sobrecarga e a falta de capacitação alegadas.",
+    "gabarito": "C",
+    "comentario": "Certo. A Lei nº 4.320/1964 (arts. 62 e 63) exige a liquidação antes do pagamento. Irregularidade é a desconformidade objetiva; responsabilidade exige conduta, nexo e culpabilidade. A LINDB (arts. 22 e 28) manda considerar as circunstâncias práticas e limita a responsabilização pessoal ao dolo ou erro grosseiro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.4.1-05",
+    "topicoId": "2.3.4.1",
+    "textoBase": "Em três obras de escolas, a auditoria constatou: na escola A, atraso de oito meses causado por chuvas atípicas registradas pelo instituto meteorológico; na escola B, pagamento de medição com quantitativos superiores aos executados; na escola C, contrato assinado por servidor que é sócio oculto da construtora, conforme documentos obtidos.",
+    "enunciado": "A situação da escola A tende a configurar falha ou intercorrência de gestão, sem irregularidade, se o atraso foi tratado de forma adequada no contrato. A da escola B é irregularidade, por desconformidade com a regra de pagar o que foi executado. A da escola C reúne indícios de ilícito mais grave, cuja responsabilização depende de apuração com garantias, na qual se examinará a conduta e a culpabilidade do servidor.",
+    "gabarito": "C",
+    "comentario": "Certo. Fatos diferentes pedem qualificações diferentes: intercorrência justificada não é irregularidade; pagar acima do executado é irregularidade objetiva; vínculo oculto com a contratada é indício de ilícito (conflito de interesses, possível fraude). A responsabilidade exige processo próprio.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.4.1-06",
+    "topicoId": "2.3.4.1",
+    "enunciado": "Após a reforma de 2021 da Lei de Improbidade Administrativa, consideram-se atos de improbidade as condutas dolosas tipificadas na lei, sendo o dolo a vontade livre e consciente de alcançar o resultado ilícito. A mera divergência interpretativa da lei, baseada em jurisprudência, ainda que não pacificada, não configura improbidade. Os atos que causam lesão ao erário, contudo, continuam admitindo a modalidade culposa, quando houver negligência grave.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases refletem a Lei nº 8.429/1992 com a redação da Lei nº 14.230/2021 (art. 1º, §§ 1º, 2º e 8º). A reforma eliminou a improbidade culposa, inclusive no art. 10 (lesão ao erário). Condutas culposas podem gerar responsabilidade civil, administrativa ou de contas, mas não improbidade.",
     "revisada": false,
     "origem": "ia"
   },
@@ -288,6 +511,34 @@
     "origem": "ia"
   },
   {
+    "id": "2.3.4.2-05",
+    "topicoId": "2.3.4.2",
+    "textoBase": "Uma construtora pagou vantagem indevida a um servidor para obter aditivo contratual. O servidor foi demitido após processo disciplinar, e a empresa respondeu a processo administrativo de responsabilização.",
+    "enunciado": "Nos termos da Lei nº 12.846/2013, a pessoa jurídica responde objetivamente, nos âmbitos administrativo e civil, pelos atos lesivos praticados em seu interesse ou benefício. Seus dirigentes e administradores, por sua vez, serão responsabilizados por atos ilícitos na medida da sua culpabilidade. A multa, no processo administrativo, varia de 0,1% a 20% do faturamento bruto do último exercício anterior ao da instauração do processo, excluídos os tributos.",
+    "gabarito": "C",
+    "comentario": "Certo. A responsabilidade objetiva da pessoa jurídica está no art. 2º, a responsabilidade subjetiva dos dirigentes no art. 3º, § 2º, e a faixa da multa (0,1% a 20% do faturamento bruto, excluídos os tributos, nunca inferior à vantagem auferida quando estimável) no art. 6º, I. A demissão do servidor segue a Lei nº 8.112/1990, em processo próprio.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.4.2-06",
+    "topicoId": "2.3.4.2",
+    "enunciado": "Na responsabilização de pessoas jurídicas pela Lei nº 12.846/2013, as sanções administrativas, aplicadas em processo administrativo de responsabilização, são a multa e a publicação extraordinária da decisão condenatória. A dissolução compulsória da pessoa jurídica e a suspensão de suas atividades podem igualmente ser aplicadas pela autoridade administrativa no mesmo processo, quando comprovada a gravidade dos atos lesivos.",
+    "gabarito": "E",
+    "comentario": "Errado. As sanções administrativas estão corretas (art. 6º). O perdimento de bens, a suspensão ou interdição de atividades, a dissolução compulsória e a proibição de receber incentivos são sanções judiciais (art. 19), aplicadas em ação proposta pelos entes públicos ou pelo Ministério Público.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.4.2-07",
+    "topicoId": "2.3.4.2",
+    "enunciado": "Segundo a Lei nº 12.846/2013, o processo administrativo de responsabilização é conduzido por comissão designada pela autoridade instauradora e composta por dois ou mais servidores estáveis, que deve concluí-lo no prazo de cento e oitenta dias, prorrogável. À pessoa jurídica é concedido prazo de trinta dias para defesa, contados da intimação. Prescrevem em cinco anos as infrações, contados da data da ciência da infração ou, no caso de infração permanente ou continuada, do dia em que tiver cessado.",
+    "gabarito": "C",
+    "comentario": "Certo. São os arts. 10, caput e §§ 3º e 4º, 11 e 25 da Lei nº 12.846/2013. Note que a comissão do PAR tem dois ou mais servidores estáveis, enquanto a do PAD da Lei nº 8.112/1990 tem três.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.3.5.1-01",
     "topicoId": "2.3.5.1",
     "enunciado": "Diante de relato de assédio, medidas de proteção, como a alteração temporária de lotação, podem ser adotadas antes da conclusão da apuração, sem que isso represente juízo antecipado de culpa.",
@@ -320,6 +571,36 @@
     "enunciado": "No tratamento de denúncia de assédio, é recomendável promover, como primeira medida, a acareação imediata entre a vítima e o acusado, para esclarecer rapidamente os fatos.",
     "gabarito": "E",
     "comentario": "Errado. Colocar a vítima frente a frente com o acusado logo no início pode causar revitimização e intimidação. As orientações recomendam acolhimento, escuta qualificada e cautela na instrução, evitando exposição desnecessária.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.5.1-05",
+    "topicoId": "2.3.5.1",
+    "textoBase": "Uma servidora relatou à ouvidoria ter sofrido assédio sexual de seu chefe. A unidade de gestão de pessoas, ao saber do relato, removeu imediatamente a servidora para outro setor, sem consultá-la, para evitar contato com o acusado.",
+    "enunciado": "A medida, embora pretenda proteger, pode configurar revitimização, por impor à pessoa que relatou o ônus da mudança. Medidas de proteção devem ser adotadas preferencialmente com a concordância da vítima e podem incluir o afastamento cautelar do acusado, que, no processo disciplinar regido pela Lei nº 8.112/1990, ocorre por até sessenta dias, prorrogáveis por igual prazo, com suspensão da remuneração no período.",
+    "gabarito": "E",
+    "comentario": "Errado. O afastamento preventivo não suspende a remuneração. Remover a vítima sem consultá-la a penaliza e desencoraja relatos. O afastamento preventivo do acusado está no art. 147 da Lei nº 8.112/1990: até 60 dias, prorrogável por igual prazo, sem prejuízo da remuneração. Proteger não é concluir pela culpa: a apuração segue com garantias.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.5.1-06",
+    "topicoId": "2.3.5.1",
+    "textoBase": "Durante PAD que apura assédio moral, a comissão verificou que o acusado, chefe da unidade, vinha convocando testemunhas para conversas reservadas e alterando escalas dos subordinados que depuseram.",
+    "enunciado": "O afastamento preventivo previsto na Lei nº 8.112/1990 pode ser determinado pela autoridade instauradora como medida cautelar, para que o acusado não venha a influir na apuração da irregularidade. A medida não tem caráter punitivo nem antecipa a conclusão do processo, e o servidor afastado continua recebendo sua remuneração.",
+    "gabarito": "C",
+    "comentario": "Certo. O art. 147 da Lei nº 8.112/1990 prevê o afastamento preventivo para que o servidor não influa na apuração, por até 60 dias prorrogáveis, sem prejuízo da remuneração. É medida de proteção da apuração e das pessoas, não sanção.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.3.5.1-07",
+    "topicoId": "2.3.5.1",
+    "textoBase": "Uma servidora relatou assédio sexual. Após PAD com contraditório, a comissão concluiu não haver provas suficientes para responsabilizar o acusado, e o processo foi arquivado.",
+    "enunciado": "O arquivamento por insuficiência de provas não equivale à declaração de que os fatos não ocorreram. As medidas de acolhimento e de apoio à servidora podem continuar, e a apuração pode ser retomada diante de fatos novos. Por outro lado, o arquivamento implica reconhecer que o relato era falso, o que autoriza instaurar processo disciplinar contra a servidora por denunciação indevida.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. A última confunde insuficiência de provas com falsidade. Responsabilizar quem relatou exige demonstrar que ela sabia ser falsa a imputação (má-fé). Punir relatos não comprovados desestimularia denúncias e configuraria retaliação.",
     "revisada": false,
     "origem": "ia"
   }

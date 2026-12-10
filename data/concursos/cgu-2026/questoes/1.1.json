@@ -36,6 +36,35 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.1.1-05",
+    "topicoId": "1.1.1.1",
+    "textoBase": "Em determinado município, o prefeito recém-empossado, dotado de forte apelo popular, passou a anunciar medidas por meio de transmissões ao vivo, à margem dos procedimentos formais. Servidores de carreira resistiram a cumprir ordens verbais que contrariavam normas vigentes, invocando o dever de legalidade.",
+    "enunciado": "Sob a ótica weberiana, a situação revela tensão entre a dominação carismática, ancorada na devoção às qualidades extraordinárias do líder, e a dominação racional-legal, que repousa na crença na legalidade de regras estatuídas. A resistência dos servidores expressa a lógica da burocracia, na qual se obedece à ordem impessoal, e não à pessoa do governante.",
+    "gabarito": "C",
+    "comentario": "Certo. Weber distingue três tipos puros de dominação legítima: tradicional, carismática e racional-legal. Na racional-legal, obedece-se ao estatuto, e o próprio dirigente se submete às regras; a burocracia é sua forma mais pura. A situação descrita contrapõe o apelo carismático à ordem impessoal.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.1.1-06",
+    "topicoId": "1.1.1.1",
+    "textoBase": "Após eleição que trocou o partido no comando do Executivo federal, uma nova equipe ministerial assumiu, redefiniu prioridades e editou decretos. Servidores de carreira continuaram a operar os sistemas, a instruir processos e a prestar os serviços.",
+    "enunciado": "O caso permite distinguir o Estado, organização política permanente e soberana sobre um território; o governo, conjunto de órgãos e agentes que conduzem politicamente o Estado e fixam diretrizes, de caráter transitório; e a administração pública, aparelho instrumental que executa as decisões. Nessa distinção, cabe ao governo, e não à administração, o exercício neutro e permanente da função executiva, imune às mudanças eleitorais.",
+    "gabarito": "E",
+    "comentario": "Errado. As três definições estão corretas, mas a conclusão as inverte. O governo é transitório e político e muda com as eleições. A continuidade técnica e a execução neutra cabem à administração, como mostra a permanência dos servidores de carreira no caso.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.1.1-07",
+    "topicoId": "1.1.1.1",
+    "enunciado": "Robert Dahl caracteriza as poliarquias, regimes que se aproximam do ideal democrático, por duas dimensões: a contestação pública, ou liberalização, que se refere à possibilidade de oposição e de competição política, e a inclusividade, ou participação, que se refere à proporção da população habilitada a participar. Um regime com eleições competitivas, mas com sufrágio restrito a parcela pequena da população, seria uma oligarquia competitiva.",
+    "gabarito": "C",
+    "comentario": "Certo. Em Poliarquia (1971), Dahl cruza as duas dimensões: alta contestação e baixa inclusão dão a oligarquia competitiva; baixa contestação e alta inclusão, a hegemonia inclusiva; as duas altas, a poliarquia. É uma das bases da ideia de pluralismo político.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.2.1-01",
     "topicoId": "1.1.2.1",
     "enunciado": "Na concepção de poliarquia de Robert Dahl, duas dimensões são centrais para caracterizar os regimes democráticos: a contestação pública, ou competição, e o direito de participação, ou inclusão.",
@@ -72,6 +101,35 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.2.1-05",
+    "topicoId": "1.1.2.1",
+    "textoBase": "Um estudo comparou dois países. No país X, eleições periódicas são livres, mas o Judiciário e o tribunal de contas não conseguem impor sanções a ministros. No país Y, o parlamento aprova convocações de ministros, a corte de contas aplica multas e a imprensa atua sem censura.",
+    "enunciado": "Na tipologia de Guillermo O'Donnell, o país X apresenta accountability vertical eleitoral em funcionamento, mas déficit de accountability horizontal, que se refere ao controle exercido por agências estatais com autoridade legal para supervisionar e sancionar outras agências. A atuação da imprensa livre no país Y, por sua vez, é exemplo típico de accountability horizontal.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira parte está correta: eleições são accountability vertical eleitoral; parlamento, tribunais e cortes de contas exercem a horizontal. O erro está na imprensa: ela integra a accountability vertical (ou societal, na formulação de Smulovitz e Peruzzotti), pois atua de fora do Estado e não dispõe de poder legal de sanção.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.2.1-06",
+    "topicoId": "1.1.2.1",
+    "textoBase": "Uma câmara municipal com 21 vereadores tem duas mulheres e nenhum vereador negro em cidade majoritariamente negra. Um vereador argumenta que isso é irrelevante, porque os eleitos votam conforme o interesse de toda a população.",
+    "enunciado": "Na classificação de Hanna Pitkin, o argumento do vereador apoia-se na representação substantiva, que diz respeito à atuação do representante no interesse dos representados. A sub-representação de mulheres e de negros remete à representação descritiva, que se refere à semelhança de características entre representantes e representados. Estudos indicam que a representação descritiva pode influenciar a agenda e a confiança nas instituições.",
+    "gabarito": "C",
+    "comentario": "Certo. Pitkin distingue as representações formalista, descritiva, simbólica e substantiva. A descritiva (quem são os representantes) e a substantiva (o que fazem) se relacionam: autoras como Anne Phillips (política de presença) defendem que a presença de grupos sub-representados muda a agenda e a legitimidade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.2.1-07",
+    "topicoId": "1.1.2.1",
+    "enunciado": "A expressão presidencialismo de coalizão foi cunhada por Fernando Limongi, em 1988, para descrever a necessidade de o Presidente formar maiorias multipartidárias no Congresso. Argelina Figueiredo e Fernando Limongi sustentaram, depois, que os poderes de agenda do Executivo, como a iniciativa legislativa e as medidas provisórias, e a centralização dos trabalhos legislativos nos líderes partidários favorecem a governabilidade.",
+    "gabarito": "E",
+    "comentario": "Errado. A expressão é de Sérgio Abranches, em artigo de 1988. O restante está correto: Figueiredo e Limongi mostraram que os poderes de agenda do Executivo e a centralização nos líderes produzem disciplina e taxas altas de aprovação da agenda presidencial.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.3.1-01",
     "topicoId": "1.1.3.1",
     "enunciado": "Nos termos da Constituição Federal, a organização político-administrativa da República Federativa do Brasil compreende a União, os estados, o Distrito Federal e os municípios, todos autônomos.",
@@ -104,6 +162,36 @@
     "enunciado": "Segundo a literatura sobre burocracia de nível de rua, iniciada por Michael Lipsky, a discricionariedade dos agentes que atendem diretamente a população é irrelevante para os resultados das políticas, pois esses agentes apenas executam mecanicamente as normas definidas pelos formuladores.",
     "gabarito": "E",
     "comentario": "Errado. Lipsky mostrou o oposto: professores, policiais, assistentes sociais e atendentes exercem discricionariedade relevante ao interpretar normas, priorizar casos e lidar com recursos escassos. Na prática, eles “fazem” a política que chega ao cidadão, o que afeta a implementação de direitos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3.1-05",
+    "topicoId": "1.1.3.1",
+    "textoBase": "Um programa federal de transferência condicionada exige que os municípios atualizem cadastros e acompanhem condicionalidades de saúde e educação. Municípios de pequeno porte, com quadro técnico reduzido e rotatividade elevada, apresentam índices de gestão inferiores aos de capitais, embora recebam incentivos financeiros proporcionais ao desempenho.",
+    "enunciado": "O caso ilustra como as capacidades administrativas desiguais entre entes federados condicionam a implementação de políticas nacionais. Um desenho que vincula repasses ao desempenho pode, sem medidas compensatórias de apoio técnico, reforçar as assimetrias que pretende corrigir, porque os entes com menor capacidade tendem a receber menos recursos justamente onde a necessidade é maior.",
+    "gabarito": "C",
+    "comentario": "Certo. Incentivos por desempenho em federações heterogêneas tendem a premiar quem já tem capacidade estatal. Por isso, a coordenação federativa costuma combinar incentivos com apoio técnico, capacitação e critérios de equidade, sob pena de efeito regressivo, o chamado efeito Mateus.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3.1-06",
+    "topicoId": "1.1.3.1",
+    "textoBase": "A União editou lei com normas gerais sobre proteção ambiental. Anos antes, na ausência de lei federal, um estado havia editado lei própria sobre o tema, com regras que agora contrariam parte da norma federal.",
+    "enunciado": "A proteção do meio ambiente é matéria de competência legislativa concorrente da União, dos estados e do Distrito Federal, na qual a União estabelece normas gerais e os estados exercem competência suplementar. Inexistindo lei federal, os estados exercem competência legislativa plena. A superveniência de lei federal sobre normas gerais revoga a lei estadual no que lhe for contrário.",
+    "gabarito": "E",
+    "comentario": "Errado. O art. 24 da CF prevê a competência concorrente, as normas gerais da União (§ 1º), a suplementar dos estados (§ 2º) e a plena na ausência de lei federal (§ 3º). Mas, pelo § 4º, a lei federal superveniente suspende a eficácia da lei estadual no que lhe for contrário; não a revoga.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3.1-07",
+    "topicoId": "1.1.3.1",
+    "textoBase": "Agentes comunitários de saúde de uma capital, diante de metas de visitas incompatíveis com o número de famílias, passaram a priorizar domicílios mais acessíveis e a registrar visitas breves como completas.",
+    "enunciado": "O caso ilustra a burocracia de nível de rua, conceito de Michael Lipsky para os agentes que interagem diretamente com os cidadãos e exercem discricionariedade substancial na implementação. Diante de recursos escassos e de demandas ilimitadas, esses agentes desenvolvem rotinas de enfrentamento que, na prática, redefinem a política pública executada, o que mostra que a implementação também é espaço de produção da política.",
+    "gabarito": "C",
+    "comentario": "Certo. Para Lipsky, professores, policiais e agentes de saúde fazem política pública no balcão: com escassez de tempo e recursos, criam rotinas (racionamento, seleção de casos fáceis) que moldam o que o cidadão de fato recebe. Por isso, a análise da implementação de baixo para cima (bottom-up) os observa.",
     "revisada": false,
     "origem": "ia"
   },
@@ -153,6 +241,33 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.4.1-06",
+    "topicoId": "1.1.4.1",
+    "enunciado": "A Constituição Federal de 1988 elenca, entre os fundamentos da República, a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e a prevalência dos direitos humanos. Entre os objetivos fundamentais, figura a erradicação da pobreza e da marginalização e a redução das desigualdades sociais e regionais, bem como a garantia do desenvolvimento nacional.",
+    "gabarito": "E",
+    "comentario": "Errado. O quinto fundamento do art. 1º é o pluralismo político; a prevalência dos direitos humanos é princípio das relações internacionais (art. 4º, II). Os objetivos estão corretos: a erradicação da pobreza e a redução das desigualdades (art. 3º, III) e a garantia do desenvolvimento nacional (art. 3º, II) são objetivos fundamentais. Não confunda fundamentos (art. 1º), objetivos (art. 3º) e princípios das relações internacionais (art. 4º).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.4.1-07",
+    "topicoId": "1.1.4.1",
+    "enunciado": "Conforme a Constituição Federal, aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e a ampla defesa, com os meios e recursos a ela inerentes. São inadmissíveis, no processo, as provas obtidas por meios ilícitos, e ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 5º, LV, LVI e LVII, da CF. O contraditório e a ampla defesa alcançam expressamente o processo administrativo, o que fundamenta as garantias no processo disciplinar e no processo administrativo de responsabilização.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.4.1-08",
+    "topicoId": "1.1.4.1",
+    "enunciado": "Nos termos da Constituição Federal, o alistamento eleitoral e o voto são obrigatórios para os maiores de dezoito anos e facultativos para os analfabetos, para os maiores de sessenta e cinco anos e para os maiores de dezesseis e menores de dezoito anos. Os inalistáveis e os analfabetos são inelegíveis.",
+    "gabarito": "E",
+    "comentario": "Errado. Pelo art. 14, § 1º, II, b, da CF, o voto é facultativo para os maiores de setenta anos, e não de sessenta e cinco. O restante está correto, inclusive a inelegibilidade dos inalistáveis e dos analfabetos (art. 14, § 4º).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.5.1-01",
     "topicoId": "1.1.5.1",
     "enunciado": "Na formulação de Mark Moore, a criação de valor público exige alinhar três elementos: o valor substantivo a ser gerado para a sociedade, a legitimidade e o apoio político (ambiente autorizador) e a capacidade operacional para entregá-lo.",
@@ -189,6 +304,25 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.5.1-05",
+    "topicoId": "1.1.5.1",
+    "textoBase": "Uma secretaria estadual de saúde ampliou em 40% o número de consultas realizadas, superando a meta física pactuada. Pesquisa posterior, contudo, mostrou que o tempo de espera para cirurgias eletivas aumentou e que a confiança da população no serviço caiu.",
+    "enunciado": "Na perspectiva do valor público, proposta por Mark Moore, o êxito da gestão mede-se pela entrega de resultados que os cidadãos e seus representantes reconhecem como valiosos, o que abrange a legitimidade e a confiança na ação estatal. Por esse prisma, o cumprimento da meta de produção de consultas é suficiente para afirmar que houve geração de valor público.",
+    "gabarito": "E",
+    "comentario": "Errado. A descrição do valor público está correta, mas a conclusão não: produto (output) não equivale a resultado (outcome). Mais consultas com piora no acesso cirúrgico e queda de confiança indicam que a entrega física não gerou, por si, valor público. O modelo de Moore articula valor, legitimidade e apoio e capacidade operacional.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.5.1-06",
+    "topicoId": "1.1.5.1",
+    "enunciado": "Segundo a Constituição Federal, os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a finalidade de avaliar o cumprimento das metas previstas no plano plurianual e a execução dos programas de governo e dos orçamentos, comprovar a legalidade e avaliar os resultados da gestão, exercer o controle das operações de crédito, avais e garantias e julgar as contas dos administradores e demais responsáveis por dinheiros públicos.",
+    "gabarito": "E",
+    "comentario": "Errado. As finalidades do art. 74, I a III, da CF estão corretas. A quarta finalidade é apoiar o controle externo no exercício de sua missão institucional (inciso IV). Julgar as contas dos administradores é competência do TCU (art. 71, II).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.6.1-01",
     "topicoId": "1.1.6.1",
     "enunciado": "A definição de corrupção adotada pela Transparência Internacional, segundo a qual corrupção é o abuso do poder confiado para ganhos privados, abrange tanto agentes públicos quanto relações no setor privado.",
@@ -212,6 +346,35 @@
     "enunciado": "A apropriação privada de decisões públicas pode ocorrer sem transferência direta de dinheiro, como quando uma norma é redigida para favorecer interesses de um grupo específico em troca de apoio futuro.",
     "gabarito": "C",
     "comentario": "Certo. A vantagem indevida não precisa ser imediata nem em dinheiro: pode envolver apoio político, financiamento de campanha, cargos futuros (porta giratória) ou favores. O núcleo é o desvio da decisão pública para atender a interesse particular.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6.1-04",
+    "topicoId": "1.1.6.1",
+    "textoBase": "Um diretor de agência reguladora, sem receber vantagem pecuniária alguma, retardou deliberadamente a aprovação de norma técnica para favorecer empresa dirigida por seu antigo sócio, que precisava de tempo para adequar sua linha de produção.",
+    "enunciado": "A conduta descrita enquadra-se na noção de corrupção como abuso do poder confiado para obtenção de ganho privado, pois o ganho pode beneficiar terceiros ligados ao agente e não precisa consistir em dinheiro. A ausência de propina, contudo, desloca o caso para o campo da mera falha de gestão, já que a manipulação do tempo decisório é ato discricionário do diretor.",
+    "gabarito": "E",
+    "comentario": "Errado. A definição (abuso do poder confiado para ganho privado, inclusive de terceiros e sem pecúnia) está correta. O erro está em reclassificar o fato como falha de gestão: o retardamento intencional para favorecer um particular desvia a finalidade do poder. Discricionariedade não autoriza esse desvio, e falha de gestão pressupõe ausência de intenção de favorecer.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6.1-05",
+    "topicoId": "1.1.6.1",
+    "textoBase": "Em um país, ministros recebem recursos de empreiteiras para financiar campanhas em troca de alterar leis setoriais. Em outro, servidores de balcão cobram pequenas quantias para agilizar a emissão de licenças.",
+    "enunciado": "O primeiro caso exemplifica a grande corrupção, ou corrupção política, que envolve altos escalões e pode alterar a formulação de políticas e normas em favor de interesses privados. O segundo exemplifica a pequena corrupção, ou corrupção administrativa, presente nas interações cotidianas entre cidadãos e agentes encarregados de aplicar as regras. As duas formas podem coexistir e se reforçar.",
+    "gabarito": "C",
+    "comentario": "Certo. A distinção entre grande corrupção (alto escalão, captura de decisões e regras) e pequena corrupção (interações cotidianas na aplicação das regras) é clássica. A pequena corrupção, embora de valores baixos, afeta mais diretamente o acesso dos mais pobres aos serviços.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6.1-06",
+    "topicoId": "1.1.6.1",
+    "enunciado": "Robert Klitgaard sintetizou as condições da corrupção na fórmula C = M + D − A, em que M é o monopólio sobre a decisão e D, a discricionariedade do agente. Nessa fórmula, a responsabilização (accountability) soma-se ao monopólio e à discricionariedade como fator que eleva a corrupção, porque a exposição pública aumenta o valor das vantagens indevidas.",
+    "gabarito": "E",
+    "comentario": "Errado. A fórmula está correta, e nela a responsabilização (A) é subtraída: quanto mais transparência e prestação de contas, menor a corrupção esperada. As estratégias derivadas são reduzir monopólios, limitar e orientar a discricionariedade e aumentar a responsabilização.",
     "revisada": false,
     "origem": "ia"
   },
@@ -243,6 +406,26 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.6.2-04",
+    "topicoId": "1.1.6.2",
+    "textoBase": "Uma servidora responsável por analisar pedidos de licença ambiental descobriu que o cunhado é sócio minoritário de uma das empresas requerentes. Antes de examinar o processo, ela comunicou o fato à chefia e pediu redistribuição, o que foi feito.",
+    "enunciado": "A situação configurava potencial conflito de interesses, que se caracteriza pelo confronto entre interesses públicos e privados capaz de comprometer o interesse coletivo ou influenciar o desempenho da função. Como a servidora se afastou antes de atuar, não houve corrupção, e a gestão adequada do conflito, por meio de comunicação e redistribuição, demonstra que conflito de interesses e ato ilícito são fenômenos distintos.",
+    "gabarito": "C",
+    "comentario": "Certo. A Lei nº 12.813/2013 (art. 3º, I) define conflito de interesses como a situação gerada pelo confronto entre interesses públicos e privados que possa comprometer o interesse coletivo ou influenciar o desempenho da função. O conflito em si não é ilícito: ilícito é agir sem tratá-lo. Comunicar e se afastar é a gestão esperada.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6.2-05",
+    "topicoId": "1.1.6.2",
+    "textoBase": "O secretário de administração de um município nomeou o sobrinho para cargo em comissão de assessor. Em troca, o secretário de obras nomeou a cunhada do primeiro para função gratificada em sua pasta.",
+    "enunciado": "Conforme a Súmula Vinculante nº 13 do STF, a nomeação de parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor investido em cargo de direção, chefia ou assessoramento, para cargo em comissão ou de confiança ou função gratificada, viola a Constituição, compreendido o ajuste mediante designações recíprocas. O caso descreve nepotismo, inclusive na modalidade cruzada.",
+    "gabarito": "C",
+    "comentario": "Certo. A SV 13 alcança parentes até o terceiro grau (o sobrinho é colateral de 3º grau; a cunhada, afim de 2º grau) e o nepotismo cruzado (designações recíprocas). O STF tem afastado a súmula para cargos de natureza política, salvo fraude ou falta de qualificação, o que não é o caso de assessor.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.7.1-01",
     "topicoId": "1.1.7.1",
     "enunciado": "Na relação principal-agente aplicada à administração pública, a assimetria de informações entre os cidadãos (principal) e os agentes públicos (agente) cria oportunidades para que o agente persiga interesses próprios, o que justifica mecanismos de transparência, monitoramento e incentivos.",
@@ -266,6 +449,35 @@
     "enunciado": "Quando práticas irregulares são amplamente toleradas em uma organização, a corrupção pode tornar-se a norma social esperada, o que enfraquece o efeito dissuasório das regras formais e reforça redes de favorecimento.",
     "gabarito": "C",
     "comentario": "Certo. A corrupção também é um problema de ação coletiva: se todos esperam que os outros sejam corruptos, agir com integridade parece ingênuo ou custoso. Por isso as respostas eficazes atuam também sobre normas sociais e cultura organizacional, e não só sobre regras.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7.1-04",
+    "topicoId": "1.1.7.1",
+    "textoBase": "Um ministério contratou organização social para gerir hospitais. O contrato de gestão prevê metas de produção, mas o ministério só recebe relatórios elaborados pela própria contratada, sem auditoria independente, e não tem acesso aos sistemas de informação hospitalares.",
+    "enunciado": "No modelo principal-agente, o caso exemplifica assimetria de informação que favorece o agente. O risco de que a contratada, após firmado o contrato, reduza esforço ou manipule informações sem ser percebida corresponde à seleção adversa, problema típico de ação oculta que surge depois da celebração do vínculo.",
+    "gabarito": "E",
+    "comentario": "Errado. Comportamento oportunista depois do contrato, como reduzir esforço ou manipular relatórios, é risco moral (moral hazard), associado à ação oculta. A seleção adversa decorre de informação oculta antes do contrato, quando o principal não distingue bons e maus agentes. O diagnóstico de assimetria a favor do agente está correto.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7.1-05",
+    "topicoId": "1.1.7.1",
+    "textoBase": "Uma proposta de redução de tarifa de importação beneficiaria milhões de consumidores com economia individual pequena, mas reduziria a margem de poucas empresas do setor, que se mobilizaram e conseguiram barrar a proposta.",
+    "enunciado": "Segundo Mancur Olson, grupos pequenos, com interesses concentrados, organizam-se com mais facilidade que grupos grandes, com interesses difusos, porque nestes cada membro tende a se beneficiar do bem coletivo sem arcar com os custos da mobilização. Para superar o problema do carona, grupos grandes dependem de incentivos seletivos, isto é, benefícios ou sanções direcionados individualmente aos membros.",
+    "gabarito": "C",
+    "comentario": "Certo. A lógica da ação coletiva explica por que interesses concentrados prevalecem sobre os difusos. Incentivos seletivos (serviços para associados, sanções a quem não contribui) são a resposta de grupos grandes ao comportamento de carona.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7.1-06",
+    "topicoId": "1.1.7.1",
+    "enunciado": "Garrett Hardin descreveu a tragédia dos comuns, em que o uso individual racional de um recurso compartilhado leva à sua degradação. Elinor Ostrom, laureada com o Nobel de Economia, sustentou que essa tragédia se resolve pela privatização do recurso ou pela gestão estatal centralizada, descartando os arranjos de autogestão comunitária, que considerou instáveis.",
+    "gabarito": "E",
+    "comentario": "Errado. A tragédia dos comuns de Hardin está bem descrita. Ostrom mostrou o oposto: comunidades podem gerir recursos comuns de forma sustentável por regras próprias, com monitoramento, sanções graduais e mecanismos de resolução de conflitos, sem depender de mercado nem de Estado centralizado.",
     "revisada": false,
     "origem": "ia"
   },
@@ -297,6 +509,26 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.7.2-04",
+    "topicoId": "1.1.7.2",
+    "textoBase": "Durante a revisão de uma norma sobre agrotóxicos, a associação de produtores participou de audiências públicas registradas e apresentou estudos técnicos. Em paralelo, um consultor contratado pelo setor reuniu-se reservadamente com o relator da minuta, sem registro em agenda pública, e a versão final reproduziu literalmente trechos de documento entregue nessas reuniões.",
+    "enunciado": "A participação da associação nas audiências públicas, com contribuições registradas e passíveis de contraditório, é forma legítima de representação de interesses. Já as reuniões sem registro, somadas à incorporação literal do texto do setor, são sinais de risco de captura regulatória, que pede verificação, embora não bastem, por si, para concluir que houve ilícito.",
+    "gabarito": "C",
+    "comentario": "Certo. Representar interesses é legítimo quando é transparente, isonômico e sujeito a contraditório. A opacidade (agenda sem registro) e a reprodução literal do texto do regulado são sinais de alerta de captura, mas sinal de risco não é prova: conclusões sobre ilicitude exigem apuração.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7.2-05",
+    "topicoId": "1.1.7.2",
+    "textoBase": "Dois meses depois de deixar a diretoria colegiada de uma agência reguladora, um ex-diretor foi contratado como consultor por empresa do setor regulado.",
+    "enunciado": "A situação ilustra o risco da chamada porta giratória, em que a circulação de pessoas entre regulador e regulados pode favorecer a captura. A legislação das agências reguladoras federais impõe ao ex-dirigente impedimento de seis meses para atuar no setor regulado pela respectiva agência, período durante o qual ele permanece vinculado à agência e faz jus a remuneração compensatória.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 8º da Lei nº 9.986/2000 (redação da Lei nº 13.848/2019): quarentena de seis meses, com remuneração compensatória. O ex-diretor que presta serviço ao setor nesse prazo incorre em improbidade administrativa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.8.1-01",
     "topicoId": "1.1.8.1",
     "enunciado": "A corrupção pode distorcer a alocação de recursos públicos, favorecendo projetos que oferecem mais oportunidades de desvio, como grandes obras, em detrimento de gastos com maior retorno social.",
@@ -320,6 +552,24 @@
     "enunciado": "Os efeitos da corrupção tendem a ser regressivos, pois a população mais pobre depende mais dos serviços públicos e dispõe de menos recursos para buscar alternativas privadas quando esses serviços são degradados.",
     "gabarito": "C",
     "comentario": "Certo. Quem pode pagar recorre a escola, saúde e segurança privadas; quem não pode arca com a piora do serviço. Pequenas propinas para acessar serviços também pesam proporcionalmente mais na renda dos mais pobres. Assim, a corrupção aprofunda desigualdades e viola direitos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8.1-04",
+    "topicoId": "1.1.8.1",
+    "enunciado": "Estudos sobre os efeitos da corrupção apontam que ela tende a distorcer a composição do gasto público em favor de projetos de grande porte e difícil fiscalização, como obras de infraestrutura, em detrimento de despesas com manutenção, saúde e educação. Ao elevar custos de transação e criar barreiras à entrada, a corrupção reduz a concorrência e afeta de modo mais intenso os grupos que dependem dos serviços públicos.",
+    "gabarito": "C",
+    "comentario": "Certo. Trabalhos clássicos (Mauro; Tanzi e Davoodi) associam a corrupção ao desvio do gasto para investimentos de capital com maior margem para rendas, ao prejuízo de manutenção e serviços sociais, a custos de transação mais altos e a menos concorrência. Os mais pobres, mais dependentes dos serviços públicos, sofrem os efeitos de modo desproporcional.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8.1-05",
+    "topicoId": "1.1.8.1",
+    "enunciado": "A hipótese de que a corrupção funciona como graxa nas engrenagens sustenta que propinas podem acelerar procedimentos em ambientes de burocracia excessiva. Evidências empíricas confirmam essa hipótese de modo amplo: estudos com empresas mostram que as que pagam mais propinas gastam menos tempo com exigências burocráticas, porque os agentes deixam de criar entraves.",
+    "gabarito": "E",
+    "comentario": "Errado. A hipótese está corretamente descrita, mas as evidências tendem a refutá-la. Kaufmann e Wei mostraram que empresas que pagam mais propinas gastam mais tempo com burocratas, porque os agentes passam a criar entraves para extrair novos pagamentos. A corrupção é endógena à burocracia.",
     "revisada": false,
     "origem": "ia"
   },
@@ -351,6 +601,25 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.8.2-04",
+    "topicoId": "1.1.8.2",
+    "textoBase": "Após escândalo em contratos de merenda escolar, um estado criou força-tarefa que puniu servidores e empresas e recuperou parte dos valores. Dois anos depois, auditoria constatou que os mesmos fluxos de compra, sem segregação de funções nem pesquisa de preços estruturada, permaneciam inalterados.",
+    "enunciado": "O caso evidencia que responsabilização e reparação, embora necessárias, não substituem a prevenção. A estratégia anticorrupção eficaz articula prevenção, detecção, responsabilização e reparação, de modo que as causas identificadas nas apurações retroalimentem o redesenho dos controles. A manutenção dos fluxos vulneráveis indica que essa retroalimentação não ocorreu.",
+    "gabarito": "C",
+    "comentario": "Certo. As frentes de prevenção, detecção, responsabilização e reparação são complementares. Punir sem corrigir as causas (fluxos sem segregação de funções e sem pesquisa de preços) deixa intactas as oportunidades e incentiva a repetição. O aprendizado institucional depende de usar os achados das apurações para mudar os controles.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8.2-05",
+    "topicoId": "1.1.8.2",
+    "enunciado": "Conforme a Lei nº 12.846/2013, a celebração do acordo de leniência exige que a pessoa jurídica seja a primeira a manifestar interesse em cooperar para a apuração do ato ilícito, cesse seu envolvimento na infração, admita sua participação e coopere plena e permanentemente com as investigações. O acordo reduz em até dois terços o valor da multa aplicável e isenta a pessoa jurídica da obrigação de reparar integralmente o dano causado.",
+    "gabarito": "E",
+    "comentario": "Errado. Os requisitos (art. 16, § 1º) e a redução de até 2/3 da multa (art. 16, § 2º) estão corretos. Mas o art. 16, § 3º, diz que o acordo não exime a pessoa jurídica da obrigação de reparar integralmente o dano. A isenção alcança a publicação extraordinária da decisão e a proibição de receber incentivos, por exemplo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.8.3-01",
     "topicoId": "1.1.8.3",
     "enunciado": "Respostas anticorrupção mal calibradas podem gerar efeitos não pretendidos, como o chamado “apagão das canetas”, em que gestores evitam decidir por receio de responsabilização, prejudicando a execução de políticas públicas.",
@@ -374,6 +643,26 @@
     "enunciado": "A gravidade da corrupção justifica a flexibilização do devido processo legal, admitindo-se a aplicação de sanções antes do exercício do contraditório quando houver forte clamor público.",
     "gabarito": "E",
     "comentario": "Errado. Contraditório e ampla defesa são garantias constitucionais (art. 5º, LV, da CF) e não cedem ao clamor público. Medidas cautelares podem ser adotadas com fundamentação, mas a sanção exige processo regular. Respostas que violam garantias tendem a ser anuladas e minam a legitimidade do combate à corrupção.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8.3-04",
+    "topicoId": "1.1.8.3",
+    "textoBase": "Após operações policiais de grande repercussão, gestores de um órgão passaram a evitar decisões sobre contratos emergenciais, mesmo em situações de calamidade, com receio de responsabilização. Serviços essenciais foram interrompidos e o custo de contratações posteriores aumentou.",
+    "enunciado": "O fenômeno descrito é conhecido como apagão das canetas e constitui efeito não pretendido de respostas anticorrupção mal calibradas. Para mitigá-lo, a Lei de Introdução às Normas do Direito Brasileiro dispõe que o agente público responderá pessoalmente por suas decisões ou opiniões técnicas em caso de culpa leve, o que garante a uniformidade da responsabilização.",
+    "gabarito": "E",
+    "comentario": "Errado. O diagnóstico (apagão das canetas como efeito não pretendido) está correto. O erro está na LINDB: o art. 28 diz que o agente responde pessoalmente em caso de dolo ou erro grosseiro, justamente para não punir a culpa leve e assim reduzir a paralisia decisória.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8.3-05",
+    "topicoId": "1.1.8.3",
+    "textoBase": "Diante de indícios de superfaturamento em contrato de coleta de lixo, uma autoridade cogitou declarar imediatamente a nulidade do contrato, o que interromperia a coleta em uma cidade de 500 mil habitantes.",
+    "enunciado": "Segundo a LINDB, a decisão que, nas esferas administrativa, controladora ou judicial, decretar a invalidação de ato, contrato, ajuste, processo ou norma administrativa deverá indicar de modo expresso suas consequências jurídicas e administrativas. A resposta proporcional ao caso pode envolver a apuração dos fatos, a glosa de valores e a preparação de nova contratação, de modo a preservar a continuidade do serviço essencial.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 21 da LINDB. Respostas anticorrupção que paralisam serviços essenciais geram efeitos não pretendidos, como risco sanitário e contratações emergenciais caras. A Lei nº 14.133/2021 (art. 147) também manda ponderar o interesse público antes de declarar a nulidade de contrato.",
     "revisada": false,
     "origem": "ia"
   },
@@ -405,6 +694,25 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.9.1-04",
+    "topicoId": "1.1.9.1",
+    "textoBase": "Na segunda metade do século XX, alguns países do Leste Asiático combinaram burocracias meritocráticas, coesas e com fortes vínculos com o setor empresarial, metas de exportação e crédito direcionado condicionado a desempenho.",
+    "enunciado": "Peter Evans denominou autonomia inserida (embedded autonomy) a combinação, presente nesses arranjos, entre uma burocracia coesa e insulada de pressões clientelistas e uma densa rede de vínculos com atores privados. Nesse modelo, a concessão de incentivos é condicionada a contrapartidas de desempenho, o que distingue o Estado desenvolvimentista do Estado predatório.",
+    "gabarito": "C",
+    "comentario": "Certo. Em Embedded Autonomy (1995), Evans opõe o Estado desenvolvimentista, com burocracia weberiana coesa e inserida em redes com o empresariado, ao Estado predatório, que extrai rendas sem prover bens coletivos. A disciplina recíproca, com incentivos em troca de desempenho, é traço central dos casos asiáticos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9.1-05",
+    "topicoId": "1.1.9.1",
+    "enunciado": "Na abordagem das variedades de capitalismo, de Peter Hall e David Soskice, as economias de mercado liberais coordenam as atividades sobretudo por mercados competitivos e contratos formais, e as economias de mercado coordenadas recorrem mais a relações estratégicas entre empresas, sindicatos e associações. Nessa tipologia, Estados Unidos e Reino Unido são exemplos de economias coordenadas, e a Alemanha, de economia liberal.",
+    "gabarito": "E",
+    "comentario": "Errado. A distinção entre os dois tipos está correta, mas os exemplos estão trocados. Estados Unidos e Reino Unido são os casos típicos de economias de mercado liberais; a Alemanha, com negociação coletiva setorial e bancos ligados às empresas, é o caso típico de economia coordenada.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.9.2-01",
     "topicoId": "1.1.9.2",
     "enunciado": "Empresas estatais podem ser utilizadas para viabilizar investimentos de longo prazo e de alto risco em setores como infraestrutura e energia, nos quais o capital privado pode não atuar na escala desejada.",
@@ -428,6 +736,24 @@
     "enunciado": "A Lei nº 13.303/2016 (Lei das Estatais) estabelece regras de governança, transparência e gestão de riscos aplicáveis às empresas públicas e às sociedades de economia mista.",
     "gabarito": "C",
     "comentario": "Certo. A Lei nº 13.303/2016 trata do estatuto jurídico das estatais: requisitos para dirigentes e conselheiros, áreas de conformidade e gestão de riscos, auditoria interna, comitê de auditoria, carta anual de políticas públicas e regras próprias de licitações e contratos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9.2-04",
+    "topicoId": "1.1.9.2",
+    "enunciado": "Conforme a Lei nº 13.303/2016, a empresa pública e a sociedade de economia mista devem observar, entre outros requisitos de transparência, a elaboração de carta anual, subscrita pelos membros do Conselho Fiscal, com a explicitação dos compromissos de consecução de objetivos de políticas públicas. Esses compromissos devem estar em atendimento ao interesse coletivo ou ao imperativo de segurança nacional que justificou a autorização para a criação da estatal.",
+    "gabarito": "E",
+    "comentario": "Errado. Pelo art. 8º, I, da Lei nº 13.303/2016, a carta anual é subscrita pelos membros do Conselho de Administração, órgão de orientação estratégica, e não pelo Conselho Fiscal, que fiscaliza. No mais, o item está correto: a carta anual explicita os compromissos de política pública, que se vinculam ao relevante interesse coletivo ou ao imperativo de segurança nacional (CF, art. 173). Isso permite controlar se a estatal persegue a finalidade que justificou sua criação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9.2-05",
+    "topicoId": "1.1.9.2",
+    "enunciado": "Segundo a Lei nº 13.303/2016, as obrigações e responsabilidades que a empresa pública e a sociedade de economia mista assumirem em condições distintas das demais empresas do setor privado em que atuam deverão estar claramente definidas em lei ou regulamento, bem como previstas em contrato, convênio ou ajuste celebrado com o ente público competente, e ter seu custo e suas receitas discriminados e divulgados de forma transparente.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 8º, § 2º, da Lei nº 13.303/2016. A regra torna visíveis os custos das políticas públicas executadas por estatais, separando a lógica empresarial da missão pública e permitindo controlar a sustentabilidade da empresa.",
     "revisada": false,
     "origem": "ia"
   },
@@ -459,6 +785,26 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.9.3-04",
+    "topicoId": "1.1.9.3",
+    "textoBase": "Uma companhia estadual de saneamento atende municípios superavitários e deficitários. Uma proposta de reforma sugere separar os serviços em blocos por rentabilidade, concedendo à iniciativa privada os rentáveis e mantendo os demais com o Estado.",
+    "enunciado": "A proposta tensiona a universalização do serviço, porque o subsídio cruzado, que transfere recursos de áreas superavitárias para deficitárias, tende a ser desfeito quando os blocos são separados por rentabilidade. Para compatibilizar concorrência, finalidade pública e sustentabilidade fiscal, o novo marco do saneamento admite a prestação regionalizada, com agrupamento de municípios em blocos.",
+    "gabarito": "C",
+    "comentario": "Certo. A separação por rentabilidade compromete o subsídio cruzado, que sustenta a universalização em áreas pobres. A Lei nº 14.026/2020, que alterou a Lei nº 11.445/2007, previu a prestação regionalizada (blocos de municípios) justamente para dar viabilidade econômica ao atendimento conjunto de áreas rentáveis e não rentáveis.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9.3-05",
+    "topicoId": "1.1.9.3",
+    "textoBase": "Para garantir acesso à energia em comunidades isoladas, um governo avalia duas opções: elevar a tarifa dos consumidores urbanos para cobrir o custo dessas comunidades; ou pagar a diferença com recursos do orçamento, aprovados anualmente.",
+    "enunciado": "A primeira opção configura subsídio cruzado, e a segunda, subsídio orçamentário explícito. Ambas podem servir à universalização do serviço. O subsídio cruzado tende a ser mais transparente que o orçamentário, porque seu custo é submetido anualmente à deliberação do Legislativo e aparece na lei orçamentária.",
+    "gabarito": "E",
+    "comentario": "Errado. As classificações estão corretas, mas a comparação está invertida. O subsídio orçamentário é o mais transparente, por passar pelo orçamento e pelo Legislativo. O subsídio cruzado fica embutido nas tarifas, e quem paga em geral não percebe seu valor.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.9.4-01",
     "topicoId": "1.1.9.4",
     "enunciado": "Ressalvados os casos previstos na Constituição Federal, a exploração direta de atividade econômica pelo Estado só será permitida quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei.",
@@ -482,6 +828,24 @@
     "enunciado": "Incumbe ao poder público, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre por meio de licitação, a prestação de serviços públicos.",
     "gabarito": "C",
     "comentario": "Certo. É o art. 175, caput, da CF. A prestação pode ser direta ou delegada, mas a delegação por concessão ou permissão exige licitação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9.4-04",
+    "topicoId": "1.1.9.4",
+    "enunciado": "Nos termos da Constituição Federal, ressalvados os casos nela previstos, a exploração direta de atividade econômica pelo Estado só será permitida quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei. Como agente normativo e regulador da atividade econômica, o Estado exercerá as funções de fiscalização, incentivo e planejamento, sendo este determinante para o setor público e para o setor privado.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira parte reproduz o art. 173, caput, da CF. O erro está no art. 174: o planejamento é determinante para o setor público e indicativo para o setor privado. Isso preserva a livre iniciativa (art. 170), já que o Estado orienta, mas não impõe, o planejamento aos agentes privados.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9.4-05",
+    "topicoId": "1.1.9.4",
+    "enunciado": "Segundo a Constituição Federal, a ordem econômica funda-se na valorização do trabalho humano e na livre iniciativa e observa princípios como a função social da propriedade, a livre concorrência e a defesa do consumidor. Incumbe ao poder público, na forma da lei, a prestação de serviços públicos, diretamente ou sob regime de concessão ou permissão, dispensada a licitação quando houver interesse público devidamente justificado.",
+    "gabarito": "E",
+    "comentario": "Errado. O art. 170 da CF está corretamente descrito. Mas o art. 175 diz que a concessão ou permissão de serviços públicos se faz sempre por licitação. A Constituição não prevê dispensa por interesse público justificado.",
     "revisada": false,
     "origem": "ia"
   }

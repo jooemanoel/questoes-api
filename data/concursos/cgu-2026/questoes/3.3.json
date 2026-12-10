@@ -27,6 +27,35 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.1.1-04",
+    "topicoId": "3.3.1.1",
+    "textoBase": "Tabela ItemContrato(num_contrato, num_item, descricao_item, cnpj_fornecedor, razao_social_fornecedor), com chave primária composta por (num_contrato, num_item). Cada contrato tem um único fornecedor.",
+    "enunciado": "O atributo cnpj_fornecedor depende de parte da chave, o num_contrato, e não da chave inteira, o que viola a segunda forma normal. Já razao_social_fornecedor depende de cnpj_fornecedor, que não é chave, caracterizando dependência transitiva, incompatível com a terceira forma normal. A decomposição em tabelas de contratos, itens e fornecedores, ligadas por chaves estrangeiras, elimina as anomalias de atualização.",
+    "gabarito": "C",
+    "comentario": "Certo. Dependência de parte da chave composta viola a 2FN; dependência de atributo não chave viola a 3FN. Separar Contrato (com o CNPJ), Item e Fornecedor, com chaves estrangeiras, evita repetir a razão social em cada item e as inconsistências que isso causa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.1-05",
+    "topicoId": "3.3.1.1",
+    "textoBase": "Na tabela contrato, a chave estrangeira orgao_id foi criada com a regra ON DELETE CASCADE. Um administrador excluiu por engano um órgão de teste que tinha o mesmo código de um órgão real.",
+    "enunciado": "Com a regra de exclusão em cascata, a exclusão do órgão removeu também os contratos vinculados, o que pode causar perda de dados relevantes. Para entidades com valor histórico, como contratos, a regra RESTRICT ou NO ACTION, que impede a exclusão do registro referenciado, tende a ser mais segura, associada a exclusão lógica quando necessário. Restrições CHECK complementam a integridade, validando regras como valores não negativos.",
+    "gabarito": "C",
+    "comentario": "Certo. A cascata é útil para dependentes sem existência própria (itens de um rascunho), mas perigosa para registros com valor jurídico. RESTRICT obriga a tratar os dependentes antes. CHECK impõe regras de domínio no próprio banco.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.1-06",
+    "topicoId": "3.3.1.1",
+    "enunciado": "A forma normal de Boyce-Codd exige que todo determinante de dependência funcional não trivial seja chave candidata, sendo mais restritiva que a terceira forma normal. Em repositórios analíticos, adota-se com frequência a desnormalização deliberada. No modelo estrela, por exemplo, a tabela de fatos e as dimensões são altamente normalizadas, para evitar redundâncias e otimizar gravações transacionais.",
+    "gabarito": "E",
+    "comentario": "Errado. A definição da FNBC e a desnormalização em ambientes analíticos estão corretas. No modelo estrela, porém, as dimensões são desnormalizadas (atributos redundantes em uma só tabela), para simplificar e acelerar consultas analíticas. O modelo floco de neve normaliza as dimensões.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.1.2-01",
     "topicoId": "3.3.1.2",
     "enunciado": "Bancos de dados documentais armazenam registros como documentos semiestruturados, como JSON, permitindo que documentos de uma mesma coleção tenham estruturas diferentes.",
@@ -50,6 +79,26 @@
     "enunciado": "Bancos vetoriais são otimizados para armazenar vetores de alta dimensão e localizar os mais semelhantes a um vetor de consulta, o que os torna úteis em busca semântica.",
     "gabarito": "C",
     "comentario": "Certo. Usam índices de vizinhos mais próximos aproximados (ANN), trocando exatidão absoluta por velocidade. São o componente de recuperação típico em soluções de RAG.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.2-04",
+    "topicoId": "3.3.1.2",
+    "textoBase": "Um órgão avalia tecnologias para três necessidades: armazenar formulários de fiscalização cuja estrutura varia conforme o tipo de obra; manter sessões de usuários com expiração automática; e localizar pareceres semanticamente parecidos com um texto informado.",
+    "enunciado": "Para os formulários de estrutura variável, banco documental é opção adequada, por admitir documentos com campos distintos na mesma coleção. Para as sessões, banco chave-valor com tempo de expiração atende bem. Para os pareceres, banco ou índice vetorial permite busca por similaridade de representações vetoriais. Bancos chave-valor são indicados, ainda, para consultas ad hoc que filtram e agregam registros por diversos atributos.",
+    "gabarito": "E",
+    "comentario": "Errado. As três escolhas estão corretas. O erro está na última frase: bancos chave-valor são otimizados para acesso pela chave e são pouco adequados a consultas ad hoc por vários atributos, que são o ponto forte dos bancos relacionais (e, em parte, dos documentais com índices secundários).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.2-05",
+    "topicoId": "3.3.1.2",
+    "textoBase": "Em banco documental, uma equipe modela vistorias de obras. Cada vistoria tem até 30 fotos e um formulário. Cada obra pode acumular milhares de vistorias ao longo dos anos.",
+    "enunciado": "Incorporar o formulário e as referências às fotos no documento da vistoria é adequado, pois são dados lidos juntos e de tamanho limitado. Já incorporar as vistorias no documento da obra seria inadequado, porque o crescimento sem limite aumentaria o documento indefinidamente, podendo ultrapassar limites de tamanho e degradar o desempenho; nesse caso, as vistorias devem referenciar a obra.",
+    "gabarito": "C",
+    "comentario": "Certo. Em bancos documentais, incorporar (embedding) favorece dados acessados juntos e com crescimento limitado; referenciar convém a relações de crescimento ilimitado. No MongoDB, o documento tem limite de 16 MB.",
     "revisada": false,
     "origem": "ia"
   },
@@ -81,6 +130,25 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.1.3-04",
+    "topicoId": "3.3.1.3",
+    "textoBase": "A consulta de processos por número fica lenta em horários de pico, e a busca por palavras no texto das decisões usa WHERE texto LIKE '%termo%'.",
+    "enunciado": "No padrão cache-aside, a aplicação consulta o cache e, se não houver o dado, lê do banco e o grava no cache, com tempo de expiração; atualizações no processo devem invalidar a entrada correspondente. A busca com LIKE iniciado por curinga não aproveita índice B-tree comum. Motores de busca textual usam índice invertido e recursos como radicalização e remoção de palavras vazias, o que melhora a relevância.",
+    "gabarito": "C",
+    "comentario": "Certo. O cache-aside reduz a carga de leitura, mas exige uma política de invalidação ou expiração para não servir dados velhos. LIKE com curinga inicial obriga a varrer a tabela. O índice invertido mapeia termos para documentos e permite busca e ordenação por relevância.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.3-05",
+    "topicoId": "3.3.1.3",
+    "enunciado": "Na estratégia de cache com escrita direta (write-through), a aplicação grava primeiro no cache e, depois, de forma assíncrona, no banco de dados, o que reduz a latência de escrita, com risco de perda de dados se o cache falhar antes da gravação. Quando muitas requisições encontram ao mesmo tempo uma entrada expirada, pode ocorrer sobrecarga do banco, mitigável com bloqueio para recomputação única e variação aleatória do tempo de expiração.",
+    "gabarito": "E",
+    "comentario": "Errado. A descrição da sobrecarga por expiração simultânea (cache stampede) e suas mitigações está correta. O comportamento descrito na primeira frase é o da escrita posterior (write-behind ou write-back). No write-through, a gravação no cache e no banco ocorre de forma síncrona, antes da confirmação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.1.4-01",
     "topicoId": "3.3.1.4",
     "enunciado": "Para dados financeiros com regras rígidas de consistência e transações que envolvem várias entidades, bancos relacionais com suporte a transações ACID costumam ser escolha adequada.",
@@ -108,6 +176,26 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.1.4-04",
+    "topicoId": "3.3.1.4",
+    "textoBase": "Um sistema de prestação de contas armazena: lançamentos financeiros que exigem consistência forte; cerca de 2 milhões de comprovantes em PDF, de 2 MB em média; e registros de acesso consultados raramente, mas guardados por cinco anos.",
+    "enunciado": "Os lançamentos financeiros se ajustam a banco relacional com transações ACID. Os registros de acesso podem ir para armazenamento de menor custo, com políticas de ciclo de vida. Quanto aos comprovantes, o armazenamento como BLOB nas tabelas do banco transacional é a prática mais recomendada, por simplificar as cópias de segurança e garantir desempenho superior ao do armazenamento de objetos.",
+    "gabarito": "E",
+    "comentario": "Errado. As escolhas para lançamentos e registros de acesso estão corretas. Para cerca de 4 TB de PDFs, o usual é o armazenamento de objetos, com o banco guardando metadados e a referência ao arquivo. BLOBs volumosos no banco transacional aumentam o custo, o tempo de backup e a carga sobre o banco.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.4-05",
+    "topicoId": "3.3.1.4",
+    "textoBase": "Para identificar redes de empresas que participam juntas de licitações, a equipe precisa percorrer relações como sócio de, mesmo endereço de e participou com, em vários níveis de profundidade.",
+    "enunciado": "Bancos de dados orientados a grafos representam entidades como nós e relações como arestas e são adequados a consultas que percorrem relações em vários níveis, como encontrar empresas ligadas por sócios em comum até três saltos. Em banco relacional, a mesma consulta exige junções sucessivas ou consultas recursivas, que tendem a ficar complexas e custosas à medida que a profundidade aumenta.",
+    "gabarito": "C",
+    "comentario": "Certo. A escolha do armazenamento depende do padrão de consulta. Análise de vínculos societários, típica de trilhas de auditoria, é o caso clássico dos grafos. Em SQL, é possível com CTE recursiva, mas o custo cresce com a profundidade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.1.5-01",
     "topicoId": "3.3.1.5",
     "enunciado": "As propriedades ACID das transações são atomicidade, consistência, isolamento e durabilidade.",
@@ -131,6 +219,35 @@
     "enunciado": "Leituras não repetíveis ocorrem quando uma transação lê o mesmo registro duas vezes e obtém valores diferentes, porque outra transação confirmada o alterou entre as leituras.",
     "gabarito": "C",
     "comentario": "Certo. São impedidas a partir do nível REPEATABLE READ. Já as leituras fantasmas (novas linhas que aparecem em uma consulta repetida) são impedidas, pelo padrão SQL, no nível SERIALIZABLE.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.5-04",
+    "topicoId": "3.3.1.5",
+    "enunciado": "No padrão SQL, o nível de isolamento READ UNCOMMITTED admite leituras sujas. O nível READ COMMITTED impede leituras sujas e também leituras não repetíveis, mas admite leituras fantasmas. O nível REPEATABLE READ impede leituras não repetíveis, embora o padrão admita fantasmas, e o SERIALIZABLE impede os três fenômenos.",
+    "gabarito": "E",
+    "comentario": "Errado. O READ COMMITTED impede leituras sujas, mas admite leituras não repetíveis: a mesma linha lida duas vezes na transação pode mudar se outra transação confirmar uma alteração no intervalo. Os demais níveis estão corretamente descritos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.5-05",
+    "topicoId": "3.3.1.5",
+    "textoBase": "A transação T1 atualiza a conta A e depois a conta B; a transação T2, concorrente, atualiza B e depois A. Ambas ficaram aguardando uma à outra.",
+    "enunciado": "O caso configura impasse (deadlock) no banco de dados. Sistemas gerenciadores costumam detectá-lo e abortar uma das transações, que recebe erro e deve ser repetida pela aplicação. Atualizar os registros em ordem consistente, como por identificador crescente, e manter as transações curtas reduz a ocorrência de impasses.",
+    "gabarito": "C",
+    "comentario": "Certo. O banco detecta o ciclo de espera e escolhe uma vítima para abortar. A aplicação deve tratar o erro e repetir a transação. A ordem consistente de acesso quebra a espera circular, e transações curtas reduzem a janela de conflito.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.5-06",
+    "topicoId": "3.3.1.5",
+    "textoBase": "Uma regra exige ao menos um plantonista por dia. Dois plantonistas, em transações concorrentes, verificaram que havia dois escalados e retiraram o próprio nome. O banco opera com isolamento de snapshot (MVCC).",
+    "enunciado": "No controle de concorrência multiversão, leitores não bloqueiam escritores, pois cada transação lê uma versão consistente dos dados. O isolamento de snapshot impede a anomalia de escrita enviesada (write skew), como a descrita, porque cada transação enxerga um retrato consistente do banco no momento em que começou.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta. O caso é o exemplo clássico de write skew, que o isolamento de snapshot permite: cada transação leu dados válidos e alterou registros diferentes, sem conflito de escrita detectado. Para impedi-lo, usa-se SERIALIZABLE (como o SSI do PostgreSQL), bloqueio explícito (SELECT ... FOR UPDATE) ou restrição no banco.",
     "revisada": false,
     "origem": "ia"
   },
@@ -172,6 +289,36 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.1.6-05",
+    "topicoId": "3.3.1.6",
+    "codigo": "@Transactional\npublic void renomear(Long id, String nome) {\n  Servidor s = em.find(Servidor.class, id);\n  s.setNome(nome);\n}\n\n@Transactional\npublic Servidor atualizar(Servidor destacado) {\n  Servidor gerenciado = em.merge(destacado);\n  destacado.setLotacao(\"SFC\");\n  return gerenciado;\n}",
+    "enunciado": "Considere os métodos JPA apresentados. Em renomear, a entidade obtida por find está no estado gerenciado, e a alteração do nome será sincronizada com o banco no commit, por verificação de alterações (dirty checking), sem chamada explícita a métodos de gravação. Em atualizar, merge devolve uma instância gerenciada, e a alteração feita depois em destacado não será persistida, pois esse objeto continua destacado.",
+    "gabarito": "C",
+    "comentario": "Certo. Entidades gerenciadas são monitoradas pelo contexto de persistência, e as mudanças vão para o banco no flush ou no commit. O merge copia o estado do objeto destacado para uma instância gerenciada e a devolve. O argumento não passa a ser gerenciado, então mudanças posteriores nele são ignoradas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.6-06",
+    "topicoId": "3.3.1.6",
+    "codigo": "@Entity\nclass Convenio {\n  @OneToMany(mappedBy = \"convenio\", cascade = CascadeType.ALL, orphanRemoval = true)\n  private List<Parcela> parcelas = new ArrayList<>();\n\n  void removerParcela(Parcela p) {\n    parcelas.remove(p);\n    p.setConvenio(null);\n  }\n}",
+    "enunciado": "Considere a entidade JPA apresentada. Com cascade ALL, persistir um convênio novo persiste também as parcelas novas da coleção. Com orphanRemoval habilitado, a parcela retirada da coleção pelo método removerParcela é excluída do banco no momento da sincronização, por ter deixado de pertencer ao convênio.",
+    "gabarito": "C",
+    "comentario": "Certo. O cascade propaga as operações (persist, merge, remove) do pai para os filhos. O orphanRemoval apaga o filho desvinculado da coleção, o que é adequado quando a parcela não existe sem o convênio.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.6-07",
+    "topicoId": "3.3.1.6",
+    "codigo": "@Entity class Convenio {\n  @OneToMany(mappedBy = \"convenio\")\n  List<Parcela> parcelas = new ArrayList<>();\n}\n@Entity class Parcela {\n  @ManyToOne @JoinColumn(name = \"convenio_id\")\n  Convenio convenio;\n}\n// em transação, com convenio gerenciado:\nParcela nova = new Parcela();\nem.persist(nova);\nconvenio.getParcelas().add(nova);   // não chama nova.setConvenio(convenio)",
+    "enunciado": "Considere o código JPA apresentado. O lado dono da associação é Parcela, que contém a chave estrangeira, e o atributo mappedBy identifica o lado inverso em Convenio. Como a parcela foi incluída na coleção do convênio gerenciado, o provedor de persistência grava convenio_id na nova parcela no commit, ainda que nova.setConvenio não tenha sido chamado.",
+    "gabarito": "E",
+    "comentario": "Errado. A identificação do lado dono e do inverso está correta. Mas o JPA persiste a associação a partir do lado dono: alterar só a coleção do lado inverso não grava a chave estrangeira, e convenio_id fica nulo. É preciso definir nova.setConvenio(convenio), de preferência em métodos que sincronizem os dois lados.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.1.7-01",
     "topicoId": "3.3.1.7",
     "enunciado": "O problema N+1 ocorre quando uma consulta carrega N entidades e, em seguida, cada acesso a uma associação de carregamento tardio (lazy) dispara uma consulta adicional, totalizando N+1 consultas ao banco.",
@@ -208,6 +355,36 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.1.7-05",
+    "topicoId": "3.3.1.7",
+    "textoBase": "Uma tela lista 50 contratos e, para cada um, exibe o nome do órgão (associação @ManyToOne) e a quantidade de aditivos (associação @OneToMany). O log mostra 1 consulta para os contratos e 50 consultas para os aditivos.",
+    "enunciado": "O comportamento caracteriza o problema N+1, comum quando coleções de carregamento tardio são acessadas em laço. Consultas com JOIN FETCH ou grafos de entidade (@EntityGraph) carregam as associações necessárias de uma vez. Na JPA, associações @OneToMany são de carregamento tardio por padrão, assim como as @ManyToOne, o que explica o órgão não ter gerado consultas adicionais.",
+    "gabarito": "E",
+    "comentario": "Errado. O diagnóstico de N+1 e as soluções estão corretos. Mas, na JPA, @ManyToOne e @OneToOne são EAGER por padrão; @OneToMany e @ManyToMany são LAZY. O órgão não gerou consultas extras porque foi carregado de forma antecipada (ou já estava no contexto), não porque seria tardio.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.7-06",
+    "topicoId": "3.3.1.7",
+    "textoBase": "Uma API Spring Boot com spring.jpa.open-in-view=false lança LazyInitializationException ao serializar a coleção de aditivos de um contrato no controlador.",
+    "enunciado": "A exceção ocorre porque a coleção de carregamento tardio foi acessada depois do fechamento do contexto de persistência, ao término da transação no serviço. Soluções adequadas incluem carregar a coleção na consulta com JOIN FETCH ou grafo de entidade e mapear o resultado para DTO dentro do serviço. Reativar o open-in-view também evita a exceção, mas mantém a conexão aberta durante a renderização e pode esconder problemas de N+1.",
+    "gabarito": "C",
+    "comentario": "Certo. Sem sessão aberta, o proxy tardio não consegue carregar a coleção. Buscar o necessário na consulta e devolver DTOs resolve na origem. O open-in-view, ativo por padrão no Spring Boot com um aviso no log, prolonga o uso da conexão e mascara consultas extras.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.7-07",
+    "topicoId": "3.3.1.7",
+    "codigo": "@Query(\"select c from Contrato c join fetch c.aditivos\")\nPage<Contrato> listar(Pageable pagina);",
+    "enunciado": "Considere o método de repositório apresentado. O JOIN FETCH sobre a coleção evita o problema N+1 ao carregar contratos e aditivos em uma consulta. Como a paginação é traduzida para LIMIT e OFFSET na consulta SQL, o banco retorna exatamente os contratos da página solicitada, com desempenho equivalente ao de uma consulta paginada sem junção.",
+    "gabarito": "E",
+    "comentario": "Errado. O JOIN FETCH de fato evita o N+1. Mas, com junção em coleção, o LIMIT no SQL cortaria linhas de aditivos, não contratos. Por isso o Hibernate busca tudo e pagina em memória, emitindo aviso (HHH90003004), o que é grave em tabelas grandes. Alternativas: paginar os identificadores e buscar as coleções depois, ou usar @BatchSize.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.1.8-01",
     "topicoId": "3.3.1.8",
     "enunciado": "Considere o repositório Spring Data JPA apresentado. O framework deriva automaticamente a consulta a partir do nome do método, retornando as questões com o gabarito informado e marcadas como revisadas.",
@@ -236,6 +413,35 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.1.8-04",
+    "topicoId": "3.3.1.8",
+    "codigo": "public interface ContratoRepository extends JpaRepository<Contrato, Long> {\n  Page<Contrato> findByOrgaoSiglaAndAtivoTrue(String sigla, Pageable p);\n  Slice<Contrato> findByFornecedorCnpj(String cnpj, Pageable p);\n}",
+    "enunciado": "Considere o repositório Spring Data JPA apresentado. Os nomes dos métodos são convertidos em consultas derivadas, inclusive navegando pela associação orgao até o atributo sigla. O retorno Page fornece o total de elementos e de páginas, o que exige consulta adicional de contagem. O retorno Slice também executa a consulta de contagem, diferindo de Page por não expor o total.",
+    "gabarito": "E",
+    "comentario": "Errado. As consultas derivadas e o comportamento de Page estão corretos. Slice não executa contagem: busca um registro a mais que o tamanho da página para saber se existe a próxima (hasNext). Por isso é mais barato em tabelas grandes, como em rolagem infinita.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.8-05",
+    "topicoId": "3.3.1.8",
+    "codigo": "@Modifying(clearAutomatically = true)\n@Transactional\n@Query(\"update Contrato c set c.situacao = 'ENCERRADO' where c.fimVigencia < :hoje\")\nint encerrarVencidos(@Param(\"hoje\") LocalDate hoje);",
+    "enunciado": "Considere o método Spring Data JPA apresentado. A anotação @Modifying é necessária para consultas de atualização definidas com @Query, e o retorno indica a quantidade de registros afetados. A atualização em massa é executada diretamente no banco, sem passar pelo contexto de persistência, razão pela qual clearAutomatically limpa esse contexto após a execução, evitando entidades desatualizadas em memória.",
+    "gabarito": "C",
+    "comentario": "Certo. Updates JPQL em massa não atualizam as entidades já carregadas, que ficariam com o estado antigo. clearAutomatically resolve isso, e flushAutomatically grava antes as alterações pendentes. É preciso transação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.8-06",
+    "topicoId": "3.3.1.8",
+    "enunciado": "No Spring Data JPA, projeções baseadas em interface permitem consultar os atributos declarados, sem carregar a entidade inteira, reduzindo os dados trafegados. O método save, por sua vez, verifica se a entidade é nova: quando o identificador é gerado e está nulo, chama persist. Para entidade com identificador atribuído manualmente e não nulo, o método save chama persist e gera INSERT, inclusive se o registro já existir no banco.",
+    "gabarito": "E",
+    "comentario": "Errado. As projeções e o caso de identificador nulo estão corretos. Com identificador não nulo, a entidade é considerada não nova, e o save chama merge, que em geral faz um SELECT antes de decidir entre INSERT e UPDATE. Para evitar o SELECT extra com IDs atribuídos, pode-se implementar Persistable ou usar @Version.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.1.9-01",
     "topicoId": "3.3.1.9",
     "enunciado": "Em aplicações Spring, é comum declarar @Transactional nos métodos da camada de serviço, que coordenam regras de negócio envolvendo várias operações de persistência que devem ser concluídas ou desfeitas em conjunto.",
@@ -259,6 +465,16 @@
     "enunciado": "No Spring, a chamada de um método anotado com @Transactional a partir de outro método da mesma classe sempre inicia uma nova transação, pois o proxy intercepta todas as chamadas internas.",
     "gabarito": "E",
     "comentario": "Errado. Com o modelo padrão baseado em proxy, chamadas internas (this.metodo()) não passam pelo proxy, e a anotação do método chamado é ignorada (auto-invocação). A solução é mover o método para outro bean.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.1.9-04",
+    "topicoId": "3.3.1.9",
+    "textoBase": "Uma regra de negócio exige que não existam dois convênios ativos com o mesmo número no mesmo órgão. O serviço consulta se o número já existe e, se não existir, grava o novo convênio.",
+    "enunciado": "A verificação feita na aplicação, sem respaldo no banco, está sujeita a condição de corrida, pois duas requisições concorrentes podem passar pela consulta antes que alguma delas grave. Regras de integridade críticas, como a unicidade, devem ser garantidas também no banco de dados, por restrição única, e a aplicação deve tratar a violação, convertendo-a em resposta de erro adequada ao usuário.",
+    "gabarito": "C",
+    "comentario": "Certo. A checagem na aplicação melhora a mensagem de erro, mas não garante a regra sob concorrência. A restrição UNIQUE (ou um índice único parcial, para 'ativos') é a garantia, e a exceção de violação vira uma resposta clara, como 409.",
     "revisada": false,
     "origem": "ia"
   },
@@ -291,6 +507,25 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.2.1-04",
+    "topicoId": "3.3.2.1",
+    "textoBase": "Em uma sessão SQL, o analista executou: INSERT de três linhas; SAVEPOINT s1; UPDATE de uma linha; ROLLBACK TO SAVEPOINT s1; COMMIT. Em seguida, o administrador executou GRANT SELECT ON contrato TO auditor.",
+    "enunciado": "Ao final da transação, as três inserções foram confirmadas e a atualização foi desfeita, pois o retorno ao ponto de salvamento descarta o que foi feito depois dele e preserva o que veio antes. O comando GRANT pertence à linguagem de controle de dados (DCL), ao lado do REVOKE, enquanto INSERT e UPDATE são comandos de manipulação de dados (DML).",
+    "gabarito": "C",
+    "comentario": "Certo. ROLLBACK TO SAVEPOINT desfaz o que veio depois do ponto e mantém a transação aberta; o COMMIT confirma o restante. GRANT e REVOKE são DCL; INSERT, UPDATE e DELETE são DML; CREATE, ALTER e DROP são DDL.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.2.1-05",
+    "topicoId": "3.3.2.1",
+    "enunciado": "O comando DELETE é de manipulação de dados, admite cláusula WHERE e aciona os gatilhos de exclusão. O comando TRUNCATE remove as linhas da tabela e costuma ser mais rápido, e muitos sistemas o classificam como comando de definição de dados. Assim como o DELETE, o TRUNCATE aceita cláusula WHERE para remover linhas selecionadas.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. O TRUNCATE não aceita WHERE: esvazia a tabela inteira. Também não aciona os gatilhos de linha e, em vários bancos, reinicia contadores de identidade. Para remoção seletiva, usa-se DELETE.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.2.2-01",
     "topicoId": "3.3.2.2",
     "enunciado": "Considere a consulta SQL apresentada. Ela retorna os fornecedores cujo valor total de contratos supera 1 milhão, e a condição sobre a soma precisa estar na cláusula HAVING, e não na WHERE.",
@@ -315,6 +550,36 @@
     "enunciado": "Uma expressão de tabela comum (CTE), declarada com WITH, define um resultado temporário nomeado que pode ser referenciado na consulta principal, o que melhora a legibilidade de consultas complexas.",
     "gabarito": "C",
     "comentario": "Certo. Em vez de subconsultas aninhadas, cada etapa ganha um nome. CTEs recursivas (WITH RECURSIVE) permitem ainda percorrer hierarquias, como a árvore de tópicos do edital.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.2.2-04",
+    "topicoId": "3.3.2.2",
+    "codigo": "SELECT o.nome, COUNT(c.id) AS qtd\nFROM orgao o\nLEFT JOIN contrato c ON c.orgao_id = o.id\nWHERE c.ano = 2025\nGROUP BY o.nome;",
+    "enunciado": "Considere a consulta SQL apresentada, cujo objetivo é listar os órgãos com a quantidade de contratos de 2025, inclusive os que não têm contratos nesse ano, com quantidade zero. A consulta não atinge o objetivo, porque a condição no WHERE descarta as linhas em que c.ano é nulo, o que faz a junção externa se comportar como interna. Movendo a condição c.ano = 2025 para a cláusula ON, os órgãos sem contratos aparecem com quantidade zero, já que COUNT(c.id) ignora valores nulos.",
+    "gabarito": "C",
+    "comentario": "Certo. Na junção externa, filtros sobre a tabela da direita no WHERE eliminam as linhas complementadas com NULL. Com a condição no ON, o órgão sem contrato em 2025 continua no resultado com c.id nulo, e COUNT(coluna) não conta nulos, o que dá zero. COUNT(*) daria 1.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.2.2-05",
+    "topicoId": "3.3.2.2",
+    "codigo": "WITH totais AS (\n  SELECT orgao_id, fornecedor_id, SUM(valor) AS total,\n         ROW_NUMBER() OVER (PARTITION BY orgao_id\n                            ORDER BY SUM(valor) DESC) AS pos\n  FROM pagamento\n  GROUP BY orgao_id, fornecedor_id\n)\nSELECT orgao_id, fornecedor_id, total\nFROM totais\nWHERE pos <= 3;",
+    "enunciado": "Considere a consulta SQL apresentada. A expressão de tabela comum calcula o total pago a cada fornecedor por órgão e numera os fornecedores de cada órgão em ordem decrescente de total. A consulta externa retorna, para cada órgão, os três fornecedores com maior valor pago. Em caso de empate no total, ROW_NUMBER atribui posições distintas, de modo que fornecedores empatados podem ficar fora do resultado.",
+    "gabarito": "C",
+    "comentario": "Certo. A função de janela é aplicada após o GROUP BY, por isso pode ordenar por SUM(valor). ROW_NUMBER não repete posições em empates; para incluir os empatados, usa-se RANK ou DENSE_RANK.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.2.2-06",
+    "topicoId": "3.3.2.2",
+    "codigo": "SELECT fornecedor_id, SUM(valor) AS total\nFROM pagamento\nWHERE SUM(valor) > 1000000\nGROUP BY fornecedor_id;",
+    "enunciado": "Considere a consulta SQL apresentada, cujo objetivo é listar os fornecedores que receberam, no total, mais de um milhão. A consulta está correta, pois a cláusula WHERE é avaliada após o agrupamento e pode conter funções de agregação. A cláusula HAVING, por sua vez, filtra as linhas antes da formação dos grupos.",
+    "gabarito": "E",
+    "comentario": "Errado. Os papéis estão invertidos. WHERE filtra linhas antes do agrupamento e não aceita funções de agregação, então a consulta gera erro. HAVING filtra grupos depois da agregação. A forma correta é: GROUP BY fornecedor_id HAVING SUM(valor) > 1000000.",
     "revisada": false,
     "origem": "ia"
   },
@@ -356,6 +621,36 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.2.3-05",
+    "topicoId": "3.3.2.3",
+    "codigo": "SELECT s.nome\nFROM servidor s\nWHERE s.id NOT IN (SELECT u.chefe_id FROM unidade u);",
+    "enunciado": "Considere a consulta SQL apresentada. Se a coluna chefe_id contiver ao menos um valor nulo, a consulta retornará os servidores que não chefiam unidade, pois o banco desconsidera os nulos da subconsulta na comparação NOT IN. Uma alternativa mais robusta é NOT EXISTS com subconsulta correlacionada.",
+    "gabarito": "E",
+    "comentario": "Errado. Com um NULL na subconsulta, s.id NOT IN (..., NULL) resulta em desconhecido para os servidores que não aparecem na lista, e a consulta não retorna nenhuma linha. Por isso NOT EXISTS (ou filtrar chefe_id IS NOT NULL) é a alternativa robusta, como diz a última frase.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.2.3-06",
+    "topicoId": "3.3.2.3",
+    "textoBase": "A tabela pagamento tem índice composto em (orgao_id, data_pagamento). Duas consultas frequentes são: (I) WHERE orgao_id = 26000 AND data_pagamento >= '2026-01-01'; (II) WHERE data_pagamento >= '2026-01-01'.",
+    "enunciado": "A consulta I pode usar o índice de forma eficiente, porque filtra pela primeira coluna por igualdade e pela segunda por intervalo. A consulta II, que não filtra pela primeira coluna do índice, em geral não aproveita o índice composto para busca por faixa, em razão da regra do prefixo mais à esquerda. Se a consulta II for relevante, pode ser necessário índice próprio em data_pagamento.",
+    "gabarito": "C",
+    "comentario": "Certo. Um índice B-tree composto ordena primeiro por orgao_id e, dentro dele, por data. Sem filtro na primeira coluna, as datas ficam espalhadas pelo índice. Alguns bancos fazem skip scan, mas o caso geral pede um índice adequado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.2.3-07",
+    "topicoId": "3.3.2.3",
+    "codigo": "CREATE TABLE beneficiario (\n  id  BIGINT PRIMARY KEY,\n  nis VARCHAR(11) UNIQUE\n);\n\nSELECT nis, COUNT(*)\nFROM beneficiario\nGROUP BY nis\nHAVING COUNT(*) > 1;",
+    "enunciado": "Considere os comandos SQL apresentados, executados em PostgreSQL com configuração padrão. A restrição UNIQUE em nis impede a inserção de mais de uma linha com nis nulo, pois os valores nulos são considerados iguais entre si para fins de unicidade. A consulta lista os valores de nis que aparecem mais de uma vez, inclusive o grupo dos nulos, se houver mais de um.",
+    "gabarito": "E",
+    "comentario": "Errado. No PostgreSQL, por padrão, nulos são considerados distintos na restrição UNIQUE, que admite várias linhas com nis nulo (desde a versão 15 existe a opção NULLS NOT DISTINCT para mudar isso). A segunda frase está correta: o GROUP BY agrupa os nulos juntos, e o grupo aparece se tiver mais de uma linha.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.2.4-01",
     "topicoId": "3.3.2.4",
     "enunciado": "O comando EXPLAIN, disponível em diversos SGBDs, exibe o plano de execução escolhido pelo otimizador, permitindo identificar, por exemplo, leituras sequenciais completas de tabelas grandes.",
@@ -379,6 +674,25 @@
     "enunciado": "Consultas que retornam muito mais colunas ou linhas do que a aplicação utiliza, como SELECT * sem paginação, aumentam o tráfego e o consumo de memória e podem degradar o desempenho.",
     "gabarito": "C",
     "comentario": "Certo. Selecionar só as colunas necessárias e paginar resultados reduz o trabalho do banco, da rede e da aplicação. Em JPA, projeções e DTOs cumprem esse papel.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.2.4-04",
+    "topicoId": "3.3.2.4",
+    "textoBase": "A consulta SELECT * FROM fornecedor WHERE UPPER(razao_social) = 'ALFA LTDA' leva 8 segundos. Há índice B-tree na coluna razao_social, e o plano de execução mostra varredura sequencial da tabela, que tem 5 milhões de linhas.",
+    "enunciado": "A aplicação de função sobre a coluna impede o uso do índice comum, pois este armazena os valores originais, e não o resultado da função. Criar índice sobre a expressão UPPER(razao_social), quando o banco admitir, ou gravar a razão social já normalizada permite a busca indexada. A análise do plano de execução, com comandos como EXPLAIN, é o meio adequado para confirmar o diagnóstico.",
+    "gabarito": "C",
+    "comentario": "Certo. Funções sobre a coluna no WHERE tornam o predicado não indexável pelo índice comum. Índices funcionais (de expressão) ou colunas normalizadas resolvem. O plano de execução mostra se o otimizador usa o índice.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.2.4-05",
+    "topicoId": "3.3.2.4",
+    "enunciado": "No diagnóstico de consultas lentas, o registro de consultas lentas do banco ajuda a identificar as mais custosas, e índices em colunas usadas em junções, como chaves estrangeiras, costumam reduzir o custo. O comando EXPLAIN ANALYZE mostra o plano estimado sem executar a consulta, o que permite usá-lo com segurança para analisar comandos UPDATE e DELETE em produção.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta. EXPLAIN ANALYZE executa a consulta para medir tempos e linhas reais. Em UPDATE ou DELETE, ele altera os dados, e por isso deve ser usado dentro de transação desfeita com ROLLBACK. O EXPLAIN sem ANALYZE é que só estima.",
     "revisada": false,
     "origem": "ia"
   },
@@ -410,6 +724,26 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.3.1-04",
+    "topicoId": "3.3.3.1",
+    "textoBase": "Uma rotina diária ingere arquivos de pagamentos enviados por 27 estados, carrega-os em área de preparação, aplica validações e transforma os dados para o modelo do repositório analítico.",
+    "enunciado": "A área de preparação permite validar e transformar sem afetar as tabelas finais e facilita o reprocessamento. Os registros que falham nas validações, como CPF inválido ou valor negativo, devem ser descartados sem registro, para que não poluam o repositório nem os relatórios de execução.",
+    "gabarito": "E",
+    "comentario": "Errado. O papel da área de preparação está correto. Registros rejeitados devem ir para uma área de quarentena ou para um log de rejeição, com o motivo e a origem, para permitir correção, conciliação e prestação de contas à fonte. Descartá-los sem registro esconde perdas de dados.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.1-05",
+    "topicoId": "3.3.3.1",
+    "textoBase": "Após a ingestão de arquivo enviado por um estado, os nomes de municípios apareceram como 'SÃ£o Paulo' e 'BrasÃ­lia' no repositório analítico.",
+    "enunciado": "O sintoma é típico de divergência de codificação de caracteres: o arquivo foi gravado em UTF-8 e lido como ISO-8859-1, ou vice-versa. A ingestão deve declarar e validar a codificação esperada, assim como o esquema, os tipos e os formatos dos campos, preferencialmente com base em contrato de dados acordado com o fornecedor, rejeitando ou isolando os arquivos fora do padrão.",
+    "gabarito": "C",
+    "comentario": "Certo. 'Ã£' no lugar de 'ã' é o padrão de bytes UTF-8 interpretados como Latin-1. Validar codificação e esquema na entrada, com contrato de dados, evita que o erro se propague para relatórios e cruzamentos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.3.2-01",
     "topicoId": "3.3.3.2",
     "enunciado": "No ETL, os dados são transformados antes de serem carregados no destino; no ELT, os dados são carregados primeiro, em estado bruto, e transformados no próprio ambiente de destino.",
@@ -433,6 +767,24 @@
     "enunciado": "Uma vantagem do ELT é preservar os dados brutos no destino, o que permite refazer as transformações com novas regras sem precisar extrair novamente os dados da fonte.",
     "gabarito": "C",
     "comentario": "Certo. Se uma regra de transformação estava errada, basta reprocessar a partir dos dados brutos guardados. Em contrapartida, os dados brutos também precisam de governança e proteção.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.2-04",
+    "topicoId": "3.3.3.2",
+    "enunciado": "No ETL, os dados são extraídos das fontes, transformados em ambiente intermediário e carregados no destino já no formato final. No ELT, os dados são carregados no destino em estado bruto e transformados ali, aproveitando a capacidade de processamento do repositório analítico. Uma desvantagem típica do ELT em relação ao ETL é impedir o reprocessamento histórico, já que os dados brutos são descartados após a carga.",
+    "gabarito": "E",
+    "comentario": "Errado. As definições estão corretas. Mas uma vantagem típica do ELT é justamente manter os dados brutos no destino, o que permite refazer as transformações sobre o histórico quando as regras mudam. No ETL, dados descartados na transformação não ficam disponíveis no destino.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.2-05",
+    "topicoId": "3.3.3.2",
+    "enunciado": "Na arquitetura medalhão, usada em plataformas de dados com abordagem ELT, os dados passam por camadas progressivamente refinadas. A camada bronze guarda os dados já limpos, agregados e modelados para consumo por painéis gerenciais, a prata guarda os dados brutos tal como chegaram das fontes, e a ouro guarda os dados intermediários em processo de padronização.",
+    "gabarito": "E",
+    "comentario": "Errado. A ideia de camadas progressivamente refinadas está correta, mas as camadas estão trocadas. Bronze guarda os dados brutos, como chegaram; prata, os dados limpos, padronizados e integrados; ouro, os dados agregados e modelados para consumo.",
     "revisada": false,
     "origem": "ia"
   },
@@ -464,6 +816,35 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.3.3-04",
+    "topicoId": "3.3.3.3",
+    "textoBase": "Uma carga incremental noturna extrai da origem os registros com data_atualizacao posterior à última execução. Descobriu-se que registros excluídos fisicamente na origem continuavam no repositório analítico.",
+    "enunciado": "A extração incremental por marca d'água de data de atualização não captura exclusões físicas, pois o registro deixa de existir na origem. Alternativas incluem exclusão lógica na origem, comparação periódica com carga completa ou captura de dados de mudança (CDC), que lê o log de transações e registra inserções, atualizações e exclusões.",
+    "gabarito": "C",
+    "comentario": "Certo. A marca d'água encontra o que mudou e ainda existe; o que foi apagado some sem deixar rastro. O CDC baseado em log captura as exclusões. A exclusão lógica e a reconciliação periódica com carga completa são alternativas mais simples.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.3-05",
+    "topicoId": "3.3.3.3",
+    "textoBase": "Um fluxo contínuo calcula, a cada hora, o total de pagamentos aprovados. Alguns eventos chegam com atraso de minutos, por instabilidade de rede, e pertencem à janela da hora anterior.",
+    "enunciado": "Em processamento de fluxo, distingue-se o tempo do evento, em que o fato ocorreu, do tempo de processamento, em que o sistema o recebe. Para agregar corretamente por hora em que o pagamento ocorreu, usam-se janelas baseadas no tempo do evento e marcas d'água (watermarks), que indicam até quando o sistema aguarda eventos atrasados antes de fechar a janela.",
+    "gabarito": "C",
+    "comentario": "Certo. Janelas por tempo de processamento distorcem os totais quando há atrasos. Watermarks equilibram completude e latência: quanto mais se espera, mais completos os totais e mais tardio o resultado. Eventos que chegam após a watermark exigem política própria.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.3-06",
+    "topicoId": "3.3.3.3",
+    "enunciado": "Na carga incremental, são processados os registros novos ou alterados desde a última execução, o que reduz o volume e o tempo de execução. A carga completa reprocessa o conjunto dos dados da origem e substitui o conteúdo do destino. Uma desvantagem da carga completa em relação à incremental é não captar as exclusões ocorridas na origem.",
+    "gabarito": "E",
+    "comentario": "Errado. As definições estão corretas. A carga completa, ao substituir o destino pelo estado atual da origem, reflete as exclusões de forma natural. É a incremental por marca d'água que costuma perder exclusões físicas. A desvantagem da completa é o custo e o tempo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.3.4-01",
     "topicoId": "3.3.3.4",
     "enunciado": "O Parquet é um formato colunar, comprimido e com esquema, eficiente para consultas analíticas que leem apenas algumas colunas de grandes volumes de dados.",
@@ -487,6 +868,24 @@
     "enunciado": "Um contrato de dados define, entre produtor e consumidor, o esquema, a semântica dos campos e as regras de qualidade, ajudando a detectar mudanças que quebrariam os consumidores.",
     "gabarito": "C",
     "comentario": "Certo. Com o contrato explícito, uma alteração no produtor (renomear coluna, mudar tipo) pode ser barrada por validação automática antes de chegar aos consumidores.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.4-04",
+    "topicoId": "3.3.3.4",
+    "enunciado": "O CSV é simples e amplamente suportado, mas não carrega tipos de dados e exige acordo sobre delimitador, codificação e escape de caracteres. O JSON representa estruturas aninhadas, e o XML admite validação por esquema XSD. O Parquet é formato orientado a linhas, sem compressão, adequado sobretudo para gravações registro a registro em sistemas transacionais.",
+    "gabarito": "E",
+    "comentario": "Errado. As descrições de CSV, JSON e XML estão corretas. O Parquet é colunar, comprimido e autodescritivo (traz o esquema), adequado a consultas analíticas que leem poucas colunas de muitos registros. Não serve para gravações transacionais registro a registro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.4-05",
+    "topicoId": "3.3.3.4",
+    "enunciado": "Os formatos JSON e XML representam dados semiestruturados e hierárquicos. O XML admite atributos, espaços de nomes e validação por esquemas XSD. O JSON, por sua vez, não admite validação de estrutura por esquema, razão pela qual contratos de APIs em JSON dependem de documentação textual.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. O JSON tem o JSON Schema, que permite validar tipos, campos obrigatórios e formatos, e é usado, por exemplo, nas especificações OpenAPI para descrever os contratos de APIs.",
     "revisada": false,
     "origem": "ia"
   },
@@ -518,6 +917,35 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.3.5-04",
+    "topicoId": "3.3.3.5",
+    "textoBase": "Uma integração transfere diariamente pagamentos do sistema de folha para o sistema contábil. Em um dia, a origem registrou 12.430 pagamentos, somando R$ 48.215.300,00; no destino, constavam 12.430 registros, somando R$ 48.190.300,00.",
+    "enunciado": "A coincidência na contagem de registros não basta para concluir que a transferência foi íntegra: a diferença de R$ 25.000,00 nos totais indica alteração ou truncamento de valores. A conciliação por totais de controle, como contagem e soma, e por amostragem de registros, associada à rastreabilidade de cada execução, permite localizar a divergência. O reprocessamento deve ser seguro, sem gerar duplicações.",
+    "gabarito": "C",
+    "comentario": "Certo. Totais de controle (quantidade, soma, hash) detectam perdas, duplicações e alterações. Contagem igual com soma diferente aponta valores alterados. Rastrear cada execução (lote, horário, versão) e reprocessar de forma idempotente completam o controle.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.5-05",
+    "topicoId": "3.3.3.5",
+    "textoBase": "Um painel mostrou queda abrupta nos repasses a municípios em um mês. Investigou-se se a queda era real ou efeito de falha no processamento.",
+    "enunciado": "A linhagem de dados, que registra a origem e as transformações aplicadas, permite rastrear o valor do painel até os registros de origem e às etapas que o produziram. Dimensões de qualidade como completude, exatidão, consistência e tempestividade orientam a investigação, por exemplo verificando se os arquivos esperados no mês chegaram e foram carregados.",
+    "gabarito": "C",
+    "comentario": "Certo. Linhagem e métricas de qualidade separam mudanças reais de falhas de dados. Uma queda abrupta costuma ter causa de completude (arquivo faltante) ou de tempestividade (carga atrasada), o que se confirma conferindo cada etapa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.5-06",
+    "topicoId": "3.3.3.5",
+    "enunciado": "Para que um processamento possa ser repetido com segurança, convém que as transformações sejam determinísticas, produzindo o mesmo resultado para a mesma entrada, e que a gravação substitua de forma atômica a partição processada. Nesse sentido, usar a data e a hora correntes do sistema dentro das transformações, em vez da data de referência do lote, garante que o reprocessamento produza resultados idênticos aos da execução original.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta, e a segunda a contradiz. Usar a data corrente torna a transformação não determinística: reprocessar no dia seguinte gera outro resultado. O correto é usar a data de referência do lote, passada como parâmetro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.3.6-01",
     "topicoId": "3.3.3.6",
     "enunciado": "No Spring Batch, um Job é composto por um ou mais Steps, e cada Step representa uma fase do processamento, como ler um arquivo e gravar os registros em banco.",
@@ -541,6 +969,25 @@
     "enunciado": "O JobRepository do Spring Batch armazena os metadados das execuções, como status, parâmetros e progresso de cada Job e Step.",
     "gabarito": "C",
     "comentario": "Certo. Esses metadados ficam em tabelas próprias (BATCH_JOB_INSTANCE, BATCH_JOB_EXECUTION, BATCH_STEP_EXECUTION etc.) e são a base para o reinício após falhas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.6-04",
+    "topicoId": "3.3.3.6",
+    "enunciado": "No Spring Batch, um job é composto por um ou mais steps. Um step orientado a chunks lê itens com um ItemReader, processa-os com um ItemProcessor opcional e grava-os em blocos com um ItemWriter, confirmando uma transação a cada bloco. Tarefas pontuais, como apagar arquivos temporários, costumam ser implementadas como tasklets. O JobRepository registra os metadados das execuções.",
+    "gabarito": "C",
+    "comentario": "Certo. Essa é a organização básica do Spring Batch: Job formado por Steps, que são chunk-oriented (reader, processor, writer, com commit por chunk) ou tasklets. O JobRepository persiste JobInstance, JobExecution, StepExecution e ExecutionContext, o que viabiliza o reinício.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.6-05",
+    "topicoId": "3.3.3.6",
+    "textoBase": "Um job do Spring Batch tem três etapas: validar o arquivo, importar os registros e gerar relatório de rejeições. Se a validação falhar, o job deve ir direto para uma etapa de notificação.",
+    "enunciado": "O Spring Batch permite definir fluxos com transições condicionais entre etapas, com base no status de saída de cada uma, como desviar para a etapa de notificação quando a validação terminar com falha. Etapas independentes podem ser executadas em paralelo, e uma etapa pode ser particionada para processar fatias dos dados de forma concorrente.",
+    "gabarito": "C",
+    "comentario": "Certo. Os fluxos de job admitem decisões por ExitStatus (on(\"FAILED\").to(...)), etapas paralelas (split) e particionamento, em que um step gerente distribui o trabalho entre steps executores.",
     "revisada": false,
     "origem": "ia"
   },
@@ -572,6 +1019,15 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.3.7-04",
+    "topicoId": "3.3.3.7",
+    "enunciado": "Em uma etapa orientada a blocos do Spring Batch, o ItemReader sinaliza o fim dos dados retornando null. O ItemWriter recebe os itens do bloco de uma vez, o que permite gravações em lote. Quando o ItemProcessor retorna null para um item, o Spring Batch interpreta o retorno como erro e interrompe a etapa com falha.",
+    "gabarito": "E",
+    "comentario": "Errado. O fim da leitura com null e a escrita por bloco estão corretos. Mas o retorno null do processor significa que o item foi filtrado: ele não segue para o writer e é contado como filtrado (filterCount), sem falha. É o modo usual de descartar registros que não devem ser gravados.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.3.8-01",
     "topicoId": "3.3.3.8",
     "enunciado": "No processamento por chunks, cada chunk é confirmado em uma transação; se ocorrer falha, apenas o chunk em andamento é revertido, e os já confirmados permanecem gravados.",
@@ -595,6 +1051,35 @@
     "enunciado": "No Spring Batch, uma instância de Job concluída com sucesso pode ser executada novamente com exatamente os mesmos parâmetros identificadores, gerando nova instância sem qualquer restrição.",
     "gabarito": "E",
     "comentario": "Errado. Job + parâmetros identificadores definem uma JobInstance. Se ela já foi concluída com sucesso, nova execução com os mesmos parâmetros é recusada (JobInstanceAlreadyCompleteException). Para rodar de novo, mudam-se os parâmetros (por exemplo, a data de referência).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.8-04",
+    "topicoId": "3.3.3.8",
+    "textoBase": "Um job do Spring Batch que processa 1 milhão de registros em blocos de 1.000 falhou no registro 640.500. O job é lançado com o parâmetro identificador dataReferencia.",
+    "enunciado": "Ao relançar o job com o mesmo dataReferencia, o Spring Batch reconhece a mesma instância e cria nova execução. Como o estado do leitor é salvo no contexto de execução a cada bloco confirmado, o processamento retoma a partir do último bloco confirmado, isto é, do registro 640.001. Se a instância tivesse sido concluída com sucesso, um novo lançamento com os mesmos parâmetros identificadores reprocessaria todo o arquivo, criando nova instância automaticamente.",
+    "gabarito": "E",
+    "comentario": "Errado. O reinício da instância que falhou, a partir do último chunk confirmado, está correto. Mas uma JobInstance concluída não pode ser relançada com os mesmos parâmetros identificadores: o Spring Batch lança JobInstanceAlreadyCompleteException. Para nova execução, é preciso mudar os parâmetros, por exemplo com um incrementador.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.8-05",
+    "topicoId": "3.3.3.8",
+    "codigo": "stepBuilder.<Linha, Pagamento>chunk(500, transacao)\n    .reader(leitor).processor(conversor).writer(gravador)\n    .faultTolerant()\n    .skip(FlatFileParseException.class).skipLimit(20)\n    .retry(TransientDataAccessException.class).retryLimit(3)\n    .build();",
+    "enunciado": "Considere a configuração de etapa do Spring Batch apresentada. Linhas com erro de formato são ignoradas até o limite de vinte, e a etapa falha se esse limite for ultrapassado. Erros transitórios de acesso a dados levam a novas tentativas, até três. Registrar os itens ignorados, por exemplo com um listener de skip, permite tratá-los depois.",
+    "gabarito": "C",
+    "comentario": "Certo. faultTolerant habilita as políticas de skip e de retry. Skip serve a erros de dados (registro ruim); retry, a falhas transitórias (bloqueio, rede). Um SkipListener registra o que foi pulado, evitando perdas silenciosas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.8-06",
+    "topicoId": "3.3.3.8",
+    "enunciado": "Para que um job do Spring Batch possa ser reiniciado do ponto em que parou, os leitores devem salvar seu estado no contexto de execução, que é persistido pelo repositório de metadados a cada bloco confirmado. Mesmo com repositório de metadados mantido em memória, o estado é preservado após a queda da máquina virtual Java, permitindo o reinício de onde o processamento parou.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta. Um repositório em memória perde os metadados quando a JVM cai, e o reinício a partir do ponto de parada fica impossível. Para reinício após falhas, o JobRepository deve ficar em banco de dados persistente.",
     "revisada": false,
     "origem": "ia"
   },
@@ -626,6 +1111,26 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.3.9-04",
+    "topicoId": "3.3.3.9",
+    "textoBase": "O arquivo de pagamentos de um dia foi carregado duas vezes por engano, porque o agendador foi disparado em duplicidade, e os valores apareceram dobrados nos relatórios.",
+    "enunciado": "Medidas que previnem esse problema incluem registrar os arquivos já processados por identificador ou hash do conteúdo, usar chave natural do pagamento com restrição de unicidade no destino e gravar com operações de inserção ou atualização (upsert), de modo que o reprocessamento produza o mesmo resultado. Essas medidas tornam a carga idempotente.",
+    "gabarito": "C",
+    "comentario": "Certo. Carga idempotente é a que pode ser repetida sem mudar o resultado. Registrar os arquivos processados, exigir unicidade pela chave natural e usar MERGE ou upsert evitam duplicações por reexecução, um cenário comum em agendadores e reprocessamentos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.3.9-05",
+    "topicoId": "3.3.3.9",
+    "textoBase": "O arquivo diário de pagamentos enviado por um banco pode conter a mesma transação repetida, com o mesmo identificador, quando há reenvio parcial.",
+    "enunciado": "Para evitar duplicações, a carga pode deduplicar os registros do próprio arquivo pelo identificador da transação antes da gravação, por exemplo mantendo a ocorrência mais recente, e gravar no destino com operação de inserção ou atualização por esse identificador. Assim, tanto as repetições dentro do arquivo quanto o reprocessamento de arquivos já carregados resultam no mesmo estado final.",
+    "gabarito": "C",
+    "comentario": "Certo. Deduplicar na entrada (com ROW_NUMBER por identificador, por exemplo) e gravar com MERGE ou upsert pela chave natural tornam a carga idempotente diante de reenvios e reexecuções.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.4.1-01",
     "topicoId": "3.3.4.1",
     "enunciado": "Pelo princípio da minimização, um sistema deve coletar e armazenar apenas os dados pessoais necessários à finalidade declarada, o que reduz o impacto de eventuais vazamentos.",
@@ -649,6 +1154,26 @@
     "enunciado": "Utilizar em ambientes de desenvolvimento e teste dados mascarados ou sintéticos, em vez de cópias integrais da base de produção, é medida de segregação e de proteção de dados pessoais.",
     "gabarito": "C",
     "comentario": "Certo. Ambientes de teste costumam ter controles mais fracos e mais pessoas com acesso. Copiar a produção para lá multiplica o risco de vazamento.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.4.1-04",
+    "topicoId": "3.3.4.1",
+    "textoBase": "Um sistema de agendamento de vacinação coleta nome, CPF, data de nascimento, endereço, renda familiar, religião e telefone. Todos os atendentes do órgão têm acesso integral aos dados.",
+    "enunciado": "A coleta de renda familiar e religião, sem relação com o agendamento, contraria o princípio da necessidade, que limita o tratamento ao mínimo necessário para a finalidade. O acesso integral pelo conjunto dos atendentes contraria o controle de acesso por necessidade de conhecer. Pelo princípio da necessidade, é legítimo, no entanto, coletar dados adicionais em antecipação a usos futuros ainda não definidos, desde que mantidos sob sigilo.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras conclusões estão corretas. A última contraria a finalidade e a necessidade (LGPD, art. 6º, I e III): o tratamento exige propósitos legítimos, específicos e explícitos. Coletar para usos indefinidos não é admitido, ainda que com sigilo. Religião, aliás, é dado sensível.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.4.1-05",
+    "topicoId": "3.3.4.1",
+    "textoBase": "Em um sistema de benefícios, desenvolvedores e administradores de banco de dados consultam livremente a tabela de beneficiários em produção, com nome, CPF, endereço e dados de saúde, para resolver chamados de suporte.",
+    "enunciado": "O acesso amplo contraria os princípios da necessidade e da segurança. Medidas de segregação compatíveis incluem perfis de acesso por função, visões com colunas mascaradas para o suporte, acesso emergencial a dados completos mediante justificativa e aprovação, com registro, e o uso de dados mascarados ou sintéticos nos ambientes de desenvolvimento.",
+    "gabarito": "C",
+    "comentario": "Certo. Necessidade de conhecer, mascaramento por padrão, acesso privilegiado justificado e auditado (break-glass) e dados não reais fora de produção são controles usuais de segregação.",
     "revisada": false,
     "origem": "ia"
   },
@@ -680,6 +1205,34 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.4.2-04",
+    "topicoId": "3.3.4.2",
+    "enunciado": "A criptografia em trânsito, com TLS, protege os dados contra interceptação na rede, e a criptografia em repouso protege mídias e cópias contra acesso indevido. As chaves devem ser guardadas separadamente dos dados, preferencialmente em serviço de gerenciamento de chaves, com rotação periódica. As senhas dos usuários devem ser cifradas com algoritmo simétrico robusto, como o AES, para que possam ser recuperadas e reenviadas ao usuário quando necessário.",
+    "gabarito": "E",
+    "comentario": "Errado. O que se diz sobre TLS, criptografia em repouso e gestão de chaves está correto. Senhas não devem ser cifradas de forma reversível: armazena-se um hash lento com sal (bcrypt, scrypt ou Argon2). Se o usuário esquecer a senha, ela é redefinida, não recuperada.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.4.2-05",
+    "topicoId": "3.3.4.2",
+    "textoBase": "Para contornar erro de certificado em ambiente de homologação, um desenvolvedor configurou o cliente HTTP da aplicação para aceitar certificados de servidor sem validação. A configuração foi para produção.",
+    "enunciado": "A desativação da validação de certificados anula a proteção do TLS contra ataques de intermediário, pois a aplicação passa a aceitar a conexão com servidor que apresente certificado falso. A correção é restaurar a validação e, se necessário, incluir no repositório de confiança a autoridade certificadora legítima do ambiente. O cabeçalho HSTS, por sua vez, instrui navegadores a usarem conexões HTTPS com o domínio.",
+    "gabarito": "C",
+    "comentario": "Certo. Cifrar sem autenticar o servidor não basta: quem intercepta apresenta o próprio certificado. Configurações de 'confiar em tudo' são vulnerabilidade grave e recorrente. HSTS evita o rebaixamento para HTTP nos navegadores.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.4.2-06",
+    "topicoId": "3.3.4.2",
+    "enunciado": "Na criptografia de envelope, usada por serviços de gerenciamento de chaves, os dados são cifrados com chave de dados, e essa chave é cifrada com chave mestra guardada no serviço. Nesse esquema, a chave mestra cifra diretamente os dados, e a rotação da chave mestra exige recifrar os dados armazenados.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase descreve corretamente o esquema, e a segunda o contradiz. A chave mestra cifra apenas as chaves de dados, e por isso sua rotação exige recifrar essas chaves, que são pequenas, e não os dados. Essa é uma das vantagens do modelo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.4.3-01",
     "topicoId": "3.3.4.3",
     "enunciado": "Segundo a LGPD, pseudonimização é o tratamento por meio do qual um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo, senão pelo uso de informação adicional mantida separadamente pelo controlador em ambiente controlado e seguro.",
@@ -703,6 +1256,35 @@
     "enunciado": "Substituir o CPF por um código gerado com função de hash simples, sem segredo, pode permitir a reidentificação, pois é possível calcular o hash de todos os CPFs possíveis e comparar os resultados.",
     "gabarito": "C",
     "comentario": "Certo. O universo de CPFs é finito (cerca de 1 bilhão de combinações), e calcular o hash de todos é viável. Para pseudonimizar, usa-se hash com chave secreta (HMAC) ou tabela de correspondência protegida.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.4.3-04",
+    "topicoId": "3.3.4.3",
+    "textoBase": "Para compartilhar base de beneficiários com pesquisadores, a equipe substituiu o CPF por seu hash SHA-256, sem sal nem chave, e manteve as demais colunas.",
+    "enunciado": "A medida é frágil, porque o universo de CPFs possíveis é pequeno o bastante para que se calcule o hash de cada valor possível e se reverta a substituição por força bruta. O uso de função com chave secreta, como o HMAC, mantida separadamente pelo controlador, é alternativa mais adequada. Mesmo assim, o dado resultante é pseudonimizado, e não anonimizado, e continua sujeito à LGPD.",
+    "gabarito": "C",
+    "comentario": "Certo. O CPF tem 9 dígitos-base (cerca de 10^9 combinações), o que torna viável gerar uma tabela com o hash de cada valor. O HMAC com chave secreta impede isso sem a chave. Pela LGPD (art. 13, § 4º), a pseudonimização depende de informação adicional mantida em separado, e o dado continua pessoal.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.4.3-05",
+    "topicoId": "3.3.4.3",
+    "textoBase": "Uma base publicada com faixa etária, sexo e município foi generalizada de modo que cada combinação desses atributos aparece em pelo menos cinco registros. Em uma das combinações, os cinco registros têm o mesmo diagnóstico de doença rara.",
+    "enunciado": "A base atende ao critério de 5-anonimato quanto aos quase-identificadores considerados. Ainda assim, quem souber que uma pessoa pertence à combinação descrita descobrirá seu diagnóstico, o que ilustra o ataque de homogeneidade. Critérios como a l-diversidade, que exigem variedade de valores sensíveis em cada grupo, buscam mitigar esse risco.",
+    "gabarito": "C",
+    "comentario": "Certo. O k-anonimato impede apontar o registro de uma pessoa, mas não impede inferir o atributo sensível quando o grupo é homogêneo. A l-diversidade (e a t-proximidade) tratam essa limitação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.4.3-06",
+    "topicoId": "3.3.4.3",
+    "enunciado": "A privacidade diferencial é técnica que consiste em remover os identificadores diretos, como nome e CPF, antes da publicação de uma base, o que impede a associação dos registros a pessoas. Seu parâmetro épsilon define o número mínimo de registros em cada grupo de quase-identificadores.",
+    "gabarito": "E",
+    "comentario": "Errado. A privacidade diferencial é uma garantia matemática obtida com a adição de ruído calibrado aos resultados de consultas ou estatísticas, de modo que a presença ou a ausência de uma pessoa altere pouco o resultado. O épsilon mede a perda de privacidade (quanto menor, mais ruído e mais proteção). Grupos mínimos são o conceito do k-anonimato.",
     "revisada": false,
     "origem": "ia"
   },
@@ -734,6 +1316,26 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.4.4-04",
+    "topicoId": "3.3.4.4",
+    "textoBase": "Um sistema elimina, após o prazo de retenção, os registros de solicitantes de um programa encerrado. As cópias de segurança diárias, porém, são mantidas indefinidamente, e os logs da aplicação registram o CPF e o endereço de cada solicitante.",
+    "enunciado": "A política de retenção deve abranger as cópias de segurança e os registros de log, além das tabelas principais, pois dados pessoais mantidos nesses locais continuam sujeitos à LGPD. A lei prevê a eliminação dos dados após o término do tratamento, autorizada a conservação em hipóteses como o cumprimento de obrigação legal ou regulatória. Evitar dados pessoais nos logs, ou mascará-los, reduz o problema na origem.",
+    "gabarito": "C",
+    "comentario": "Certo. O art. 16 da LGPD prevê a eliminação após o término do tratamento, com exceções como obrigação legal. Backups e logs são cópias dos dados e entram na política de retenção. Mascarar dados nos logs é uma medida de minimização.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.4.4-05",
+    "topicoId": "3.3.4.4",
+    "textoBase": "Um órgão vai doar 200 computadores antigos cujos discos guardavam documentos com dados pessoais. A equipe propôs formatar os discos antes da doação.",
+    "enunciado": "A formatação rápida remove as referências aos arquivos, mas não apaga seu conteúdo, que pode ser recuperado com ferramentas acessíveis. O descarte seguro exige sanitização adequada ao tipo de mídia, como sobrescrita ou apagamento criptográfico, ou a destruição física, com registro do procedimento. Em discos cifrados desde o início, a destruição da chave torna os dados irrecuperáveis.",
+    "gabarito": "C",
+    "comentario": "Certo. Formatar não é apagar. Guias como o NIST SP 800-88 tratam de limpar, purgar ou destruir conforme a mídia (em SSDs, a sobrescrita é pouco confiável, e o apagamento criptográfico é preferível). A destruição da chave (crypto-shredding) é eficaz com cifragem integral.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.4.5-01",
     "topicoId": "3.3.4.5",
     "enunciado": "Antes de publicar uma base como dados abertos, deve-se avaliar o risco de reidentificação, considerando inclusive o cruzamento com outras bases públicas.",
@@ -761,6 +1363,25 @@
     "origem": "ia"
   },
   {
+    "id": "3.3.4.5-04",
+    "topicoId": "3.3.4.5",
+    "textoBase": "Um órgão pretende publicar em dados abertos microdados de atendimentos de saúde de municípios pequenos, após remover nomes e CPFs.",
+    "enunciado": "Antes da publicação, é recomendável avaliar o risco de reidentificação, considerando quase-identificadores e o tamanho das células, por exemplo agregando faixas etárias e suprimindo combinações raras. Também convém documentar as salvaguardas adotadas. Uma vez classificada como anonimizada pela equipe, a base deixa de exigir reavaliação, mesmo que surjam novas bases públicas passíveis de cruzamento.",
+    "gabarito": "E",
+    "comentario": "Errado. A avaliação do risco e as técnicas de generalização e supressão estão corretas. A anonimização é relativa aos meios razoavelmente disponíveis (LGPD, art. 12): novas bases e técnicas de cruzamento podem tornar a reidentificação viável, o que exige reavaliar periodicamente o que foi publicado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.4.5-05",
+    "topicoId": "3.3.4.5",
+    "enunciado": "Conforme a LGPD, é vedado ao poder público transferir a entidades privadas dados pessoais constantes de bases de dados a que tenha acesso, ressalvadas hipóteses como a execução descentralizada de atividade pública que exija a transferência, limitada a essa finalidade, os casos em que os dados forem acessíveis publicamente e aqueles com previsão legal ou respaldo em contratos, convênios ou instrumentos congêneres.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 26, § 1º, da LGPD, que também ressalva a prevenção de fraudes e irregularidades e a proteção da segurança e da integridade do titular. O compartilhamento deve ser formalizado e limitado à finalidade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.3.4.6-01",
     "topicoId": "3.3.4.6",
     "enunciado": "Privacidade desde a concepção (privacy by design) significa considerar a proteção de dados pessoais desde as primeiras decisões de projeto do sistema, e não como ajuste posterior.",
@@ -784,6 +1405,26 @@
     "enunciado": "Configurações padrão que coletam o mínimo de dados e restringem a visibilidade das informações (privacy by default) são aplicação da proteção de dados desde a concepção.",
     "gabarito": "C",
     "comentario": "Certo. O usuário não deveria precisar mudar configurações para estar protegido: o padrão já deve ser o mais protetivo, cabendo ao usuário optar, se quiser, por compartilhar mais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.4.6-04",
+    "topicoId": "3.3.4.6",
+    "textoBase": "Na concepção de um aplicativo de denúncias, a equipe definiu desde o início: coleta mínima de dados, identificação opcional, cifragem dos anexos, segregação de acesso por perfil e remoção de metadados de localização das fotos enviadas.",
+    "enunciado": "A abordagem corresponde à proteção de dados desde a concepção e por padrão, que a LGPD acolhe ao exigir que as medidas de segurança sejam observadas desde a fase de concepção do produto ou serviço até a sua execução. O relatório de impacto à proteção de dados pessoais é instrumento útil para documentar riscos e salvaguardas em tratamentos de maior risco.",
+    "gabarito": "C",
+    "comentario": "Certo. O art. 46, § 2º, da LGPD exige medidas de segurança desde a concepção. O art. 38 prevê o relatório de impacto. Remover metadados de localização (EXIF) protege o denunciante contra identificação indireta.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.3.4.6-05",
+    "topicoId": "3.3.4.6",
+    "textoBase": "Um aplicativo público de agendamento, ao ser instalado, ativa por padrão o compartilhamento de localização contínua, a publicidade personalizada e a retenção do histórico por tempo indeterminado. O usuário pode desativar essas opções nas configurações.",
+    "enunciado": "A configuração descrita está alinhada à privacidade por padrão, pois o usuário mantém o controle e pode desativar as opções que não desejar. Segundo esse princípio, as proteções são ativadas pelo próprio titular, cabendo ao sistema oferecer a maior quantidade de funcionalidades habilitadas inicialmente.",
+    "gabarito": "E",
+    "comentario": "Errado. Privacidade por padrão significa que as configurações iniciais são as mais protetivas: coletar e reter o mínimo, com funcionalidades invasivas desativadas até que o titular escolha ativá-las. O aplicativo faz o oposto, transferindo ao usuário o ônus de se proteger.",
     "revisada": false,
     "origem": "ia"
   }

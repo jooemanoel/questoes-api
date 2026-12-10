@@ -27,6 +27,36 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.1.1-04",
+    "topicoId": "3.4.1.1",
+    "textoBase": "Na modelagem de ameaças de um sistema de pagamentos, a equipe aplicou a classificação STRIDE aos fluxos de dados entre o portal, a API e o banco.",
+    "enunciado": "Na classificação STRIDE, a falsificação de identidade (spoofing) ameaça a autenticação; a adulteração (tampering), a integridade; a divulgação de informações, a confidencialidade; e a elevação de privilégio, a autorização. O repúdio (repudiation) corresponde a ataques que tornam o serviço indisponível, e a negação de serviço, à possibilidade de o usuário negar a autoria de uma ação.",
+    "gabarito": "E",
+    "comentario": "Errado. As quatro primeiras correspondências estão corretas, mas as duas últimas estão trocadas. O repúdio é a possibilidade de negar a autoria de uma ação e ameaça o não repúdio (mitigado com logs íntegros e assinaturas). A negação de serviço (DoS) ameaça a disponibilidade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.1.1-05",
+    "topicoId": "3.4.1.1",
+    "textoBase": "Em um portal de consulta pública, cidadãos enviam comentários que são gravados no banco e exibidos aos demais visitantes pelo componente acima.",
+    "codigo": "<!-- Comentário.vue -->\n<template>\n  <div class=\"comentario\" v-html=\"comentario.texto\"></div>\n</template>",
+    "enunciado": "O componente está vulnerável a script entre sítios (XSS) armazenado, pois a diretiva v-html insere o conteúdo como HTML, permitindo que um comentário com script seja executado no navegador de outros visitantes. A interpolação com chaves duplas, que escapa o conteúdo, é a alternativa adequada; se for necessário exibir formatação, o HTML deve ser sanitizado com biblioteca confiável. Uma política de segurança de conteúdo (CSP) é defesa complementar.",
+    "gabarito": "C",
+    "comentario": "Certo. O Vue escapa {{ }} por padrão; v-html desliga essa proteção. XSS armazenado atinge todos os visitantes que veem o conteúdo. Sanitização com lista de permissões e CSP reduzem o risco quando HTML é inevitável.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.1.1-06",
+    "topicoId": "3.4.1.1",
+    "enunciado": "A falsificação de requisição entre sítios (CSRF) induz o navegador da vítima, autenticada em um sistema, a enviar requisição indesejada a esse sistema a partir de outro sítio. O ataque explora o envio automático, pelo navegador, de tokens guardados no cabeçalho Authorization, razão pela qual APIs autenticadas por token bearer nesse cabeçalho são o alvo típico do CSRF clássico.",
+    "gabarito": "E",
+    "comentario": "Errado. A definição de CSRF está correta. Mas o ataque explora o envio automático de cookies. O cabeçalho Authorization com token bearer não é enviado automaticamente pelo navegador em requisições de outro sítio, e por isso essas APIs são, em regra, pouco expostas ao CSRF clássico. As defesas usuais são tokens anti-CSRF e cookies SameSite.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.1.2-01",
     "topicoId": "3.4.1.2",
     "enunciado": "Validações feitas apenas no navegador, com JavaScript, não são suficientes para a segurança, pois podem ser contornadas, devendo ser repetidas no servidor.",
@@ -50,6 +80,36 @@
     "enunciado": "Negar o acesso por padrão (deny by default) e liberar explicitamente apenas o que cada perfil precisa é prática recomendada de controle de acesso.",
     "gabarito": "C",
     "comentario": "Certo. Se uma rota nova for esquecida na configuração, ela fica bloqueada, e não aberta. Falhas de controle de acesso lideram o OWASP Top 10 de 2021 (Broken Access Control).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.1.2-04",
+    "topicoId": "3.4.1.2",
+    "codigo": "String sql = \"SELECT * FROM processo WHERE numero = '\" + numero + \"'\";\nResultSet rs = conexao.createStatement().executeQuery(sql);",
+    "enunciado": "Considere o trecho Java apresentado, em que numero vem de parâmetro da requisição. O código é vulnerável a injeção de SQL. A correção adequada é usar consulta parametrizada, como PreparedStatement com marcadores de parâmetro, que separa o comando dos dados. A validação de entrada por lista de permissões, como exigir que o número siga o formato esperado, é defesa complementar, mas não substitui a parametrização.",
+    "gabarito": "C",
+    "comentario": "Certo. Concatenar entrada do usuário no SQL permite alterar o comando (por exemplo, com ' OR '1'='1). Consultas parametrizadas impedem que os dados sejam interpretados como código. Validar com lista de permissões reduz a superfície de ataque, mas é defesa em profundidade, não a correção principal.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.1.2-05",
+    "topicoId": "3.4.1.2",
+    "codigo": "@GetMapping(\"/anexos\")\nResponseEntity<Resource> baixar(@RequestParam String arquivo) {\n  Path caminho = Paths.get(\"/dados/anexos/\" + arquivo);\n  return ResponseEntity.ok(new FileSystemResource(caminho));\n}",
+    "enunciado": "Considere o endpoint Spring apresentado. Um parâmetro como ../../etc/passwd permite ler arquivos fora do diretório de anexos, vulnerabilidade conhecida como travessia de caminho. A correção inclui normalizar o caminho resultante e verificar que ele permanece dentro do diretório base, ou, preferencialmente, receber um identificador do anexo e obter o caminho no banco, após verificar a autorização do usuário.",
+    "gabarito": "C",
+    "comentario": "Certo. Concatenar entrada do usuário em caminhos permite usar ../ para sair do diretório. Normalizar e verificar com startsWith(base) bloqueia a travessia. Usar identificadores opacos com consulta autorizada também resolve o controle de acesso ao anexo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.1.2-06",
+    "topicoId": "3.4.1.2",
+    "textoBase": "Uma funcionalidade permite ao usuário informar o endereço de uma imagem na internet, que o servidor baixa e anexa ao processo. Em teste, foi informado o endereço http://169.254.169.254/latest/meta-data/, e o servidor retornou credenciais temporárias da nuvem.",
+    "enunciado": "O caso configura falsificação de requisição do lado do servidor (SSRF), em que o atacante usa o servidor para acessar recursos internos. Verificar que o endereço informado começa com https:// é medida suficiente para corrigir a vulnerabilidade, pois impede o acesso a serviços internos, que operam sem TLS.",
+    "gabarito": "E",
+    "comentario": "Errado. O diagnóstico de SSRF está correto. Exigir https não impede o ataque: serviços internos podem usar TLS, e o atacante pode usar domínios que resolvem para IPs internos ou redirecionamentos. A defesa inclui lista de destinos permitidos, bloqueio de faixas internas após a resolução de DNS, desabilitar redirecionamentos e proteger os metadados da nuvem (IMDSv2).",
     "revisada": false,
     "origem": "ia"
   },
@@ -81,6 +141,36 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.1.3-04",
+    "topicoId": "3.4.1.3",
+    "textoBase": "Um desenvolvedor publicou por engano, em repositório público, um arquivo de configuração com a chave de acesso a serviço de armazenamento em nuvem. O problema foi percebido duas horas depois.",
+    "enunciado": "A resposta adequada inclui revogar e substituir a chave imediatamente, verificar nos registros do provedor se houve uso indevido no período de exposição e adotar varredura automática de segredos nos commits. A remoção do arquivo do histórico do repositório, com reescrita e envio forçado, torna desnecessária a revogação, pois elimina a exposição.",
+    "gabarito": "E",
+    "comentario": "Errado. Revogar, investigar o uso e prevenir com varredura de segredos estão corretos. Reescrever o histórico não desfaz a exposição: robôs varrem repositórios públicos em minutos, e clones e caches podem ter copiado a chave. Segredo exposto é segredo comprometido e deve ser rotacionado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.1.3-05",
+    "topicoId": "3.4.1.3",
+    "textoBase": "A análise de composição de software de um sistema apontou vulnerabilidade crítica em biblioteca de registro de logs que não consta do arquivo de dependências do projeto. Ela é trazida por um framework utilizado.",
+    "enunciado": "A biblioteca é dependência transitiva, e vulnerabilidades nesse tipo de dependência afetam a aplicação tanto quanto as das diretas. A resposta inclui avaliar se o componente vulnerável é alcançável, atualizar o framework ou forçar a versão corrigida da dependência transitiva e verificar se não houve exploração. O inventário de componentes (SBOM) agiliza a localização dos sistemas afetados.",
+    "gabarito": "C",
+    "comentario": "Certo. Grande parte do código de uma aplicação vem de dependências transitivas. Ferramentas de SCA as analisam, e os gerenciadores de build permitem fixar versões transitivas. Com SBOM, é possível saber em minutos quais sistemas usam o componente vulnerável.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.1.3-06",
+    "topicoId": "3.4.1.3",
+    "codigo": "FROM eclipse-temurin:21-jre\nCOPY credenciais.json /app/credenciais.json\nRUN /app/configurar.sh /app/credenciais.json\nRUN rm /app/credenciais.json\nCOPY app.jar /app/app.jar",
+    "enunciado": "Considere o Dockerfile apresentado. Como o arquivo de credenciais é removido em instrução posterior, ele deixa de existir na imagem final, e a imagem pode ser publicada em registro compartilhado sem risco de exposição do segredo.",
+    "gabarito": "E",
+    "comentario": "Errado. Cada instrução gera uma camada, e as camadas anteriores continuam na imagem: o arquivo removido pode ser extraído da camada em que foi copiado. Segredos de build devem ser passados por mecanismos próprios (como --mount=type=secret) e, em execução, por variáveis ou cofres, nunca copiados para a imagem.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.1.4-01",
     "topicoId": "3.4.1.4",
     "enunciado": "Testes de penetração em sistemas de produção devem ser formalmente autorizados, com escopo, período e regras de engajamento definidos, para não configurar acesso indevido nem causar indisponibilidade.",
@@ -104,6 +194,25 @@
     "enunciado": "Ferramentas de análise de composição de software (SCA) identificam dependências de terceiros com vulnerabilidades conhecidas e problemas de licença.",
     "gabarito": "C",
     "comentario": "Certo. A SCA compara as bibliotecas usadas (inclusive dependências transitivas) com bases de vulnerabilidades (CVE). Como a maior parte do código de uma aplicação moderna vem de terceiros, é verificação essencial no pipeline.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.1.4-04",
+    "topicoId": "3.4.1.4",
+    "textoBase": "A CGU contratou teste de intrusão em sistema que processa dados de beneficiários. A empresa propôs iniciar os testes no dia seguinte, no ambiente de produção, sem documento formal.",
+    "enunciado": "Testes de segurança devem ser precedidos de autorização formal de quem tem competência sobre o sistema, com escopo, janelas de execução, técnicas permitidas e contatos para emergência definidos em regras de engajamento. Testes em produção exigem cautela adicional, para evitar indisponibilidade e alteração de dados reais, e o tratamento dos dados pessoais eventualmente acessados deve estar previsto.",
+    "gabarito": "C",
+    "comentario": "Certo. Sem autorização formal e regras de engajamento, o teste pode ser ilegal e causar danos. Escopo, janelas, técnicas vedadas (por exemplo, negação de serviço) e contatos de emergência são elementos usuais. Em produção, os riscos para a disponibilidade e para os dados reais exigem salvaguardas adicionais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.1.4-05",
+    "topicoId": "3.4.1.4",
+    "enunciado": "A análise estática de segurança (SAST) examina o código-fonte ou o binário sem executar a aplicação e pode ser integrada cedo ao pipeline, inclusive nas solicitações de mesclagem, o que barateia a correção. Por ter visão do código, mas não do ambiente de execução, tende a produzir falsos positivos, que exigem triagem, e não detecta falhas que dependem da configuração em produção.",
+    "gabarito": "C",
+    "comentario": "Certo. SAST encontra padrões perigosos no código (injeção, uso inseguro de criptografia) antes da execução. Falsos positivos exigem triagem para não desacreditar a ferramenta. Configuração de servidor e problemas de implantação ficam para DAST, revisão de configuração e testes de intrusão.",
     "revisada": false,
     "origem": "ia"
   },
@@ -135,6 +244,26 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.1.5-04",
+    "topicoId": "3.4.1.5",
+    "textoBase": "A API de consulta de servidores retorna o objeto completo do banco de dados, com CPF, endereço e dados bancários, e o front-end exibe apenas nome e lotação. Em erros, a API retorna a pilha de exceções completa.",
+    "enunciado": "A API expõe dados em excesso, pois o fato de o front-end não exibir os campos não impede que sejam lidos na resposta, por exemplo nas ferramentas do navegador. A correção adequada é retornar objetos de transferência com os campos necessários. A filtragem dos campos sensíveis no front-end, antes da exibição, também seria correção suficiente, por impedir que o usuário os visualize. As pilhas de exceção devem ser registradas no servidor e substituídas, na resposta, por mensagens genéricas.",
+    "gabarito": "E",
+    "comentario": "Errado. O diagnóstico, o uso de DTOs e o tratamento das pilhas de exceção estão corretos. Filtrar no front-end não basta: os dados já trafegaram e podem ser lidos na rede ou nas ferramentas do navegador. A minimização precisa ocorrer no servidor.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.1.5-05",
+    "topicoId": "3.4.1.5",
+    "textoBase": "Na tela de login de um sistema, a mensagem para CPF inexistente é 'Usuário não cadastrado' e, para senha errada, 'Senha incorreta'. Na recuperação de senha, o sistema informa se o e-mail consta da base.",
+    "enunciado": "As mensagens distintas permitem a enumeração de usuários, isto é, descobrir quais CPFs e e-mails estão cadastrados, o que facilita ataques direcionados e expõe informação pessoal. Mensagens genéricas, como 'usuário ou senha inválidos' e 'se o e-mail estiver cadastrado, você receberá instruções', associadas a limitação de tentativas, reduzem esse vazamento.",
+    "gabarito": "C",
+    "comentario": "Certo. A enumeração de contas é um vazamento de informação que alimenta força bruta e phishing. Respostas uniformes, com tempos de resposta semelhantes, e limitação de tentativas são as mitigações usuais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.1.6-01",
     "topicoId": "3.4.1.6",
     "enunciado": "Registrar eventos de segurança, como tentativas de login malsucedidas, alterações de permissão e acessos negados, com data, hora e identificação do usuário, permite detectar ataques e apoiar a investigação de incidentes.",
@@ -158,6 +287,25 @@
     "enunciado": "Em aplicações que integram modelos de linguagem, as respostas do modelo podem ser inseridas diretamente em comandos SQL ou exibidas como HTML sem tratamento, pois são geradas por sistema confiável.",
     "gabarito": "E",
     "comentario": "Errado. A saída do modelo deve ser tratada como entrada não confiável, já que pode ser manipulada por injeção de prompt. Usá-la sem validação ou codificação pode levar a injeção de SQL, XSS ou execução indevida de ações.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.1.6-04",
+    "topicoId": "3.4.1.6",
+    "textoBase": "Um assistente de IA integrado ao sistema de ouvidoria foi manipulado por instrução maliciosa e exibiu a um usuário trechos de manifestações de terceiros. A equipe precisa tratar o incidente.",
+    "enunciado": "O tratamento envolve conter o incidente, por exemplo desativando a integração ou restringindo as ferramentas do assistente, preservar as evidências, como os registros de entradas, saídas e chamadas de ferramentas com horários sincronizados e integridade protegida, e avaliar se o incidente pode acarretar risco ou dano relevante aos titulares, hipótese em que a LGPD exige comunicação à ANPD e aos titulares afetados.",
+    "gabarito": "C",
+    "comentario": "Certo. Contenção, preservação de evidências (logs íntegros, relógios sincronizados, cadeia de custódia) e avaliação do risco seguem o ciclo de resposta a incidentes. O art. 48 da LGPD exige comunicar à ANPD e ao titular o incidente que possa acarretar risco ou dano relevante.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.1.6-05",
+    "topicoId": "3.4.1.6",
+    "enunciado": "Registros de segurança devem abranger eventos como falhas de autenticação, alterações de permissões e acessos a dados sensíveis, com horário sincronizado e proteção contra alteração, para servirem de evidência em investigações. Para facilitar a análise forense de ataques de força bruta, recomenda-se registrar as senhas digitadas nas tentativas de login malsucedidas.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta. Registrar senhas, mesmo as erradas, é falha grave: usuários muitas vezes erram por pouco ou digitam a senha de outro sistema, e o log vira repositório de credenciais. Registra-se o evento (usuário, origem, horário, resultado), nunca o segredo.",
     "revisada": false,
     "origem": "ia"
   },
@@ -198,6 +346,35 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.2.1-05",
+    "topicoId": "3.4.2.1",
+    "textoBase": "O sistema de convênios consome a API de um sistema de cadastro mantido por outra equipe. Mudanças no formato da API vinham quebrando a integração em produção.",
+    "enunciado": "Testes unitários verificam unidades isoladas, frequentemente com dublês das dependências, e testes de integração verificam a interação com componentes reais, como banco de dados. Testes de aceitação verificam se o sistema atende aos critérios de negócio. Nos testes de contrato orientados ao consumidor, o provedor escreve as expectativas sobre sua própria API, e o consumidor as verifica em seu pipeline.",
+    "gabarito": "E",
+    "comentario": "Errado. As descrições dos testes unitários, de integração e de aceitação estão corretas, mas o fluxo dos testes de contrato está invertido. Na abordagem orientada ao consumidor (como no Pact), o consumidor registra suas expectativas e o provedor as verifica no próprio pipeline. Assim, mudanças que quebrariam consumidores são barradas antes da implantação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.2.1-06",
+    "topicoId": "3.4.2.1",
+    "enunciado": "Em testes automatizados, um stub fornece respostas predefinidas às chamadas feitas durante o teste, um mock permite verificar se determinadas interações ocorreram, como a chamada a um método com certos argumentos, e um fake é uma implementação funcional simplificada, como um repositório em memória. A escolha do tipo de dublê depende do que o teste pretende verificar.",
+    "gabarito": "C",
+    "comentario": "Certo. É a taxonomia de dublês de teste (Meszaros e Fowler). Mocks em excesso acoplam o teste à implementação; fakes e stubs focam no resultado. A escolha depende de verificar estado ou comportamento.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.2.1-07",
+    "topicoId": "3.4.2.1",
+    "textoBase": "Os testes de integração de um sistema usam banco H2 em memória, enquanto a produção usa PostgreSQL. Uma consulta com função específica do PostgreSQL passou nos testes e falhou em produção.",
+    "enunciado": "Bancos em memória aceleram os testes, mas diferem do banco de produção em sintaxe, tipos e comportamento. Ferramentas como Testcontainers permitem executar os testes de integração contra instância real do mesmo banco usado em produção, em contêiner descartável. O modo de compatibilidade do H2 reproduz fielmente o comportamento do PostgreSQL, o que dispensa os testes com o banco real.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas, e o caso mostra por que a terceira não procede: os modos de compatibilidade do H2 cobrem parte da sintaxe, mas não reproduzem funções, tipos, planos e comportamento transacional do PostgreSQL. Testes de integração confiáveis usam o mesmo banco da produção.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.2.2-01",
     "topicoId": "3.4.2.2",
     "enunciado": "Ferramentas de análise estática examinam o código sem executá-lo e podem identificar padrões de defeitos, vulnerabilidades e violações de padrões de codificação.",
@@ -221,6 +398,35 @@
     "enunciado": "A revisão de código por pares contribui para detectar defeitos, disseminar conhecimento na equipe e manter a consistência do código.",
     "gabarito": "C",
     "comentario": "Certo. Além de achar erros, a revisão espalha o conhecimento do sistema (reduz dependência de uma única pessoa) e é também um controle de segregação de funções: ninguém aprova o próprio código.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.2.2-04",
+    "topicoId": "3.4.2.2",
+    "textoBase": "Um sistema atingiu 100% de cobertura de linhas nos testes, mas um defeito em regra de cálculo chegou à produção. A análise mostrou que os testes executavam o código sem verificar os resultados.",
+    "enunciado": "Cobertura de linhas mostra o código executado pelos testes, e não se eles verificam o comportamento correto; testes sem asserções relevantes produzem cobertura alta sem detectar defeitos. A cobertura de ramos é critério mais exigente que a de linhas, e o teste de mutação ajuda a avaliar a capacidade dos testes de detectar alterações no código. A revisão de código por pares complementa a análise estática, por identificar problemas de lógica e de desenho.",
+    "gabarito": "C",
+    "comentario": "Certo. Cobertura é condição necessária, não suficiente. A de ramos exige os dois caminhos de cada decisão. Os testes de mutação introduzem pequenas alterações e conferem se os testes falham. A revisão por pares encontra problemas de lógica e de desenho que as ferramentas não acham.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.2.2-05",
+    "topicoId": "3.4.2.2",
+    "textoBase": "Em uma equipe, as solicitações de mesclagem chegam a ter 3 mil linhas alteradas, e os revisores comentam principalmente espaçamento e nomes de variáveis.",
+    "enunciado": "Mudanças pequenas e focadas facilitam a revisão e aumentam a chance de detectar problemas. Formatação e convenções de estilo podem ser verificadas automaticamente por formatadores e analisadores estáticos, liberando os revisores para aspectos como lógica, desenho, segurança e testes. Listas de verificação ajudam a manter a consistência das revisões.",
+    "gabarito": "C",
+    "comentario": "Certo. Revisões grandes recebem atenção superficial. Automatizar o estilo tira o ruído da revisão humana, que deve se concentrar no que as ferramentas não avaliam bem: correção, desenho, legibilidade e riscos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.2.2-06",
+    "topicoId": "3.4.2.2",
+    "enunciado": "No teste de mutação, a ferramenta introduz pequenas alterações no código, como trocar um operador relacional, e executa os testes. O mutante é considerado morto quando algum teste falha. Um mutante que sobrevive indica, em regra, defeito no código de produção, que deve ser corrigido antes da implantação.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. O mutante sobrevivente indica que os testes não detectaram a alteração, ou seja, uma fraqueza dos testes (ou um mutante equivalente, que não muda o comportamento). O código de produção original não tem, por isso, defeito.",
     "revisada": false,
     "origem": "ia"
   },
@@ -252,6 +458,26 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.2.3-04",
+    "topicoId": "3.4.2.3",
+    "textoBase": "Para testar um novo módulo de cálculo de benefícios, a equipe propôs copiar a base de produção, com dados de 3 milhões de beneficiários, para o ambiente de homologação, acessível a desenvolvedores e a empresa terceirizada.",
+    "enunciado": "Dados de teste devem representar os casos relevantes, inclusive os de borda, e podem ser gerados sinteticamente ou derivados de produção com anonimização ou mascaramento. A cópia integral da base de produção para homologação é prática recomendada, por garantir o realismo dos testes, desde que o ambiente seja protegido por senha.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta. A cópia integral de dados pessoais reais para ambiente menos protegido, acessível a terceiros, contraria a necessidade e a segurança da LGPD. Proteger com senha não resolve. O recomendado é usar dados sintéticos ou mascarados, que mantenham as características necessárias aos testes.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.2.3-05",
+    "topicoId": "3.4.2.3",
+    "textoBase": "Um teste automatizado falha em cerca de 10% das execuções do pipeline, sem mudança no código. A equipe passou a reexecutar o pipeline até que ele passe.",
+    "enunciado": "Testes intermitentes (flaky) costumam ter causas como dependência de horário, de ordem de execução, de concorrência ou de serviços externos. Reexecutar até passar mascara o problema e reduz a confiança na suíte. O tratamento adequado envolve isolar o teste, investigar a causa e corrigi-la, por exemplo controlando o relógio ou substituindo a dependência externa por dublê.",
+    "gabarito": "C",
+    "comentario": "Certo. Testes intermitentes corroem a confiança: a equipe passa a ignorar falhas reais. Quarentena com prazo, diagnóstico da causa e correção (relógio controlado, dados isolados, esperas determinísticas) são o caminho.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.2.4-01",
     "topicoId": "3.4.2.4",
     "enunciado": "Quando uma métrica de qualidade se torna meta, como a exigência de cobertura mínima de testes, a equipe pode passar a otimizar o número em vez da qualidade, escrevendo, por exemplo, testes sem verificações relevantes.",
@@ -275,6 +501,26 @@
     "enunciado": "A ausência de defeitos registrados em produção comprova a alta qualidade do software, independentemente de quanto ele é usado e de como os defeitos são reportados.",
     "gabarito": "E",
     "comentario": "Errado. Pode haver pouco uso, canal de suporte ruim ou usuários que desistem em vez de reclamar. É a mesma lógica de baixa ocorrência × baixa detecção cobrada nas disciplinas de controle.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.2.4-04",
+    "topicoId": "3.4.2.4",
+    "textoBase": "Uma gerência estabeleceu meta de cobertura mínima de 90% para bonificar equipes. Em seis meses, a cobertura subiu de 55% para 92%, mas a quantidade de defeitos encontrados em produção não se alterou.",
+    "enunciado": "O caso ilustra a lei de Goodhart, segundo a qual, quando uma medida se torna meta, ela deixa de ser boa medida. A pressão pela meta pode ter levado a testes superficiais que elevam a cobertura sem aumentar a detecção de defeitos. Métricas de qualidade devem ser interpretadas em conjunto, por exemplo com defeitos escapados para produção e resultados de testes de mutação.",
+    "gabarito": "C",
+    "comentario": "Certo. Métricas usadas como alvo de incentivo tendem a ser manipuladas, mesmo sem má-fé. A cobertura subir sem queda dos defeitos indica testes pouco eficazes. Combinar indicadores de resultado (defeitos escapados) com indicadores de eficácia (mutação) dá uma leitura mais fiel.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.2.4-05",
+    "topicoId": "3.4.2.4",
+    "textoBase": "Uma diretoria passou a comparar as equipes pela velocidade em pontos de história por sprint e a cobrar aumento contínuo desse número.",
+    "enunciado": "Pontos de história são estimativas relativas, calibradas por cada equipe, e não são comparáveis entre equipes. Usá-los como meta de desempenho tende a gerar inflação das estimativas, sem aumento real de entrega. Indicadores de resultado para os usuários e métricas de fluxo, como tempo de ciclo, são mais adequados para acompanhar a entrega.",
+    "gabarito": "C",
+    "comentario": "Certo. A velocidade serve ao planejamento da própria equipe. Quando vira meta, aplica-se a lei de Goodhart: os pontos sobem e a entrega não. Resultados e métricas de fluxo medem melhor o que importa.",
     "revisada": false,
     "origem": "ia"
   },
@@ -306,6 +552,25 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.2.5-04",
+    "topicoId": "3.4.2.5",
+    "textoBase": "Antes de lançar novo portal, a equipe executou testes funcionais automatizados, teste de carga com o dobro do pico esperado, varredura dinâmica de segurança e avaliação de acessibilidade com ferramenta automática, que não apontou erros.",
+    "enunciado": "Os testes de carga verificam se o sistema atende aos requisitos de desempenho sob demanda elevada, e a varredura dinâmica avalia a aplicação em execução, sem acesso ao código-fonte. A aprovação na ferramenta automática de acessibilidade comprova a conformidade do portal com o nível AA das WCAG, dispensando avaliação manual e testes com pessoas com deficiência.",
+    "gabarito": "E",
+    "comentario": "Errado. O que se diz sobre teste de carga e DAST está correto. Ferramentas automáticas detectam uma fração dos problemas de acessibilidade: não avaliam se o texto alternativo faz sentido, se a ordem de foco é lógica ou se o fluxo é compreensível. A conformidade exige avaliação manual e, idealmente, testes com usuários de tecnologias assistivas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.2.5-05",
+    "topicoId": "3.4.2.5",
+    "enunciado": "O teste de carga verifica o comportamento do sistema sob a demanda esperada, inclusive nos picos previstos. O teste de estresse aplica carga constante e moderada por longo período, como 24 horas, para identificar vazamentos de memória e degradação gradual. O teste de resistência (soak) eleva a carga além dos limites previstos para descobrir o ponto de ruptura e o modo de falha.",
+    "gabarito": "E",
+    "comentario": "Errado. A definição do teste de carga está correta, mas as duas seguintes estão trocadas. O teste de estresse vai além dos limites para achar o ponto de ruptura; o de resistência (soak) mantém carga por longo período para revelar vazamentos e degradação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.3.1-01",
     "topicoId": "3.4.3.1",
     "enunciado": "Na integração contínua, os desenvolvedores integram suas alterações ao ramo principal com frequência, e cada integração dispara build e testes automatizados para detectar problemas cedo.",
@@ -329,6 +594,25 @@
     "enunciado": "Ramos de funcionalidade de longa duração, mantidos isolados por meses, reduzem os conflitos de integração e são a prática recomendada na integração contínua.",
     "gabarito": "E",
     "comentario": "Errado. Ramos longos acumulam divergência e geram integrações difíceis (merge hell). A integração contínua pede ramos curtos ou desenvolvimento baseado no tronco (trunk-based), com feature flags para esconder o que não está pronto.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.3.1-04",
+    "topicoId": "3.4.3.1",
+    "enunciado": "Na integração contínua, os desenvolvedores integram suas mudanças ao ramo principal com frequência, e cada integração é verificada por build e testes automatizados. Na entrega contínua, cada mudança aprovada no pipeline é implantada automaticamente em produção, sem decisão humana. Na implantação contínua, o software é mantido em condição de ser implantado prontamente, mas a liberação para produção depende de aprovação manual.",
+    "gabarito": "E",
+    "comentario": "Errado. A integração contínua está correta, mas as definições seguintes estão trocadas. Na entrega contínua, o software está sempre pronto para implantar e a ida para produção é uma decisão (pode ser manual). Na implantação contínua, cada mudança aprovada no pipeline vai automaticamente para produção.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.3.1-05",
+    "topicoId": "3.4.3.1",
+    "textoBase": "Uma equipe trabalhava com ramos de funcionalidade que duravam semanas, e cada integração ao ramo principal gerava conflitos extensos. Passou a adotar desenvolvimento baseado no tronco.",
+    "enunciado": "No desenvolvimento baseado no tronco, as mudanças são integradas ao ramo principal com frequência, em ramos de vida curta, o que reduz conflitos de mesclagem. Funcionalidades incompletas podem ser integradas desativadas por chaves de funcionalidade. Reescrever o histórico com rebase em ramos compartilhados com outras pessoas deve ser evitado, pois força os demais a reconciliar o histórico alterado.",
+    "gabarito": "C",
+    "comentario": "Certo. Integração frequente é o cerne da integração contínua. Feature flags separam implantar de liberar. Rebase em ramo compartilhado reescreve commits que outros já têm, o que causa divergências e retrabalho.",
     "revisada": false,
     "origem": "ia"
   },
@@ -360,6 +644,25 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.3.2-04",
+    "topicoId": "3.4.3.2",
+    "textoBase": "Um pacote de código aberto usado por centenas de sistemas foi comprometido: uma versão nova, publicada por invasor, continha código que exfiltrava variáveis de ambiente. Alguns sistemas do órgão foram afetados porque o build baixava a versão mais recente disponível.",
+    "enunciado": "Fixar versões por meio de arquivos de bloqueio de dependências, com verificação de integridade, reduz o risco de incorporar automaticamente versões maliciosas. Análise de composição de software, inventário de componentes (SBOM) e uso de repositório interno de artefatos aprovados são práticas de segurança da cadeia de suprimentos. Atualizações continuam necessárias, mas devem passar por revisão e pelo pipeline.",
+    "gabarito": "C",
+    "comentario": "Certo. Versões flutuantes incorporam código novo sem revisão. Arquivos de bloqueio com hash, SCA, SBOM e repositório espelho controlado reduzem o risco de ataques à cadeia de suprimentos. Fixar versões sem atualizar acumula vulnerabilidades conhecidas, por isso as atualizações devem ser controladas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.3.2-05",
+    "topicoId": "3.4.3.2",
+    "enunciado": "Na segurança da cadeia de suprimentos de software, a assinatura de artefatos e o registro de sua proveniência permitem verificar quem os produziu e como. No ataque de confusão de dependências, o atacante publica em repositório público pacote com nome ligeiramente diferente de uma biblioteca popular, contando com erros de digitação dos desenvolvedores ao declarar a dependência.",
+    "gabarito": "E",
+    "comentario": "Errado. A assinatura e a proveniência estão corretamente descritas. O ataque descrito é o typosquatting. Na confusão de dependências, o atacante publica no repositório público um pacote com o mesmo nome de um pacote interno da organização, com versão maior, e o gerenciador o prefere ao interno. Escopos, repositório único configurado e fixação de origem mitigam o ataque.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.3.3-01",
     "topicoId": "3.4.3.3",
     "enunciado": "Construir o artefato uma única vez no pipeline e promover o mesmo artefato entre os ambientes de homologação e produção reduz o risco de diferenças entre o que foi testado e o que foi implantado.",
@@ -383,6 +686,16 @@
     "enunciado": "Quando um teste automatizado falha no pipeline, a prática recomendada é desabilitá-lo para não atrasar a entrega e investigar o problema somente se ele voltar a ocorrer em produção.",
     "gabarito": "E",
     "comentario": "Errado. A falha do teste é exatamente o aviso que o pipeline deveria dar. Desabilitar testes que falham anula o controle. Se o teste é instável, deve ser corrigido; se detectou defeito, o código é que deve ser corrigido.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.3.3-04",
+    "topicoId": "3.4.3.3",
+    "textoBase": "O build de um sistema dependia de comandos executados manualmente na máquina de um desenvolvedor, que gerava o pacote e o copiava para o servidor.",
+    "enunciado": "A automação do build, do teste e da implantação em pipeline reduz erros manuais e torna o processo repetível e rastreável. Builds reprodutíveis, com versões fixadas de dependências e de ferramentas, permitem gerar o mesmo artefato a partir do mesmo código. O artefato gerado deve ser versionado e armazenado em repositório próprio, para ser promovido entre os ambientes.",
+    "gabarito": "C",
+    "comentario": "Certo. Builds manuais dependem de pessoas e de máquinas específicas e não deixam rastro. Pipelines automatizados, builds reprodutíveis e repositório de artefatos garantem que se saiba exatamente o que está em cada ambiente.",
     "revisada": false,
     "origem": "ia"
   },
@@ -414,6 +727,26 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.3.4-04",
+    "topicoId": "3.4.3.4",
+    "textoBase": "Uma aplicação usa arquivos de configuração diferentes, empacotados no próprio artefato, para desenvolvimento, homologação e produção, gerando um build distinto para cada ambiente. As senhas de produção constam do arquivo de configuração versionado.",
+    "enunciado": "A prática recomendada é gerar um único artefato e promovê-lo entre os ambientes, injetando a configuração em tempo de implantação, por exemplo por variáveis de ambiente ou serviço de configuração. Segredos devem ficar em cofre próprio, com acesso restrito por ambiente, e não em repositórios de código. Essa segregação impede que credenciais de produção sejam usadas em ambientes de menor controle.",
+    "gabarito": "C",
+    "comentario": "Certo. Construir uma vez e implantar muitas vezes garante que o que foi testado é o que vai para produção. A configuração externalizada (12-factor) e os segredos em cofre, segregados por ambiente, protegem as credenciais e reduzem o risco de usar recursos de produção por engano.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.3.4-05",
+    "topicoId": "3.4.3.4",
+    "textoBase": "Um sistema tem três arquivos de configuração no repositório (desenvolvimento, homologação e produção), e o de produção contém a senha do banco. Desenvolvedores usam cópia da base de produção em homologação para reproduzir defeitos.",
+    "enunciado": "A senha deve sair do repositório e ser fornecida em tempo de execução, por variável de ambiente ou cofre de segredos, com troca da credencial exposta. O mesmo artefato deve ser promovido entre os ambientes, mudando a configuração externa. O uso de cópia da base de produção em homologação é compatível com a LGPD, pois o tratamento ocorre dentro do próprio órgão controlador, o que dispensa anonimização ou mascaramento dos dados pessoais.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. A cópia integral de dados pessoais para homologação amplia o acesso e o risco sem necessidade, contrariando os princípios da necessidade e da segurança da LGPD. Usam-se dados sintéticos, mascarados ou anonimizados, com controle de acesso ao ambiente.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.3.5-01",
     "topicoId": "3.4.3.5",
     "enunciado": "Feature flags permitem implantar o código de uma funcionalidade desativado e ativá-lo depois, de forma gradual, bem como desativá-lo rapidamente em caso de problema, sem nova implantação.",
@@ -437,6 +770,35 @@
     "enunciado": "Após uma implantação, acompanhar métricas como a taxa de erros e a latência permite detectar rapidamente regressões e decidir pela reversão.",
     "gabarito": "C",
     "comentario": "Certo. Sem observabilidade, a equipe só descobre o problema quando os usuários reclamam. Com métricas comparadas antes e depois, a reversão pode ser decidida, ou até automatizada, em minutos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.3.5-04",
+    "topicoId": "3.4.3.5",
+    "textoBase": "Uma equipe passou a implantar novas versões pela estratégia azul-verde, alternando o tráfego entre dois ambientes idênticos. Ambos os ambientes usam o mesmo banco de dados.",
+    "enunciado": "A estratégia permite reverter rapidamente, devolvendo o tráfego ao ambiente anterior. Como os dois ambientes compartilham o banco, as migrações de esquema dispensam cuidados de compatibilidade, já que cada ambiente executa sua própria versão da aplicação. A observação de métricas de erro e de latência logo após a troca orienta a decisão de manter ou reverter a versão.",
+    "gabarito": "E",
+    "comentario": "Errado. A reversão rápida e o uso de métricas para decidir estão corretos. Justamente por compartilharem o banco, as migrações precisam ser compatíveis com a versão antiga e a nova (expandir e contrair). Do contrário, a reversão do tráfego falha, porque a versão anterior não reconhece o esquema alterado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.3.5-05",
+    "topicoId": "3.4.3.5",
+    "textoBase": "Uma nova versão foi liberada para 5% dos usuários. Os painéis mostraram aumento da taxa de erros nesse grupo em relação aos demais, e a liberação foi interrompida e revertida.",
+    "enunciado": "A situação descreve implantação canário, em que a nova versão recebe pequena parcela do tráfego e é comparada à versão estável antes da ampliação. A reversão rápida pressupõe que as mudanças de banco sejam compatíveis com as duas versões, como no padrão expandir e contrair. Na implantação azul-verde, por sua vez, os dois ambientes recebem tráfego dividido de forma gradual, com aumento progressivo do percentual destinado ao novo ambiente.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. No azul-verde, o tráfego é comutado de uma vez do ambiente atual para o novo, mantendo o anterior pronto para retorno imediato. A divisão gradual do tráfego é característica do canário.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.3.5-06",
+    "topicoId": "3.4.3.5",
+    "enunciado": "A observabilidade apoia-se em logs, métricas e rastreamento distribuído. Um objetivo de nível de serviço (SLO) de 99,9% de disponibilidade mensal admite cerca de 43 minutos de indisponibilidade no mês, margem chamada orçamento de erros. Esgotado o orçamento, a prática usual é priorizar a confiabilidade, desacelerando a liberação de novas funcionalidades.",
+    "gabarito": "C",
+    "comentario": "Certo. 0,1% de 30 dias (43.200 minutos) são 43,2 minutos. O orçamento de erros equilibra velocidade e confiabilidade: enquanto há margem, a equipe arrisca mais; esgotado, o foco passa à estabilidade.",
     "revisada": false,
     "origem": "ia"
   },
@@ -468,6 +830,26 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.3.6-04",
+    "topicoId": "3.4.3.6",
+    "textoBase": "Após incidente que deixou o sistema de agendamento fora do ar por três horas, a equipe realizou análise pós-incidente e passou a acompanhar indicadores de entrega.",
+    "enunciado": "A análise pós-incidente sem atribuição de culpa individual favorece o relato honesto e o foco em causas sistêmicas. Entre os indicadores do programa DORA, figuram a frequência de implantação, o tempo de espera para mudanças, a taxa de falha de mudanças e o tempo de recuperação de falhas, que combinam velocidade e estabilidade da entrega.",
+    "gabarito": "C",
+    "comentario": "Certo. As quatro métricas-chave do DORA medem vazão (frequência e tempo de espera) e estabilidade (taxa de falhas e tempo de recuperação). A cultura de pós-incidente sem culpa é recomendada porque a punição individual inibe o relato e esconde as causas organizacionais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.3.6-05",
+    "topicoId": "3.4.3.6",
+    "textoBase": "Após incidente que deixou um sistema fora do ar por seis horas, verificou-se que o último backup restaurável era de dois dias antes. O plano de continuidade previa tempo de recuperação de quatro horas e perda máxima de dados de uma hora.",
+    "enunciado": "No caso, foram descumpridos o objetivo de tempo de recuperação (RTO), de quatro horas, e o objetivo de ponto de recuperação (RPO), de uma hora. Testes periódicos de restauração ajudam a revelar backups inutilizáveis antes do incidente. A análise pós-incidente deve buscar a identificação do servidor responsável pela falha, para aplicação de sanção, como forma de prevenir a repetição do problema.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. A boa prática é a análise pós-incidente sem culpa, voltada às causas sistêmicas e às ações de melhoria. A busca de culpados inibe o relato honesto e esconde as causas reais. Apurar responsabilidade disciplinar é outro procedimento, aplicável quando há indício de infração.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.4.1-01",
     "topicoId": "3.4.4.1",
     "enunciado": "A descoberta de produto busca entender o problema e validar se uma solução é desejável, viável e factível antes de investir na sua construção completa.",
@@ -491,6 +873,25 @@
     "enunciado": "Um produto mínimo viável (MVP) permite testar hipóteses com usuários reais com o menor esforço possível, gerando aprendizado para orientar as próximas entregas.",
     "gabarito": "C",
     "comentario": "Certo. O MVP não é uma versão malfeita do produto, e sim o mínimo necessário para aprender algo relevante. Se a hipótese falhar, perde-se pouco.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.4.1-04",
+    "topicoId": "3.4.4.1",
+    "textoBase": "Para um novo serviço de solicitação de segunda via de documentos, a equipe de produto entrevistou usuários, testou protótipos e lançou versão inicial com o fluxo mais demandado, acompanhando a taxa de conclusão e o tempo de atendimento.",
+    "enunciado": "A abordagem combina descoberta, que investiga problemas e valida hipóteses, com entrega, que constrói e disponibiliza a solução, de forma contínua. O acompanhamento de indicadores de resultado para os usuários, e não só de produtos entregues, orienta as decisões. O produto mínimo viável (MVP) é a primeira versão completa do produto, com o conjunto das funcionalidades planejadas, liberada para validar a aceitação no mercado.",
+    "gabarito": "E",
+    "comentario": "Errado. A descrição de descoberta, entrega e foco em resultados está correta. O MVP é a menor versão que permite aprender sobre uma hipótese com o menor esforço, não a versão completa com as funcionalidades planejadas. Seu propósito é reduzir o risco de construir o que os usuários não precisam.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.4.1-05",
+    "topicoId": "3.4.4.1",
+    "enunciado": "Na gestão de produtos digitais, a descoberta busca validar, antes do desenvolvimento em escala, se a solução é desejável para os usuários, viável tecnicamente e sustentável para a organização. O produto mínimo viável (MVP) é a primeira versão completa do produto, com o conjunto integral das funcionalidades especificadas, entregue após a conclusão de todo o desenvolvimento.",
+    "gabarito": "E",
+    "comentario": "Errado. A descrição da descoberta está correta. O MVP é a menor versão que permite aprender com usuários reais e testar hipóteses com o menor esforço; ele não reúne o escopo completo. O produto evolui em ciclos a partir do que se aprende.",
     "revisada": false,
     "origem": "ia"
   },
@@ -531,6 +932,34 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.4.2-05",
+    "topicoId": "3.4.4.2",
+    "enunciado": "Segundo o Guia do Scrum de 2020, a Sprint tem duração de um mês ou menos, e a Daily Scrum, de 15 minutos, é um evento para os Developers. O Product Owner é responsável por gerenciar o Product Backlog e tem a autoridade para cancelar a Sprint, caso a Meta da Sprint se torne obsoleta. No Kanban, a limitação do trabalho em andamento (WIP) favorece o fluxo e a redução do tempo de ciclo.",
+    "gabarito": "C",
+    "comentario": "Certo. Duração da Sprint, Daily de 15 minutos para os Developers, Product Owner responsável pelo backlog e com autoridade para cancelar a Sprint: tudo está no Guia de 2020. No Kanban, limitar o WIP reduz as filas e, pela lei de Little, o tempo de ciclo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.4.2-06",
+    "topicoId": "3.4.4.2",
+    "enunciado": "No Scrum, a sprint tem duração fixa de até um mês. O Product Owner é responsável por ordenar o backlog do produto, e os Developers elaboram o backlog da sprint e decidem como transformar os itens em incremento que atenda à definição de pronto. Na revisão da sprint, o Scrum Team inspeciona o próprio processo de trabalho, as interações e as ferramentas, para identificar melhorias a aplicar na sprint seguinte.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. A inspeção do processo, das interações e das ferramentas é objetivo da retrospectiva. Na revisão, o time e as partes interessadas inspecionam o resultado da sprint (o incremento) e adaptam o backlog do produto.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.4.2-07",
+    "topicoId": "3.4.4.2",
+    "textoBase": "Um quadro Kanban de sustentação tem em média 30 itens em andamento e conclui 10 itens por semana. A equipe decidiu limitar a 15 os itens em andamento.",
+    "enunciado": "Pela lei de Little, o tempo médio de ciclo é a razão entre o trabalho em andamento e a vazão, cerca de três semanas no cenário inicial. Mantida a vazão, a redução do trabalho em andamento para 15 itens tende a reduzir o tempo médio de ciclo para cerca de uma semana e meia. Os limites de trabalho em andamento evidenciam gargalos e estimulam a conclusão antes do início de novos itens.",
+    "gabarito": "C",
+    "comentario": "Certo. Tempo de ciclo = WIP / vazão: 30/10 = 3 semanas; 15/10 = 1,5 semana. Limitar o WIP reduz a troca de contexto e revela onde o fluxo trava.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.4.3-01",
     "topicoId": "3.4.4.3",
     "enunciado": "Na técnica de priorização MoSCoW, os itens são classificados como Must have, Should have, Could have e Won't have (this time).",
@@ -554,6 +983,45 @@
     "enunciado": "A Definição de Pronto (Definition of Done) estabelece critérios de qualidade comuns a todos os itens, como código revisado e testado, enquanto os critérios de aceitação são específicos de cada item.",
     "gabarito": "C",
     "comentario": "Certo. Um item só está pronto quando atende à Definição de Pronto (vale para todos) e aos seus próprios critérios de aceitação (específicos daquela história).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.4.3-04",
+    "topicoId": "3.4.4.3",
+    "textoBase": "O backlog de um produto tem três itens: A, com custo do atraso 20 e tamanho 10; B, com custo do atraso 12 e tamanho 3; C, com custo do atraso 8 e tamanho 8.",
+    "enunciado": "Pelo método WSJF, que divide o custo do atraso pelo tamanho do trabalho, a ordem de prioridade é A, B e C, porque A tem o maior custo do atraso. Critérios de aceitação são específicos de cada item, ao passo que a Definição de Pronto se aplica ao conjunto dos itens do incremento. Indicadores de resultado medem a mudança gerada para os usuários, como a redução do tempo de atendimento.",
+    "gabarito": "E",
+    "comentario": "Errado. Pelo WSJF (custo do atraso ÷ tamanho), B = 12/3 = 4; A = 20/10 = 2; C = 8/8 = 1. A ordem é B, A, C. Priorizar só pelo custo do atraso ignora o tamanho, que é o que o método pondera. O restante do item está correto.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.4.3-05",
+    "topicoId": "3.4.4.3",
+    "textoBase": "O critério de aceitação de uma história de usuário foi escrito assim: 'Dado que o cidadão informou CPF válido e sem pendências, quando solicitar a certidão, então o sistema deve emitir o documento em PDF com código de verificação'.",
+    "enunciado": "O critério segue o formato dado-quando-então, associado ao desenvolvimento orientado a comportamento (BDD), e é verificável, podendo ser automatizado como teste de aceitação. Critérios de aceitação descrevem condições de uma história específica, ao passo que a definição de pronto reúne padrões de qualidade aplicáveis aos itens do backlog, como revisão de código e testes.",
+    "gabarito": "C",
+    "comentario": "Certo. Critérios de aceitação são específicos de cada item; a definição de pronto é transversal. O formato Given-When-Then torna o critério objetivo e automatizável.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.4.3-06",
+    "topicoId": "3.4.4.3",
+    "enunciado": "No método de priorização RICE, a pontuação considera alcance, impacto, confiança e esforço, e o esforço entra no denominador, de modo que iniciativas de menor esforço sobem na fila. No método MoSCoW, os itens classificados como Won't have são os de menor valor, que ficam descartados de forma definitiva do backlog do produto.",
+    "gabarito": "E",
+    "comentario": "Errado. A descrição do RICE está correta. No MoSCoW, Won't have (this time) indica o que não será feito no ciclo atual, por acordo; o item pode voltar a ser considerado em ciclos futuros. A categoria explicita o que está fora do escopo agora, sem descarte definitivo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.4.3-07",
+    "topicoId": "3.4.4.3",
+    "textoBase": "Um órgão contratou o desenvolvimento de novo serviço digital e acompanha seu sucesso pela quantidade de funcionalidades entregues por mês e pelo número de linhas de código produzidas.",
+    "enunciado": "Os indicadores descritos medem produção, e não resultado. Indicadores de resultado avaliam o efeito para os usuários e para a política pública, como a taxa de conclusão do serviço sem atendimento presencial, o tempo médio para obter a certidão e a satisfação dos usuários. Linhas de código produzidas são medida adequada de valor entregue, porque refletem diretamente o esforço de desenvolvimento.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. Linhas de código medem volume de código, não valor: mais código pode até indicar pior solução, e o esforço não se confunde com o benefício. O valor aparece nos resultados para os usuários.",
     "revisada": false,
     "origem": "ia"
   },
@@ -585,6 +1053,34 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.4.4-04",
+    "topicoId": "3.4.4.4",
+    "enunciado": "No Poder Executivo federal, o Plano Diretor de Tecnologia da Informação e Comunicação (PDTIC) é instrumento de diagnóstico, planejamento e gestão dos recursos e processos de TIC do órgão, alinhado à estratégia institucional. O Plano de Transformação Digital organiza as ações de digitalização de serviços pactuadas com o órgão central, e o Plano de Dados Abertos orienta as ações de abertura de dados do órgão, como a priorização e a publicação de bases.",
+    "gabarito": "C",
+    "comentario": "Certo. O PDTIC é o instrumento de planejamento de TIC no âmbito do SISP. O Plano de Transformação Digital é pactuado com a Secretaria de Governo Digital. O Plano de Dados Abertos (Decreto nº 8.777/2016) organiza a priorização, a publicação e a manutenção das bases abertas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.4.4-05",
+    "topicoId": "3.4.4.4",
+    "enunciado": "O Plano Diretor de Tecnologia da Informação e Comunicação (PDTIC) é instrumento de diagnóstico, planejamento e gestão dos recursos de TIC do órgão e deve estar alinhado à estratégia organizacional e à Estratégia de Governo Digital. O Plano de Dados Abertos, previsto no Decreto nº 8.777/2016, orienta a abertura de dados do órgão. Por tratar de matéria distinta, o Plano de Dados Abertos dispensa a indicação de bases a abrir e de cronograma, que constam do PDTIC.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. O Plano de Dados Abertos deve conter, entre outros elementos, o inventário e a priorização das bases a abrir e o cronograma de publicação. É esse conteúdo que o torna instrumento de planejamento da abertura de dados.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.4.4-06",
+    "topicoId": "3.4.4.4",
+    "textoBase": "Um órgão vai construir API para que outros órgãos consultem os dados de sua base de beneficiários. O PDTIC vigente não prevê a iniciativa, e o Plano de Transformação Digital do órgão inclui a integração com a plataforma gov.br.",
+    "enunciado": "Iniciativas relevantes de TIC devem constar do planejamento, o que pode exigir a revisão do PDTIC para incluir a API e suas necessidades de recursos. O compartilhamento de dados entre órgãos deve observar as regras do Decreto nº 10.046/2019, que dispõe sobre a governança no compartilhamento de dados na administração pública federal, além da LGPD. Por se tratar de dados pessoais, a disponibilização da base no Plano de Dados Abertos é medida adequada para viabilizar o acesso dos demais órgãos.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. Dados pessoais de beneficiários não são publicados como dados abertos; o compartilhamento entre órgãos ocorre por canais controlados, com base legal e finalidade definidas, conforme o Decreto nº 10.046/2019 e a LGPD. Dados abertos são, em regra, os não sigilosos e sem identificação pessoal.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.4.5-01",
     "topicoId": "3.4.4.5",
     "enunciado": "Matrizes de responsabilidade, como a RACI, explicitam, em cada atividade, quem é responsável por executar, quem responde pelo resultado, quem deve ser consultado e quem deve ser informado.",
@@ -608,6 +1104,25 @@
     "enunciado": "Os riscos identificados em um projeto de software devem ser registrados apenas no início, não sendo necessário revisá-los durante a execução.",
     "gabarito": "E",
     "comentario": "Errado. Riscos mudam: alguns se materializam, outros desaparecem e novos surgem. A gestão de riscos é contínua, com revisão periódica, responsáveis e respostas atualizadas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.4.5-04",
+    "topicoId": "3.4.4.5",
+    "textoBase": "Na avaliação do controle 'revisão trimestral dos acessos ao sistema de pagamentos', o gestor apresentou a norma interna que institui a revisão e o modelo de formulário a ser preenchido.",
+    "enunciado": "A norma e o modelo de formulário evidenciam o desenho do controle, mas não sua efetividade operacional. Para avaliar se o controle funcionou no período, o avaliador precisa de evidências da execução, como os formulários preenchidos de cada trimestre, os acessos revogados em decorrência das revisões e a identificação de quem as realizou.",
+    "gabarito": "C",
+    "comentario": "Certo. Teste de desenho verifica se o controle, como concebido, trata o risco; teste de efetividade verifica se ele operou de fato no período, com evidências de execução.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.4.5-05",
+    "topicoId": "3.4.4.5",
+    "enunciado": "No Modelo das Três Linhas do IIA, a gestão, como primeira linha, é responsável pelos riscos e pelos controles das operações. A segunda linha apoia e monitora a gestão de riscos, com funções como conformidade e gestão de riscos. A auditoria interna, como terceira linha, deve assumir a execução dos controles críticos da organização, para garantir sua efetividade com independência.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. A auditoria interna presta avaliação e consultoria independentes e objetivas; se executasse controles, avaliaria o próprio trabalho e perderia a independência. A execução dos controles cabe à gestão.",
     "revisada": false,
     "origem": "ia"
   },
@@ -639,6 +1154,24 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.5.1-04",
+    "topicoId": "3.4.5.1",
+    "enunciado": "Na Lei nº 14.133/2021, o estudo técnico preliminar é documento constitutivo da primeira etapa do planejamento da contratação, que caracteriza o interesse público envolvido e a sua melhor solução. Ele deve conter, entre outros elementos, a descrição da necessidade, a estimativa das quantidades e do valor e o posicionamento conclusivo sobre a adequação da contratação. O estudo é elaborado após a publicação do edital, para subsidiar a fase de julgamento das propostas.",
+    "gabarito": "E",
+    "comentario": "Errado. A definição (art. 6º, XX) e o conteúdo mínimo (art. 18, § 2º) estão corretos. O ETP é a primeira etapa do planejamento, anterior ao termo de referência e ao edital, e subsidia a elaboração destes. Elaborá-lo depois do edital inverte a lógica da fase preparatória.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.5.1-05",
+    "topicoId": "3.4.5.1",
+    "enunciado": "Na contratação de soluções de TIC pelos órgãos do SISP, a fase de planejamento inclui o documento de formalização da demanda, o estudo técnico preliminar, a análise de riscos e o termo de referência. O estudo técnico preliminar avalia as alternativas de solução e demonstra a viabilidade da contratação. O termo de referência é elaborado antes do estudo técnico preliminar, que se limita a justificar o modelo de execução já definido no termo.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas. A ordem é inversa: o estudo técnico preliminar vem antes e fundamenta o termo de referência, que detalha a solução escolhida no estudo (Lei nº 14.133/2021, art. 6º, XX e XXIII, e IN SGD/ME nº 94/2022).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.5.2-01",
     "topicoId": "3.4.5.2",
     "enunciado": "Ao comparar desenvolvimento próprio, contratação e reuso de soluções compartilhadas, devem ser considerados fatores como a capacidade da equipe interna, os custos de sustentação, o prazo e a dependência de fornecedores.",
@@ -666,6 +1199,16 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.5.2-04",
+    "topicoId": "3.4.5.2",
+    "textoBase": "Um órgão precisa de sistema de gestão de processos administrativos. As opções são: desenvolver internamente, com equipe de três pessoas; contratar solução de mercado sob licença; ou aderir a solução pública já usada por outros órgãos, com código aberto e comunidade ativa.",
+    "enunciado": "A comparação deve considerar a aderência aos requisitos, o custo total ao longo do ciclo de vida, a capacidade interna de sustentação, o risco de dependência de fornecedor e a possibilidade de evolução. A adesão a solução compartilhada pode reduzir custos e aproveitar melhorias de outros órgãos, mas exige verificar a governança da comunidade e a capacidade do órgão de implantá-la e mantê-la.",
+    "gabarito": "C",
+    "comentario": "Certo. Desenvolver, contratar ou compartilhar é decisão multicritério. Soluções públicas compartilhadas (como o software público) reduzem custos e dependência, mas pedem avaliar a governança do projeto e a capacidade local de implantação e sustentação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.5.3-01",
     "topicoId": "3.4.5.3",
     "enunciado": "O custo total de propriedade (TCO) considera não apenas o preço de aquisição, mas também os custos de implantação, operação, manutenção, treinamento e descontinuação ao longo da vida útil da solução.",
@@ -689,6 +1232,25 @@
     "enunciado": "O dimensionamento de uma contratação de serviços de TI pode ser feito sem qualquer base em dados históricos ou estimativas de demanda, pois o fornecedor ajustará as quantidades durante a execução.",
     "gabarito": "E",
     "comentario": "Errado. Quantidades sem base levam a superdimensionamento (pagar pelo que não se usa) ou subdimensionamento (aditivos e descontinuidade). O dimensionamento deve ser justificado com dados históricos e estimativas documentadas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.5.3-04",
+    "topicoId": "3.4.5.3",
+    "enunciado": "O custo total de propriedade de uma solução de TI considera, além da aquisição ou do licenciamento, custos de infraestrutura, implantação, migração, capacitação, suporte, manutenção e eventual saída. Na Lei nº 14.133/2021, a pesquisa de preços pode utilizar parâmetros como o painel de preços oficial, contratações similares de outros entes e pesquisa direta com, no mínimo, dois fornecedores.",
+    "gabarito": "E",
+    "comentario": "Errado. A composição do custo total de propriedade está correta. A pesquisa direta prevista no art. 23, § 1º, IV, da Lei nº 14.133/2021 exige no mínimo três fornecedores, mediante solicitação formal de cotação, com justificativa da escolha e orçamentos obtidos com antecedência de até seis meses da divulgação do edital.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.5.3-05",
+    "topicoId": "3.4.5.3",
+    "textoBase": "No estudo técnico preliminar de uma solução de armazenamento, a equipe comparou as propostas somente pelo preço de aquisição dos equipamentos e escolheu a menor.",
+    "enunciado": "A comparação deveria considerar o custo total de propriedade, que inclui, além da aquisição, custos de implantação, licenças, suporte, energia, capacitação, operação e descarte ao longo do ciclo de vida. Na pesquisa de preços da Lei nº 14.133/2021, podem ser usados parâmetros como o Painel de Preços, contratações similares de outros órgãos e pesquisa direta com fornecedores, de forma combinada ou não.",
+    "gabarito": "C",
+    "comentario": "Certo. O art. 18 e o art. 11 da Lei nº 14.133/2021 orientam a escolha da proposta mais vantajosa considerando o ciclo de vida. O art. 23, § 1º, lista os parâmetros de pesquisa de preços, que podem ser combinados.",
     "revisada": false,
     "origem": "ia"
   },
@@ -747,6 +1309,26 @@
     "origem": "ia"
   },
   {
+    "id": "3.4.5.5-04",
+    "topicoId": "3.4.5.5",
+    "textoBase": "Em contrato de manutenção evolutiva de software, o fiscal técnico verificou as entregas de uma ordem de serviço, e a empresa apresentou nota fiscal.",
+    "enunciado": "Segundo a Lei nº 14.133/2021, o objeto do contrato será recebido provisoriamente pelo responsável por seu acompanhamento e fiscalização e definitivamente por servidor ou comissão designada pela autoridade competente, mediante termo detalhado que comprove o atendimento das exigências contratuais. A lei determina, ainda, que os pagamentos observem, como regra, a ordem cronológica para cada fonte diferenciada de recursos.",
+    "gabarito": "C",
+    "comentario": "Certo. É o art. 140, I, a e b, da Lei nº 14.133/2021 (recebimento provisório e definitivo) e o art. 141 (ordem cronológica dos pagamentos por fonte de recursos, com exceções justificadas). Os níveis de serviço e as glosas apurados na fiscalização afetam o valor a pagar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.5.5-05",
+    "topicoId": "3.4.5.5",
+    "textoBase": "Em contrato de desenvolvimento de software remunerado por resultados, o instrumento de medição de resultado (IMR) prevê redução do pagamento quando o prazo das ordens de serviço é descumprido. O fiscal técnico recebeu provisoriamente uma entrega com atraso.",
+    "enunciado": "O IMR vincula o pagamento ao atendimento dos níveis de serviço, e o atraso enseja a redução prevista, sem prejuízo de sanções contratuais quando cabíveis. O recebimento provisório cabe ao fiscal técnico, e o definitivo, após verificação da qualidade e da conformidade, cabe ao gestor do contrato. A remuneração por resultados ajusta o pagamento ao serviço efetivamente prestado.",
+    "gabarito": "C",
+    "comentario": "Certo. Na IN SGD/ME nº 94/2022, o fiscal técnico faz o recebimento provisório e o gestor do contrato, o definitivo. Glosas pelo IMR ajustam o pagamento ao nível de serviço entregue e não se confundem com sanções.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "3.4.5.6-01",
     "topicoId": "3.4.5.6",
     "enunciado": "Prever em contrato a cessão dos direitos patrimoniais sobre o software desenvolvido sob encomenda, bem como a entrega do código-fonte e da documentação, reduz a dependência da administração em relação ao fornecedor.",
@@ -770,6 +1352,25 @@
     "enunciado": "O plano de saída define como a administração recuperará seus dados e fará a transição para outra solução ou fornecedor ao término do contrato, assegurando a continuidade do serviço.",
     "gabarito": "C",
     "comentario": "Certo. Deve prever formato e prazo de devolução dos dados, apoio à transição, eliminação segura dos dados pelo fornecedor e transferência de conhecimento. Planejar a saída na contratação é muito mais fácil do que negociá-la no fim.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.5.6-04",
+    "topicoId": "3.4.5.6",
+    "textoBase": "Um órgão contratou o desenvolvimento de sistema sob medida. Ao fim do contrato, a empresa recusou-se a entregar o código-fonte, alegando ser de sua propriedade, e o órgão ficou dependente dela para qualquer alteração.",
+    "enunciado": "O caso mostra a importância de o contrato prever a entrega do código-fonte, da documentação e dos dados em formatos abertos, além de plano de saída e de transição. Pela Lei nº 14.133/2021, nas contratações de desenvolvimento de software, o código-fonte permanece de propriedade da contratada, que cede à Administração licença de uso, sem transferência de direitos patrimoniais.",
+    "gabarito": "E",
+    "comentario": "Errado. A importância das cláusulas de entrega e do plano de saída está correta. O art. 93 da Lei nº 14.133/2021 determina o contrário: nas contratações que envolvem desenvolvimento de software, o contratado cede à Administração os direitos patrimoniais, incluindo o código-fonte e a documentação técnica, salvo exceções justificadas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "3.4.5.6-05",
+    "topicoId": "3.4.5.6",
+    "enunciado": "Nos termos da Lei nº 14.133/2021, nas contratações que contemplem o desenvolvimento de programas de computador, o autor deve ceder à Administração os direitos patrimoniais, o que inclui o fornecimento do código-fonte e da documentação pertinente. Cláusulas de portabilidade dos dados e plano de transição ao término do contrato reduzem a dependência do fornecedor. Por envolver bem imaterial, a cessão dos direitos patrimoniais é dispensada nas contratações de desenvolvimento de software, cabendo à Administração exigi-la por cláusula específica em cada caso.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras frases estão corretas, e a terceira contradiz a primeira. O art. 93 impõe a cessão como regra; a Administração pode deixar de exigi-la quando a contratação envolver atividade de pesquisa e desenvolvimento de caráter científico, tecnológico ou de inovação (art. 93, § 2º).",
     "revisada": false,
     "origem": "ia"
   }

@@ -27,6 +27,26 @@
     "origem": "ia"
   },
   {
+    "id": "2.4.1.1-04",
+    "topicoId": "2.4.1.1",
+    "textoBase": "Uma equipe recebeu a seguinte questão de auditoria: 'A implantação do agendamento eletrônico reduziu o tempo de espera para perícias médicas do órgão?'.",
+    "enunciado": "Para responder à questão, a informação central é a série histórica do tempo entre o pedido e a realização da perícia, antes e depois da implantação, extraída dos registros administrativos do sistema. Entrevistas com servidores e pesquisa de satisfação com usuários podem complementar a análise, ajudando a explicar as causas, mas não substituem a medição do indicador que a pergunta exige.",
+    "gabarito": "C",
+    "comentario": "Certo. A pergunta define a informação necessária: trata-se de tempo de espera, um dado quantitativo disponível em registros administrativos. Percepções servem para interpretar e explicar, mas não medem a variação. Sem a série antes e depois, a pergunta fica sem resposta.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.1.1-05",
+    "topicoId": "2.4.1.1",
+    "textoBase": "Uma auditoria quer responder: 'Qual proporção das famílias elegíveis ao programa de tarifa social de energia está de fato recebendo o desconto?'.",
+    "enunciado": "O numerador da medida, famílias que recebem o desconto, pode ser obtido nos registros administrativos das distribuidoras. O denominador, famílias elegíveis, também pode ser obtido nesses registros, pois eles abrangem as famílias de baixa renda de cada área de concessão, inclusive as que não solicitaram o benefício.",
+    "gabarito": "E",
+    "comentario": "Errado. O numerador está bem identificado. Mas registros administrativos cobrem quem se relaciona com o programa ou com a distribuidora, não necessariamente as famílias elegíveis que nunca se cadastraram. O denominador exige fontes como o CadÚnico e pesquisas amostrais, além de cuidado com a cobertura de cada base.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.4.1.2-01",
     "topicoId": "2.4.1.2",
     "enunciado": "Dado é o registro bruto; evidência é o dado ou a informação que, relacionado a uma pergunta ou critério, sustenta ou refuta uma afirmação; e interpretação é o sentido atribuído à evidência.",
@@ -50,6 +70,26 @@
     "enunciado": "Confrontar informações de fontes independentes é uma forma de verificar sua consistência, como comparar a nota fiscal de uma compra com o registro de entrada do bem no almoxarifado.",
     "gabarito": "C",
     "comentario": "Certo. Fontes independentes que concordam reforçam a confiabilidade; divergências apontam onde aprofundar. É o princípio de muitos testes de auditoria.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.1.2-04",
+    "topicoId": "2.4.1.2",
+    "textoBase": "No relatório de uma auditoria constam: (I) 'o sistema registra 312 processos sem movimentação há mais de 365 dias'; (II) 'o regulamento fixa prazo de 30 dias para a análise, de modo que os 312 processos estão em desconformidade com o critério'; (III) 'segundo o coordenador, os atrasos decorrem da falta de pessoal'; (IV) 'a gestão da unidade é negligente'.",
+    "enunciado": "O item I é um dado; o item II é evidência, pois resulta do confronto do dado com o critério; o item III é evidência documental corroborada, apta, por si, a sustentar conclusão sobre a causa do achado; e o item IV é juízo de valor, que não deve constar do relatório sem fundamentação nas evidências.",
+    "gabarito": "E",
+    "comentario": "Errado. A classificação de I, II e IV está correta. O item III é uma afirmação testemunhal do próprio gestor (uma alegação sobre a causa) e precisa ser confrontada com outras fontes, como a lotação da unidade e a série histórica da demanda, antes de sustentar uma conclusão. Não é evidência documental corroborada.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.1.2-05",
+    "topicoId": "2.4.1.2",
+    "textoBase": "Para confirmar que um fornecedor não prestou os serviços contratados, a equipe obteve: o relatório do fiscal do contrato; um parecer da área jurídica que se baseou no relatório do fiscal; e fotos georreferenciadas tiradas pela própria equipe no local.",
+    "enunciado": "O relatório do fiscal e o parecer jurídico não constituem fontes independentes, pois o segundo deriva do primeiro, e sua concordância não reforça a conclusão como fariam duas fontes autônomas. As fotos obtidas pela equipe são fonte independente e direta. O confronto de fontes deve considerar a origem de cada informação, além da quantidade de documentos que apontam no mesmo sentido.",
+    "gabarito": "C",
+    "comentario": "Certo. Triangular é confrontar fontes independentes. Documentos que repetem a mesma origem não somam força probatória. Evidência obtida diretamente pela equipe (inspeção física, fotos georreferenciadas) tende a ser mais confiável.",
     "revisada": false,
     "origem": "ia"
   },
@@ -90,6 +130,36 @@
     "origem": "ia"
   },
   {
+    "id": "2.4.2.1-05",
+    "topicoId": "2.4.2.1",
+    "textoBase": "No último ano, o município A, com 400 mil habitantes, registrou 120 denúncias de irregularidades em unidades de saúde; o município B, com 90 mil habitantes, registrou 45.",
+    "enunciado": "Em números absolutos, A registrou mais denúncias que B. Considerando o tamanho da população, porém, a taxa de A foi de 30 denúncias por 100 mil habitantes e a de B, de 50 por 100 mil. Assim, a taxa de A é 40% inferior à de B, o que equivale a dizer que a taxa de B é 40% superior à de A.",
+    "gabarito": "E",
+    "comentario": "Errado. As taxas estão corretas (120/4 = 30; 45/0,9 = 50), e a de A é de fato 40% inferior à de B ((50 − 30)/50). Mas a de B é cerca de 67% superior à de A ((50 − 30)/30), porque a base de comparação muda. Variações percentuais não são simétricas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.2.1-06",
+    "topicoId": "2.4.2.1",
+    "textoBase": "Em uma unidade com dez servidores, nove recebem gratificação mensal de R$ 10 mil e um, por decisão judicial, recebe R$ 110 mil.",
+    "enunciado": "A média das gratificações é de R$ 20 mil, e a mediana, de R$ 10 mil. Nessa distribuição, a mediana representa melhor o valor típico recebido pelos servidores, porque é pouco sensível a valores extremos, ao passo que a média é fortemente influenciada pelo valor discrepante.",
+    "gabarito": "C",
+    "comentario": "Certo. A soma é 9 × 10 + 110 = 200 mil, e 200/10 = 20 mil; a mediana (média do 5º e 6º valores ordenados) é 10 mil. Em distribuições assimétricas, como as de remuneração, a mediana é a medida de tendência central mais representativa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.2.1-07",
+    "topicoId": "2.4.2.1",
+    "textoBase": "Um relatório apresentou gráfico de barras com a cobertura vacinal de dois estados: 96% no estado X e 98% no estado Y. O eixo vertical começava em 95%, de modo que a barra de Y parecia ter o triplo da altura da barra de X.",
+    "enunciado": "O eixo truncado exagera visualmente a diferença entre os estados. A diferença real é de 2 pontos percentuais, o que corresponde a variação relativa de cerca de 20% da cobertura de Y em relação à de X. Em gráficos de barras, recomenda-se iniciar o eixo no zero, porque o comprimento da barra é lido como proporcional ao valor.",
+    "gabarito": "E",
+    "comentario": "Errado. A crítica ao eixo truncado e a recomendação de começar no zero estão corretas, assim como os 2 pontos percentuais. Mas a variação relativa é de cerca de 2,1% (2/96), e não de 20%. Pontos percentuais (diferença absoluta entre taxas) e variação percentual (relativa) não se confundem.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.4.2.2-01",
     "topicoId": "2.4.2.2",
     "enunciado": "Indicadores de percepção da corrupção medem a opinião de especialistas ou da população sobre o fenômeno, e não a quantidade de atos corruptos efetivamente ocorridos.",
@@ -113,6 +183,26 @@
     "enunciado": "Pesquisas de experiência, que perguntam se a pessoa foi solicitada a pagar propina ao usar um serviço, captam aspecto diferente dos indicadores de percepção e das estatísticas de denúncias.",
     "gabarito": "C",
     "comentario": "Certo. Cada tipo de indicador capta uma faceta: percepção (opinião), experiência (vivência direta), denúncias (relatos), detecção (controle) e sanções (resultado do processo). Nenhum, sozinho, mede a corrupção.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.2.2-04",
+    "topicoId": "2.4.2.2",
+    "textoBase": "Entre 2020 e 2024, o número de servidores federais punidos por corrupção em determinado órgão triplicou, ao passo que pesquisa anual de vitimização com usuários do órgão não mostrou alteração significativa na proporção de pessoas a quem foi solicitada propina.",
+    "enunciado": "O aumento das sanções pode refletir maior capacidade de detecção e de responsabilização, e não aumento da corrupção, hipótese reforçada pela estabilidade do indicador de experiência. Indicadores de denúncias, detecção e sanções medem a atuação das instituições de controle. O Índice de Percepção da Corrupção, da Transparência Internacional, por sua vez, mede a experiência direta da população com pedidos de propina.",
+    "gabarito": "E",
+    "comentario": "Errado. A leitura do caso e a natureza dos indicadores de sanção estão corretas. O erro está no IPC: ele agrega avaliações de especialistas e de empresários sobre a corrupção no setor público, ou seja, mede percepção, e não experiência direta. Experiência se mede por pesquisas de vitimização, como o Barômetro Global da Corrupção.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.2.2-05",
+    "topicoId": "2.4.2.2",
+    "textoBase": "Um ranking divulgado pela imprensa apontou o estado A como o 'mais corrupto' do país, por concentrar o maior valor recuperado em operações de controle no ano. O estado A tem o dobro de auditores federais lotados que o estado B, de porte semelhante.",
+    "enunciado": "O valor recuperado é indicador de detecção e de responsabilização, que depende do esforço e da capacidade de fiscalização em cada estado. Por isso, a maior recuperação no estado A pode refletir a maior presença de auditores, sem que haja maior incidência de corrupção. Comparações desse tipo exigem considerar o esforço de fiscalização e, idealmente, indicadores independentes de ocorrência.",
+    "gabarito": "C",
+    "comentario": "Certo. Indicadores de resultado do controle (recuperação, sanções, operações) medem a atividade das instituições, não a corrupção existente. Mais fiscalização tende a gerar mais detecção, o que inverte a leitura ingênua do ranking.",
     "revisada": false,
     "origem": "ia"
   },
@@ -144,6 +234,46 @@
     "origem": "ia"
   },
   {
+    "id": "2.4.3.1-04",
+    "topicoId": "2.4.3.1",
+    "textoBase": "Estudo constatou que municípios que adotaram pregão eletrônico pagaram, em média, 15% menos por medicamentos que os demais. Os que adotaram eram, em geral, mais populosos, mais ricos e com quadros técnicos mais qualificados.",
+    "enunciado": "A associação observada não autoriza, por si, concluir que o pregão eletrônico causou a redução de preços, porque as diferenças de porte, renda e capacidade técnica podem explicar tanto a adoção quanto os preços menores. Um desenho mais robusto compararia a variação de preços antes e depois da adoção entre municípios que adotaram e municípios semelhantes que não adotaram.",
+    "gabarito": "C",
+    "comentario": "Certo. Variáveis de confusão (porte, renda, capacidade) afetam a adoção e o resultado. A comparação de variações antes e depois entre grupos comparáveis (diferenças em diferenças) controla as diferenças fixas entre os grupos e aproxima a inferência causal, sem eliminar outros vieses.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.3.1-05",
+    "topicoId": "2.4.3.1",
+    "textoBase": "Um estudo transversal constatou que municípios com mais auditorias federais nos últimos cinco anos apresentam mais irregularidades registradas. Um gestor concluiu que as auditorias 'atrapalham a gestão'.",
+    "enunciado": "A conclusão do gestor ignora a possibilidade de causalidade reversa: os municípios podem ter sido mais auditados justamente porque apresentavam sinais de risco, e a seleção por risco explicaria a associação. Além disso, mais auditorias produzem mais registros de irregularidades por aumentarem a detecção, sem que a ocorrência real seja maior.",
+    "gabarito": "C",
+    "comentario": "Certo. Quando a seleção dos auditados depende do risco, a associação entre auditoria e irregularidade é esperada e não indica causa. Também há efeito de detecção. Separar esses efeitos exige desenhos como a seleção por sorteio, usada em programas de fiscalização.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.3.1-06",
+    "topicoId": "2.4.3.1",
+    "textoBase": "Para medir a satisfação com um serviço digital, um órgão publicou questionário opcional na página final do próprio serviço. Responderam 40 mil pessoas, e 92% declararam-se satisfeitas.",
+    "enunciado": "A amostra tende a ser enviesada, porque inclui pessoas que concluíram o serviço e decidiram responder, e exclui as que desistiram no caminho ou não conseguiram acessá-lo. Esse viés de seleção, contudo, é corrigido pelo grande tamanho da amostra, que assegura a representatividade dos resultados em relação ao conjunto dos usuários potenciais.",
+    "gabarito": "E",
+    "comentario": "Errado. O diagnóstico do viés está correto. O tamanho da amostra reduz o erro aleatório, mas não corrige o viés de seleção: uma amostra grande e enviesada produz uma estimativa precisa do valor errado. A representatividade depende de como a amostra é obtida.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.3.1-07",
+    "topicoId": "2.4.3.1",
+    "textoBase": "Hospital A: 400 pacientes graves, com 40 óbitos, e 100 leves, com 1 óbito. Hospital B: 100 pacientes graves, com 15 óbitos, e 400 leves, com 8 óbitos.",
+    "enunciado": "Considerando o total de pacientes, a mortalidade do hospital A é de 8,2%, maior que a do hospital B, de 4,6%. Contudo, em cada grupo de gravidade, o hospital A apresenta mortalidade menor: 10% contra 15% entre os graves e 1% contra 2% entre os leves. A inversão decorre da composição diferente dos pacientes e ilustra o paradoxo de Simpson.",
+    "gabarito": "C",
+    "comentario": "Certo. A: 41/500 = 8,2%; B: 23/500 = 4,6%. Por grupo: graves, 10% (A) e 15% (B); leves, 1% (A) e 2% (B). O hospital A atende mais casos graves, o que eleva sua taxa agregada. Comparar sem ajustar pela gravidade levaria a conclusão errada.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.4.3.2-01",
     "topicoId": "2.4.3.2",
     "enunciado": "Comete-se falácia ecológica ao inferir características de indivíduos a partir de dados agregados de grupos, como concluir que todo morador de um município de renda média alta tem renda elevada.",
@@ -167,6 +297,35 @@
     "enunciado": "Em uma triagem automatizada de fraudes em que as fraudes são raras, mesmo um modelo com alta taxa de acerto pode gerar mais falsos positivos que verdadeiros positivos entre os casos sinalizados.",
     "gabarito": "C",
     "comentario": "Certo. Exemplo: 1% de fraude em 10 mil casos (100 fraudes); modelo que detecta 90% das fraudes e erra 5% dos casos legítimos sinaliza 90 fraudes e 495 casos legítimos. A maioria dos sinalizados é falso positivo, o que exige verificação humana antes de qualquer conclusão.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.3.2-04",
+    "topicoId": "2.4.3.2",
+    "textoBase": "Um modelo de detecção de contratos irregulares tem sensibilidade de 90% e especificidade de 95%. Ele será aplicado a 10.000 contratos, dos quais se estima que 2% sejam de fato irregulares.",
+    "enunciado": "Dos 200 contratos irregulares, o modelo sinalizará 180 e deixará de detectar 20, que constituem falsos negativos. Entre os 9.800 regulares, 490 serão sinalizados indevidamente, como falsos positivos. Assim, cerca de 90% dos contratos sinalizados serão de fato irregulares, valor que corresponde à sensibilidade do modelo.",
+    "gabarito": "E",
+    "comentario": "Errado. As contagens estão corretas (180 verdadeiros positivos, 20 falsos negativos, 490 falsos positivos). Mas, dos 670 sinalizados, só 180 são irregulares: cerca de 27%. Com baixa prevalência, a maioria dos alertas é falso positivo. A sensibilidade (acertos entre os irregulares) não é o valor preditivo positivo (acertos entre os sinalizados).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.3.2-05",
+    "topicoId": "2.4.3.2",
+    "textoBase": "Uma análise por município mostrou correlação positiva entre a proporção de idosos na população e a taxa de fraudes em benefícios previdenciários.",
+    "enunciado": "Concluir, a partir desses dados, que os idosos cometem mais fraudes constitui falácia ecológica, pois uma associação observada no nível dos municípios não autoriza inferências sobre o comportamento dos indivíduos. A correlação pode refletir, por exemplo, que municípios com mais idosos têm mais benefícios e mais oportunidades de fraude praticada por terceiros, como intermediários.",
+    "gabarito": "C",
+    "comentario": "Certo. A falácia ecológica é inferir características individuais a partir de dados agregados. A fraude pode ser cometida contra os idosos, e não por eles. Conclusões individuais exigem dados individuais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.3.2-06",
+    "topicoId": "2.4.3.2",
+    "enunciado": "O viés de confirmação consiste na tendência de superestimar a probabilidade de eventos facilmente lembrados, como casos recentes ou de grande repercussão. Em auditoria, ele pode ser mitigado com a busca ativa de evidências que contrariem a hipótese inicial e com a revisão do trabalho por profissional que não participou da coleta das evidências.",
+    "gabarito": "E",
+    "comentario": "Errado. A definição dada é a da heurística da disponibilidade. O viés de confirmação é a tendência de buscar, interpretar e lembrar as informações que confirmam crenças prévias, desprezando as contrárias. As medidas de mitigação citadas estão corretas e se aplicam justamente a ele.",
     "revisada": false,
     "origem": "ia"
   },
@@ -198,6 +357,26 @@
     "origem": "ia"
   },
   {
+    "id": "2.4.4.1-04",
+    "topicoId": "2.4.4.1",
+    "textoBase": "Um auditor extraiu de um sistema oficial a base de pagamentos de um programa, aplicou filtros em planilha e calculou o montante pago a beneficiários com indício de óbito, valor que constou do relatório final.",
+    "enunciado": "Para assegurar a rastreabilidade, o auditor deve registrar a origem da base, a data de extração, os filtros e os cruzamentos aplicados, de modo que outro profissional consiga reproduzir o resultado. Por ter sido extraída de sistema oficial, a base dispensa testes de consistência, como a conferência de totais com relatórios gerenciais. O relatório deve comunicar as limitações, como a defasagem do cadastro de óbitos.",
+    "gabarito": "E",
+    "comentario": "Errado. O registro da origem, da data, dos filtros e dos cruzamentos e a comunicação das limitações estão corretos. O erro está em dispensar os testes: sistemas oficiais também têm erros de registro, duplicidades e falhas de extração. Conferir totais e fazer testes de consistência é parte da avaliação da confiabilidade da evidência.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.4.1-05",
+    "topicoId": "2.4.4.1",
+    "textoBase": "Uma equipe selecionou, por critério de risco, 60 contratos com indícios de sobrepreço, entre os 3 mil firmados por um órgão. Em 30 deles, confirmou o sobrepreço.",
+    "enunciado": "O relatório pode afirmar que metade dos contratos examinados apresentou sobrepreço e deve informar o critério de seleção. Como a amostra foi escolhida por risco, é legítimo extrapolar a proporção para o universo e afirmar que cerca de metade dos 3 mil contratos do órgão contém sobrepreço.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta. Uma amostra intencional, escolhida pelos casos de maior risco, não representa o universo, e a taxa tende a ser muito maior que a real. Extrapolar exige amostra probabilística. A comunicação proporcional limita a conclusão ao que foi examinado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.4.4.2-01",
     "topicoId": "2.4.4.2",
     "enunciado": "Em entrevistas, perguntas abertas e neutras reduzem o risco de induzir respostas, ao contrário de perguntas que já sugerem a resposta esperada.",
@@ -221,6 +400,26 @@
     "enunciado": "A promessa de confidencialidade feita a um entrevistado deve ser compatível com as obrigações legais do entrevistador, sendo inadequado prometer sigilo absoluto que não poderá ser cumprido.",
     "gabarito": "C",
     "comentario": "Certo. Se o entrevistado relatar um crime, por exemplo, o servidor pode ter o dever de comunicar. Prometer o que não se pode cumprir quebra a confiança e pode expor a pessoa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.4.2-04",
+    "topicoId": "2.4.4.2",
+    "textoBase": "Em entrevista sobre clima organizacional em uma unidade com seis servidores, o auditor perguntou: 'O senhor confirma que o chefe pratica perseguição contra quem discorda?'. No relatório, transcreveu a fala de 'servidora com mais de 30 anos de casa, a única lotada no setor de protocolo'.",
+    "enunciado": "A pergunta formulada é indutiva, por sugerir a resposta esperada, e deveria ser substituída por perguntas abertas, como as que pedem ao entrevistado que descreva a relação com a chefia. A descrição da servidora no relatório, embora não traga o nome, permite a identificação indireta em unidade tão pequena, o que viola o compromisso de confidencialidade e expõe a entrevistada a risco de retaliação.",
+    "gabarito": "C",
+    "comentario": "Certo. Perguntas sugestivas contaminam a evidência testemunhal. A confidencialidade não se esgota na omissão do nome: atributos como tempo de serviço e lotação única identificam a pessoa em unidades pequenas. Agregar as falas e generalizar os atributos são medidas usuais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.4.2-05",
+    "topicoId": "2.4.4.2",
+    "textoBase": "Um relatório de pesquisa de clima apresenta, por unidade, a proporção de servidores que relataram ter sofrido assédio. Em uma unidade com três respondentes, a tabela mostra 33%.",
+    "enunciado": "Mesmo sem nomes, a divulgação de resultados de células muito pequenas pode permitir a identificação indireta dos respondentes, pois colegas e chefias conseguem inferir quem respondeu. Regras de supressão de células com poucos casos, ou a agregação de unidades pequenas, são medidas usuais para preservar a confidencialidade prometida aos participantes.",
+    "gabarito": "C",
+    "comentario": "Certo. Com três respondentes, 33% significa uma pessoa, facilmente identificável. Suprimir células abaixo de um mínimo (por exemplo, cinco casos) ou agregar unidades evita a quebra da confidencialidade e o risco de retaliação.",
     "revisada": false,
     "origem": "ia"
   },
@@ -252,6 +451,25 @@
     "origem": "ia"
   },
   {
+    "id": "2.4.4.3-04",
+    "topicoId": "2.4.4.3",
+    "enunciado": "Os regimes de proteção diferem conforme o papel da pessoa. O participante de pesquisa acadêmica deve consentir de forma livre e esclarecida e pode retirar o consentimento. O denunciante tem direito à preservação da identidade. O servidor entrevistado em auditoria do controle interno, por sua vez, está sujeito ao mesmo regime do participante de pesquisa, podendo recusar-se a fornecer informações e documentos da unidade sem consequências funcionais.",
+    "gabarito": "E",
+    "comentario": "Errado. As duas primeiras descrições estão corretas. O erro está no servidor auditado: a Lei nº 10.180/2001 (art. 26) proíbe sonegar processo, documento ou informação aos servidores do Sistema de Controle Interno, sob pena de responsabilidade administrativa. A confidencialidade da entrevista não se confunde com faculdade de recusa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.4.3-05",
+    "topicoId": "2.4.4.3",
+    "textoBase": "Durante auditoria, servidores da CGU entrevistam gestores de um programa sobre os controles adotados. Em paralelo, uma universidade conduz pesquisa acadêmica com beneficiários do mesmo programa, por meio de entrevistas sobre sua experiência.",
+    "enunciado": "A entrevista de auditoria é procedimento de obtenção de evidências no exercício de competência legal de controle e não se confunde com pesquisa científica, de modo que não depende de aprovação de comitê de ética em pesquisa. A pesquisa universitária com seres humanos, por sua vez, sujeita-se às normas de ética em pesquisa, com consentimento livre e esclarecido dos participantes.",
+    "gabarito": "C",
+    "comentario": "Certo. A auditoria governamental é atividade de controle, baseada em lei (como a Lei nº 10.180/2001). A pesquisa acadêmica com pessoas segue o sistema de ética em pesquisa (Resoluções CNS nº 466/2012 e nº 510/2016). Ainda assim, a auditoria deve informar a finalidade e proteger as informações obtidas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.4.5.1-01",
     "topicoId": "2.4.5.1",
     "enunciado": "Ferramentas de inteligência artificial podem apoiar a classificação de grandes volumes de manifestações de ouvidoria, mas a definição das categorias e a verificação de amostras dos resultados devem envolver revisão humana.",
@@ -275,6 +493,26 @@
     "enunciado": "Para uma tarefa que exige precisão total e envolve poucos casos, como verificar um conjunto reduzido de contratos, a revisão humana direta pode ser mais adequada que o uso de inteligência artificial.",
     "gabarito": "C",
     "comentario": "Certo. Com poucos casos, a vantagem de escala da IA desaparece e o risco de erro não compensa. A escolha da ferramenta depende do volume, da tolerância a erro e do custo de verificação.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.5.1-04",
+    "topicoId": "2.4.5.1",
+    "textoBase": "Uma ouvidoria quer classificar por assunto 2 milhões de manifestações em texto livre recebidas nos últimos cinco anos. Outra unidade quer somar os pagamentos feitos a cada CNPJ em uma base estruturada de contratos.",
+    "enunciado": "No primeiro caso, modelos de linguagem ou classificadores treinados podem ser úteis para organizar grande volume de texto não estruturado, desde que se valide o desempenho por amostra revisada por pessoas. No segundo, uma consulta de agregação na base estruturada resolve o problema com resultado exato e auditável, de modo que o uso de IA acrescentaria custo e risco de erro sem benefício.",
+    "gabarito": "C",
+    "comentario": "Certo. A escolha entre IA, solução simples e revisão humana depende do problema. Texto livre em grande volume é bom caso para classificação automatizada com validação amostral. Somar valores em base estruturada é tarefa determinística, resolvida por SQL ou planilha com rastreabilidade total.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.5.1-05",
+    "topicoId": "2.4.5.1",
+    "textoBase": "Uma unidade de correição passou a usar modelo de linguagem para gerar resumos de processos de 2 mil páginas, com o objetivo de agilizar a triagem dos casos.",
+    "enunciado": "O uso é compatível com a triagem, desde que se avalie a qualidade dos resumos por amostra e se reconheça o risco de omissão de fatos relevantes ou de afirmações sem base nos autos. Os resumos gerados podem substituir a leitura dos autos na fundamentação de decisões que apliquem sanções, desde que o modelo tenha alto índice de acerto nas avaliações.",
+    "gabarito": "E",
+    "comentario": "Errado. A primeira frase está correta. Decisões sancionadoras exigem que a autoridade examine as provas dos autos e motive com base nelas. Resumo automático pode orientar a leitura, mas não substitui o exame das provas: um índice alto de acerto não elimina erros no caso concreto, que afetam direitos.",
     "revisada": false,
     "origem": "ia"
   },
@@ -306,6 +544,26 @@
     "origem": "ia"
   },
   {
+    "id": "2.4.5.2-04",
+    "topicoId": "2.4.5.2",
+    "textoBase": "Um modelo de seleção de prefeituras para fiscalização foi treinado com o histórico de fiscalizações anteriores, que se concentraram em municípios do Nordeste. O modelo passou a recomendar majoritariamente municípios dessa região.",
+    "enunciado": "O modelo tende a reproduzir o viés de seleção do histórico, porque aprendeu onde se procurou, o que pode não coincidir com onde há mais irregularidades, o que pode gerar ciclo de retroalimentação. Para eliminar o viés, basta remover a variável região do conjunto de dados, já que, sem ela, o modelo deixa de distinguir os municípios por localização.",
+    "gabarito": "E",
+    "comentario": "Errado. O diagnóstico (viés de seleção e retroalimentação) está correto. Remover a variável não basta: outras variáveis funcionam como proxies da região (IDH, porte, transferências recebidas). A mitigação exige rever os dados de treino, incluir seleção aleatória para comparação e avaliar os efeitos por grupo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.5.2-05",
+    "topicoId": "2.4.5.2",
+    "textoBase": "Um analista colou em assistente de IA público e gratuito o texto integral de relatório de auditoria ainda não divulgado, com nomes de investigados, e pediu sugestões de redação. A ferramenta devolveu o texto reescrito com duas citações de acórdãos do TCU que não existem.",
+    "enunciado": "O caso reúne dois riscos do uso de IA: a exposição de informações protegidas a provedor externo, cujos termos podem permitir o armazenamento e o reuso dos dados, e a produção de conteúdo não sustentado, como referências inexistentes. Medidas compatíveis incluem usar ferramentas contratadas com garantias de proteção, remover dados pessoais e sigilosos antes do uso e verificar as fontes citadas.",
+    "gabarito": "C",
+    "comentario": "Certo. Ferramentas públicas podem reter e reutilizar o que recebem, o que pode violar sigilo e a LGPD. Modelos de linguagem também inventam referências com aparência plausível. Ferramentas institucionais, minimização dos dados e verificação de toda citação são salvaguardas básicas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "2.4.5.3-01",
     "topicoId": "2.4.5.3",
     "enunciado": "A LGPD assegura ao titular o direito de solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais que afetem seus interesses.",
@@ -329,6 +587,26 @@
     "enunciado": "Quanto maior o impacto de uma decisão sobre direitos, maior deve ser o grau de supervisão humana e de possibilidade de contestação na utilização de sistemas automatizados.",
     "gabarito": "C",
     "comentario": "Certo. É uma abordagem baseada em risco: automatizar a triagem de documentos é diferente de automatizar o corte de um benefício. Decisões de alto impacto exigem revisão humana, explicação e canal de recurso.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.5.3-04",
+    "topicoId": "2.4.5.3",
+    "textoBase": "Um órgão passou a indeferir pedidos de isenção de taxa com base em modelo automatizado que cruza bases cadastrais, sem intervenção humana na decisão.",
+    "enunciado": "A LGPD assegura ao titular o direito de solicitar a revisão de decisões tomadas com base em tratamento automatizado de dados pessoais que afetem seus interesses, bem como de obter informações claras sobre os critérios e procedimentos utilizados, observados os segredos comercial e industrial. A lei exige, ainda, que essa revisão seja realizada por pessoa natural.",
+    "gabarito": "E",
+    "comentario": "Errado. O direito à revisão e à informação está no art. 20 da LGPD. A exigência de revisão por pessoa natural, incluída pela Lei nº 13.853/2019, foi vetada. Ainda assim, decisões que afetam direitos fundamentais pedem supervisão humana significativa como boa prática.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "2.4.5.3-05",
+    "topicoId": "2.4.5.3",
+    "textoBase": "Um sistema automatizado recomenda indeferir pedidos de benefício. Servidores responsáveis pela revisão concordaram com 99,6% das recomendações, inclusive em casos em que a documentação anexada contradizia o resultado do sistema.",
+    "enunciado": "A taxa de concordância sugere viés de automação, tendência de humanos desconfiarem excessivamente de recomendações automatizadas e rejeitá-las mesmo quando corretas. Para que a supervisão humana seja significativa, os revisores precisam de tempo, informação sobre os fatores que levaram à recomendação e autonomia para divergir sem sofrer cobrança.",
+    "gabarito": "E",
+    "comentario": "Errado. O viés de automação é o oposto: confiança excessiva no sistema, aceitando as recomendações mesmo diante de evidências contrárias, como no caso. As condições para uma supervisão humana significativa, descritas na segunda frase, estão corretas.",
     "revisada": false,
     "origem": "ia"
   }
