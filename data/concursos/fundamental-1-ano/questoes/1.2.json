@@ -15,6 +15,139 @@
     "origem": "ia"
   },
   {
+    "id": "1.2.1-02",
+    "topicoId": "1.2.1",
+    "textoBase": "⭐ ⭐ ⭐ ⭐ ⭐",
+    "enunciado": "Quantas estrelas há?",
+    "alternativas": [
+      "3",
+      "4",
+      "5"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Aponte e conte: 1, 2, 3, 4, 5. São 5 estrelas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.1-03",
+    "topicoId": "1.2.1",
+    "textoBase": "🐤 🐤 🐤 🐤 🐤 🐤 🐤 🐤 🐤",
+    "enunciado": "Quantos pintinhos há?",
+    "alternativas": [
+      "9",
+      "10",
+      "11"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Aponte para cada pintinho e conte uma vez só: são 9.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.1-04",
+    "topicoId": "1.2.1",
+    "textoBase": "⚽ ⚽ ⚽ ⚽ ⚽ ⚽\n⚽ ⚽ ⚽ ⚽ ⚽ ⚽",
+    "enunciado": "Quantas bolas há ao todo?",
+    "alternativas": [
+      "10",
+      "11",
+      "12"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Há 6 bolas em cima e 6 embaixo. Contando todas, são 12.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.1-05",
+    "topicoId": "1.2.1",
+    "textoBase": "🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓",
+    "enunciado": "Quantos morangos há?",
+    "alternativas": [
+      "9",
+      "10",
+      "11"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Conte de um em um até o último: são 10 morangos. Também se diz uma dezena.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.1-06",
+    "topicoId": "1.2.1",
+    "enunciado": "Quantos dedos há em uma mão?",
+    "alternativas": [
+      "4",
+      "5",
+      "10"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Uma mão tem 5 dedos. As duas mãos juntas têm 10.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.1-07",
+    "topicoId": "1.2.1",
+    "textoBase": "🚲",
+    "enunciado": "Quantas rodas tem uma bicicleta como esta?",
+    "alternativas": [
+      "2",
+      "3",
+      "4"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A bicicleta tem 2 rodas: uma na frente e outra atrás. O carro tem 4.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.1-08",
+    "topicoId": "1.2.1",
+    "textoBase": "🍎 🍎 🍎\n🍌 🍌 🍌 🍌",
+    "enunciado": "Quantas bananas há?",
+    "alternativas": [
+      "3",
+      "4",
+      "7"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Conte só as bananas: são 4. O 3 é o número de maçãs, e o 7 é o de todas as frutas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.1-09",
+    "topicoId": "1.2.1",
+    "textoBase": "🐶 🐶\n🐱 🐱 🐱",
+    "enunciado": "Quantos animais há ao todo?",
+    "alternativas": [
+      "3",
+      "5",
+      "6"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. São 2 cachorros e 3 gatos. Contando todos: 1, 2, 3, 4, 5.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.1-10",
+    "topicoId": "1.2.1",
+    "enunciado": "Uma caixa tem 10 lápis. Fora dela há mais 2 lápis. Quantos lápis há ao todo?",
+    "alternativas": [
+      "8",
+      "12",
+      "20"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Comece no 10 e conte mais dois: 11, 12.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.2.2-01",
     "topicoId": "1.2.2",
     "textoBase": "12 · 13 · ___ · 15",
@@ -26,6 +159,153 @@
     ],
     "gabarito": "A",
     "comentario": "Gabarito: A. Contando de um em um: 12, 13, 14, 15. O número que fica entre o 13 e o 15 é o 14.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2-02",
+    "topicoId": "1.2.2",
+    "enunciado": "Qual número vem logo depois do 19?",
+    "alternativas": [
+      "20",
+      "21",
+      "30"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Contando: 18, 19, 20. Depois do 19 vem o 20.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2-03",
+    "topicoId": "1.2.2",
+    "enunciado": "Qual número vem logo antes do 10?",
+    "alternativas": [
+      "7",
+      "8",
+      "9"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Contando: 8, 9, 10. Antes do 10 vem o 9.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2-04",
+    "topicoId": "1.2.2",
+    "textoBase": "29 · ___ · 31",
+    "enunciado": "Qual número está faltando?",
+    "alternativas": [
+      "28",
+      "30",
+      "32"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Contando: 29, 30, 31. No meio fica o 30.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2-05",
+    "topicoId": "1.2.2",
+    "textoBase": "5 · 4 · 3 · ___ · 1",
+    "enunciado": "Estamos contando de trás para a frente. Qual número está faltando?",
+    "alternativas": [
+      "0",
+      "2",
+      "6"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. De trás para a frente: 5, 4, 3, 2, 1.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2-06",
+    "topicoId": "1.2.2",
+    "textoBase": "10 · 20 · ___ · 40",
+    "enunciado": "Estamos contando de 10 em 10. Qual número está faltando?",
+    "alternativas": [
+      "21",
+      "30",
+      "50"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. De 10 em 10: 10, 20, 30, 40.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2-07",
+    "topicoId": "1.2.2",
+    "textoBase": "2 · 4 · 6 · ___",
+    "enunciado": "Estamos contando de 2 em 2. Qual é o próximo número?",
+    "alternativas": [
+      "7",
+      "8",
+      "10"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. De 2 em 2: 2, 4, 6, 8. Pulamos o 7.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2-08",
+    "topicoId": "1.2.2",
+    "textoBase": "1º lugar: Bia\n2º lugar: Leo\n3º lugar: Ana",
+    "enunciado": "Quem chegou em segundo lugar na corrida?",
+    "alternativas": [
+      "Leo",
+      "Ana",
+      "Bia"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O sinal 2º se lê “segundo”. Ao lado dele está o nome do Leo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2-09",
+    "topicoId": "1.2.2",
+    "textoBase": "8",
+    "enunciado": "Como se escreve o nome deste número?",
+    "alternativas": [
+      "OITENTA",
+      "DEZOITO",
+      "OITO"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. 8 é oito. Oitenta é 80, e dezoito é 18.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2-10",
+    "topicoId": "1.2.2",
+    "textoBase": "DEZESSETE",
+    "enunciado": "Que número é este?",
+    "alternativas": [
+      "16",
+      "17",
+      "70"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Dezessete é dez mais sete: 17. O 16 é dezesseis, e o 70 é setenta.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2-11",
+    "topicoId": "1.2.2",
+    "enunciado": "Que número tem 1 dezena e 5 unidades?",
+    "alternativas": [
+      "6",
+      "15",
+      "51"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Uma dezena é 10. Com mais 5 unidades, fica 15.",
     "revisada": false,
     "origem": "ia"
   },
@@ -44,6 +324,180 @@
     "origem": "ia"
   },
   {
+    "id": "1.2.3-02",
+    "topicoId": "1.2.3",
+    "textoBase": "2 + 5 = ___",
+    "enunciado": "Qual é o resultado?",
+    "alternativas": [
+      "7",
+      "8",
+      "9"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Comece no 5 e conte mais dois: 6, 7.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-03",
+    "topicoId": "1.2.3",
+    "textoBase": "5 + 5 = ___",
+    "enunciado": "Qual é o resultado?",
+    "alternativas": [
+      "8",
+      "9",
+      "10"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Mostre 5 dedos em cada mão e conte todos: são 10.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-04",
+    "topicoId": "1.2.3",
+    "textoBase": "6 + 0 = ___",
+    "enunciado": "Qual é o resultado?",
+    "alternativas": [
+      "0",
+      "6",
+      "7"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Zero é nada. Quem tem 6 e não ganha nada continua com 6.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-05",
+    "topicoId": "1.2.3",
+    "textoBase": "🍪 🍪\n🍪 🍪 🍪 🍪",
+    "enunciado": "Juntando os dois grupos, quantos biscoitos há?",
+    "alternativas": [
+      "5",
+      "6",
+      "8"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. 2 biscoitos mais 4 biscoitos são 6 biscoitos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-06",
+    "topicoId": "1.2.3",
+    "enunciado": "Lucas tinha 3 carrinhos. A mãe deu mais 2 para ele. Com quantos carrinhos ele ficou?",
+    "alternativas": [
+      "1",
+      "5",
+      "6"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Ganhar é juntar: 3 + 2 = 5.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-07",
+    "topicoId": "1.2.3",
+    "enunciado": "No ônibus havia 7 pessoas. Entraram mais 4. Quantas pessoas há agora?",
+    "alternativas": [
+      "11",
+      "12",
+      "13"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Quem entra se junta aos outros: 7 + 4 = 11. Comece no 7 e conte: 8, 9, 10, 11.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-08",
+    "topicoId": "1.2.3",
+    "enunciado": "Qual destas contas dá 8?",
+    "alternativas": [
+      "5 + 3",
+      "4 + 2",
+      "6 + 1"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. 5 + 3 = 8. As outras dão menos: 4 + 2 = 6, e 6 + 1 = 7.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-09",
+    "topicoId": "1.2.3",
+    "enunciado": "Tia Rosa comprou 2 melões, 3 mangas e 1 mamão. Quantas frutas ela comprou?",
+    "alternativas": [
+      "6",
+      "7",
+      "8"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Junte tudo: 2 + 3 = 5, e 5 + 1 = 6.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-10",
+    "topicoId": "1.2.3",
+    "textoBase": "10 + 4 = ___",
+    "enunciado": "Qual é o resultado?",
+    "alternativas": [
+      "13",
+      "14",
+      "40"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Comece no 10 e conte mais quatro: 11, 12, 13, 14.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-11",
+    "topicoId": "1.2.3",
+    "enunciado": "Há 2 pratos. Em cada prato há 3 pães de queijo. Quantos pães de queijo há ao todo?",
+    "alternativas": [
+      "3",
+      "5",
+      "6"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. São 3 em um prato e 3 no outro: 3 + 3 = 6.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-12",
+    "topicoId": "1.2.3",
+    "enunciado": "Júlia tem 6 anos. Quantos anos ela terá daqui a 2 anos?",
+    "alternativas": [
+      "4",
+      "7",
+      "8"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A cada ano, a idade aumenta 1: 7, 8. Então 6 + 2 = 8.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-13",
+    "topicoId": "1.2.3",
+    "textoBase": "8 + ___ = 10",
+    "enunciado": "Quanto falta para o 8 chegar ao 10?",
+    "alternativas": [
+      "1",
+      "2",
+      "3"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Conte do 8 até o 10: 9, 10. São 2 números, então falta 2.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.2.4-01",
     "topicoId": "1.2.4",
     "enunciado": "Havia 8 passarinhos na árvore. 5 voaram. Quantos passarinhos ficaram na árvore?",
@@ -54,6 +508,165 @@
     ],
     "gabarito": "A",
     "comentario": "Gabarito: A. Quem voou saiu da árvore, então é para tirar: 8 – 5 = 3. O 13 seria o resultado de juntar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-02",
+    "topicoId": "1.2.4",
+    "textoBase": "6 – 2 = ___",
+    "enunciado": "Qual é o resultado?",
+    "alternativas": [
+      "3",
+      "4",
+      "8"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Tire 2 de 6: sobram 4. O 8 seria o resultado de juntar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-03",
+    "topicoId": "1.2.4",
+    "textoBase": "5 – 5 = ___",
+    "enunciado": "Qual é o resultado?",
+    "alternativas": [
+      "0",
+      "1",
+      "5"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Quem tem 5 e tira os 5 fica sem nada: zero.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-04",
+    "topicoId": "1.2.4",
+    "textoBase": "10 – 4 = ___",
+    "enunciado": "Qual é o resultado?",
+    "alternativas": [
+      "4",
+      "5",
+      "6"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Mostre 10 dedos e abaixe 4: ficam 6.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-05",
+    "topicoId": "1.2.4",
+    "enunciado": "Havia 9 balões na festa. 3 estouraram. Quantos balões sobraram?",
+    "alternativas": [
+      "5",
+      "6",
+      "12"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Balão que estoura não conta mais: 9 – 3 = 6.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-06",
+    "topicoId": "1.2.4",
+    "enunciado": "Lia tinha 7 bombons e comeu 2. Quantos bombons sobraram?",
+    "alternativas": [
+      "4",
+      "5",
+      "9"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Comer é tirar: 7 – 2 = 5.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-07",
+    "topicoId": "1.2.4",
+    "enunciado": "Qual destas contas dá 3?",
+    "alternativas": [
+      "5 – 4",
+      "5 – 2",
+      "5 – 1"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. 5 – 2 = 3. As outras: 5 – 1 = 4, e 5 – 4 = 1.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-08",
+    "topicoId": "1.2.4",
+    "enunciado": "Há 6 crianças e 4 cadeiras. Cada criança usa uma cadeira. Quantas crianças ficam sem cadeira?",
+    "alternativas": [
+      "2",
+      "4",
+      "10"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Quatro crianças se sentam. Das 6, sobram 2 em pé: 6 – 4 = 2.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-09",
+    "topicoId": "1.2.4",
+    "enunciado": "Davi tem 8 anos, e Bia tem 6 anos. Quantos anos Davi tem a mais que Bia?",
+    "alternativas": [
+      "2",
+      "3",
+      "14"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Conte do 6 até o 8: 7, 8. São 2 anos a mais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-10",
+    "topicoId": "1.2.4",
+    "textoBase": "🎳",
+    "enunciado": "Havia 10 pinos em pé. A bola derrubou 7. Quantos pinos ficaram em pé?",
+    "alternativas": [
+      "3",
+      "4",
+      "7"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Dos 10 pinos, 7 caíram: 10 – 7 = 3.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-11",
+    "topicoId": "1.2.4",
+    "enunciado": "Vovó tinha 12 ovos e usou 2 no bolo. Quantos ovos sobraram?",
+    "alternativas": [
+      "9",
+      "10",
+      "14"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Usar é tirar: 12 – 2 = 10.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-12",
+    "topicoId": "1.2.4",
+    "textoBase": "7 – 0 = ___",
+    "enunciado": "Qual é o resultado?",
+    "alternativas": [
+      "0",
+      "6",
+      "7"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Zero é nada. Tirando nada de 7, continuam 7.",
     "revisada": false,
     "origem": "ia"
   },
@@ -72,6 +685,136 @@
     "origem": "ia"
   },
   {
+    "id": "1.2.5-02",
+    "topicoId": "1.2.5",
+    "enunciado": "Quantos lados tem um triângulo?",
+    "alternativas": [
+      "3",
+      "4",
+      "5"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O triângulo tem 3 lados e 3 cantos. “Tri” quer dizer três.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.5-03",
+    "topicoId": "1.2.5",
+    "enunciado": "Qual figura tem 4 lados do mesmo tamanho?",
+    "alternativas": [
+      "Círculo.",
+      "Quadrado.",
+      "Triângulo."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O quadrado tem 4 lados iguais. O triângulo tem 3 lados, e o círculo é redondo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.5-04",
+    "topicoId": "1.2.5",
+    "enunciado": "A roda da bicicleta se parece com qual figura?",
+    "alternativas": [
+      "Quadrado.",
+      "Triângulo.",
+      "Círculo."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A roda é redonda, como o círculo. Por isso, ela gira bem.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.5-05",
+    "topicoId": "1.2.5",
+    "textoBase": "🚪",
+    "enunciado": "A porta da sala se parece com qual figura?",
+    "alternativas": [
+      "Círculo.",
+      "Triângulo.",
+      "Retângulo."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A porta tem 4 cantos, 2 lados compridos e 2 lados curtos: é um retângulo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.5-06",
+    "topicoId": "1.2.5",
+    "enunciado": "Qual destas figuras não tem cantos?",
+    "alternativas": [
+      "Círculo.",
+      "Quadrado.",
+      "Retângulo."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O círculo é todo curvo. O quadrado e o retângulo têm 4 cantos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.5-07",
+    "topicoId": "1.2.5",
+    "textoBase": "🔺",
+    "enunciado": "Que figura é esta?",
+    "alternativas": [
+      "Círculo.",
+      "Triângulo.",
+      "Quadrado."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Ela tem 3 lados e 3 pontas: é um triângulo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.5-08",
+    "topicoId": "1.2.5",
+    "textoBase": "🎲",
+    "enunciado": "O dado tem a forma de quê?",
+    "alternativas": [
+      "De um cone.",
+      "De um cubo.",
+      "De uma esfera."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O dado tem 6 lados quadrados: é um cubo. A esfera é a forma da bola.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.5-09",
+    "topicoId": "1.2.5",
+    "textoBase": "🍦",
+    "enunciado": "A casquinha do sorvete se parece com o quê?",
+    "alternativas": [
+      "Com um cubo.",
+      "Com uma esfera.",
+      "Com um cone."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A casquinha tem uma ponta embaixo e é redonda em cima, como um cone.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.5-10",
+    "topicoId": "1.2.5",
+    "enunciado": "Qual destes objetos rola com mais facilidade?",
+    "alternativas": [
+      "Um tijolo.",
+      "Uma bolinha de gude.",
+      "Uma caixa de leite."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A bolinha é redonda de todos os lados. O tijolo e a caixa têm partes planas e cantos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.2.6-01",
     "topicoId": "1.2.6",
     "enunciado": "Hoje é quarta-feira. Que dia será amanhã?",
@@ -82,6 +825,570 @@
     ],
     "gabarito": "C",
     "comentario": "Gabarito: C. Depois da quarta-feira vem a quinta-feira. A terça-feira foi ontem, e a sexta-feira será depois de amanhã.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.6-02",
+    "topicoId": "1.2.6",
+    "enunciado": "Quantos dias tem uma semana?",
+    "alternativas": [
+      "5",
+      "7",
+      "12"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Domingo, segunda, terça, quarta, quinta, sexta e sábado: são 7 dias.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.6-03",
+    "topicoId": "1.2.6",
+    "enunciado": "Hoje é segunda-feira. Que dia foi ontem?",
+    "alternativas": [
+      "Terça-feira.",
+      "Domingo.",
+      "Sábado."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Antes da segunda-feira vem o domingo. A terça-feira será amanhã.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.6-04",
+    "topicoId": "1.2.6",
+    "enunciado": "Quantos meses tem um ano?",
+    "alternativas": [
+      "7",
+      "10",
+      "12"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O ano vai de janeiro a dezembro: são 12 meses. O 7 é o número de dias da semana.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.6-05",
+    "topicoId": "1.2.6",
+    "enunciado": "Qual é o primeiro mês do ano?",
+    "alternativas": [
+      "Dezembro.",
+      "Fevereiro.",
+      "Janeiro."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O ano começa em janeiro e termina em dezembro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.6-06",
+    "topicoId": "1.2.6",
+    "enunciado": "Qual é o último mês do ano?",
+    "alternativas": [
+      "Dezembro.",
+      "Novembro.",
+      "Janeiro."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Dezembro é o mês do Natal e o último do ano. Depois dele, começa um ano novo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.6-07",
+    "topicoId": "1.2.6",
+    "enunciado": "Que mês vem logo depois de março?",
+    "alternativas": [
+      "Maio.",
+      "Abril.",
+      "Fevereiro."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Janeiro, fevereiro, março, abril. Fevereiro vem antes de março.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.6-08",
+    "topicoId": "1.2.6",
+    "enunciado": "Quais são os dois dias do fim de semana?",
+    "alternativas": [
+      "Domingo e segunda.",
+      "Sábado e domingo.",
+      "Sexta e sábado."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. No sábado e no domingo, a maioria das crianças não tem aula.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.6-09",
+    "topicoId": "1.2.6",
+    "textoBase": "🕒",
+    "enunciado": "No relógio, o ponteiro pequeno está no 3 e o grande está no 12. Que horas são?",
+    "alternativas": [
+      "4 horas.",
+      "12 horas.",
+      "3 horas."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O ponteiro pequeno mostra a hora. Com o grande no 12, a hora é exata: 3 horas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.6-10",
+    "topicoId": "1.2.6",
+    "enunciado": "Hoje é dia 14 de maio. Que dia será amanhã?",
+    "alternativas": [
+      "Dia 15 de maio.",
+      "Dia 13 de maio.",
+      "Dia 16 de maio."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Amanhã é o dia seguinte: depois do 14 vem o 15. O dia 13 foi ontem.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.7-01",
+    "topicoId": "1.2.7",
+    "enunciado": "Qual destes números é o maior?",
+    "alternativas": [
+      "9",
+      "12",
+      "15"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Contando, o 15 aparece depois do 9 e do 12. Por isso, ele é o maior.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.7-02",
+    "topicoId": "1.2.7",
+    "enunciado": "Qual destes números é o menor?",
+    "alternativas": [
+      "7",
+      "17",
+      "27"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Contando, o 7 aparece primeiro. Por isso, ele é o menor.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.7-03",
+    "topicoId": "1.2.7",
+    "textoBase": "🍎 🍎 🍎 🍎 🍎 🍎\n🍐 🍐 🍐 🍐",
+    "enunciado": "Há mais maçãs ou mais peras?",
+    "alternativas": [
+      "Mais peras.",
+      "É igual.",
+      "Mais maçãs."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. São 6 maçãs e 4 peras. O 6 é maior que o 4.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.7-04",
+    "topicoId": "1.2.7",
+    "textoBase": "🍓 🍓 🍓 🍓 🍓 🍓 🍓\n🍋 🍋 🍋 🍋 🍋",
+    "enunciado": "Quantos morangos há a mais que limões?",
+    "alternativas": [
+      "1",
+      "2",
+      "7"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. São 7 morangos e 5 limões. Faça pares de um morango e um limão: sobram 2 morangos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.7-05",
+    "topicoId": "1.2.7",
+    "textoBase": "Ana: 8 figurinhas\nLeo: 5 figurinhas\nRui: 10 figurinhas",
+    "enunciado": "Quem tem mais figurinhas?",
+    "alternativas": [
+      "Rui.",
+      "Leo.",
+      "Ana."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O maior número é o 10, e quem tem 10 é o Rui.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.7-06",
+    "topicoId": "1.2.7",
+    "textoBase": "Bia: 4 livros\nCaio: 9 livros\nDuda: 6 livros",
+    "enunciado": "Quem tem menos livros?",
+    "alternativas": [
+      "Bia.",
+      "Duda.",
+      "Caio."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O menor número é o 4, e quem tem 4 é a Bia.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.7-07",
+    "topicoId": "1.2.7",
+    "enunciado": "Em qual grupo os números vão do menor para o maior?",
+    "alternativas": [
+      "3, 8, 11",
+      "11, 8, 3",
+      "8, 3, 11"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Primeiro o 3, depois o 8 e, por fim, o 11. Em “11, 8, 3”, a ordem está ao contrário.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.7-08",
+    "topicoId": "1.2.7",
+    "textoBase": "🐱 🐱 🐱\n🐟 🐟 🐟",
+    "enunciado": "Dá para dar um peixe para cada gato?",
+    "alternativas": [
+      "Sim, e sobra um peixe.",
+      "Sim, e não sobra peixe.",
+      "Não, falta um peixe."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. São 3 gatos e 3 peixes. As quantidades são iguais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.7-09",
+    "topicoId": "1.2.7",
+    "enunciado": "Qual destes números é maior que 20?",
+    "alternativas": [
+      "12",
+      "19",
+      "21"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O 21 vem depois do 20. O 12 e o 19 vêm antes.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.8-01",
+    "topicoId": "1.2.8",
+    "enunciado": "Ana é mais alta que Beto. Beto é mais alto que Caio. Quem é o mais baixo dos três?",
+    "alternativas": [
+      "Caio.",
+      "Ana.",
+      "Beto."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Do mais alto para o mais baixo: Ana, Beto, Caio.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.8-02",
+    "topicoId": "1.2.8",
+    "enunciado": "Qual destes animais adultos é o mais pesado?",
+    "alternativas": [
+      "O passarinho.",
+      "O gato.",
+      "O elefante."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O elefante é muito grande e pesa mais que um carro!",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.8-03",
+    "topicoId": "1.2.8",
+    "enunciado": "Qual destas coisas é a mais leve?",
+    "alternativas": [
+      "Um livro.",
+      "Um tijolo.",
+      "Uma pena."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A pena é tão leve que voa com um sopro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.8-04",
+    "topicoId": "1.2.8",
+    "enunciado": "Onde cabe mais água?",
+    "alternativas": [
+      "No copo.",
+      "Na xícara.",
+      "No balde."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O balde é maior. Precisamos de muitos copos de água para encher um balde.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.8-05",
+    "topicoId": "1.2.8",
+    "enunciado": "Qual destes veículos é o mais comprido?",
+    "alternativas": [
+      "A bicicleta.",
+      "O ônibus.",
+      "O carro."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. No ônibus cabem muitas pessoas. Ele é mais comprido que o carro e que a bicicleta.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.8-06",
+    "topicoId": "1.2.8",
+    "enunciado": "Lia tem uma moeda de 1 real. Ela ganhou outra moeda de 1 real. Quanto ela tem agora?",
+    "alternativas": [
+      "3 reais.",
+      "1 real.",
+      "2 reais."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. 1 real mais 1 real são 2 reais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.8-07",
+    "topicoId": "1.2.8",
+    "enunciado": "Téo tem uma nota de 5 reais e uma nota de 2 reais. Quanto ele tem ao todo?",
+    "alternativas": [
+      "7 reais.",
+      "3 reais.",
+      "8 reais."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. 5 + 2 = 7. Téo tem 7 reais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.8-08",
+    "topicoId": "1.2.8",
+    "enunciado": "O que usamos para medir o tamanho de um lápis?",
+    "alternativas": [
+      "A régua.",
+      "A balança.",
+      "O relógio."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A régua mede o comprimento. A balança mostra o peso, e o relógio mostra as horas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.8-09",
+    "topicoId": "1.2.8",
+    "enunciado": "Um carrinho custa 6 reais. Caio tem 4 reais. Quanto falta para ele comprar o carrinho?",
+    "alternativas": [
+      "2 reais.",
+      "4 reais.",
+      "10 reais."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Conte do 4 até o 6: 5, 6. Faltam 2 reais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.9-01",
+    "topicoId": "1.2.9",
+    "textoBase": "🔴 🔵 🔴 🔵 🔴 ___",
+    "enunciado": "Qual é a cor da próxima bolinha?",
+    "alternativas": [
+      "Verde.",
+      "Azul.",
+      "Vermelha."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. As cores se repetem: vermelha, azul, vermelha, azul. Depois da vermelha vem a azul.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.9-02",
+    "topicoId": "1.2.9",
+    "textoBase": "⭐ ⭐ 🌙 ⭐ ⭐ ___",
+    "enunciado": "Qual figura vem agora?",
+    "alternativas": [
+      "Lua.",
+      "Estrela.",
+      "Sol."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A sequência é: duas estrelas e uma lua. Depois das duas estrelas vem a lua.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.9-03",
+    "topicoId": "1.2.9",
+    "textoBase": "5 · 10 · 15 · ___",
+    "enunciado": "Estamos contando de 5 em 5. Qual é o próximo número?",
+    "alternativas": [
+      "16",
+      "18",
+      "20"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. De 5 em 5: 5, 10, 15, 20.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.9-04",
+    "topicoId": "1.2.9",
+    "textoBase": "🐶 🐱 🐰 🐶 🐱 ___",
+    "enunciado": "Qual animal vem agora?",
+    "alternativas": [
+      "Gato.",
+      "Coelho.",
+      "Cachorro."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A ordem se repete: cachorro, gato, coelho. Depois do gato vem o coelho.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.9-05",
+    "topicoId": "1.2.9",
+    "textoBase": "🟦\n🟦 🟦\n🟦 🟦 🟦",
+    "enunciado": "Cada linha tem um quadrado a mais que a de cima. Quantos quadrados terá a próxima linha?",
+    "alternativas": [
+      "3",
+      "4",
+      "5"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. As linhas têm 1, 2 e 3 quadrados. A próxima terá 4.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.9-06",
+    "topicoId": "1.2.9",
+    "textoBase": "🍎 🍌 🚗 🍇",
+    "enunciado": "Qual figura não combina com as outras?",
+    "alternativas": [
+      "O carro.",
+      "A maçã.",
+      "A uva."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Maçã, banana e uva são frutas. O carro é um veículo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.10-01",
+    "topicoId": "1.2.10",
+    "textoBase": "FRUTA PREFERIDA DA TURMA\nBanana: 🟨 🟨 🟨 🟨 🟨\nUva: 🟪 🟪 🟪\nMaçã: 🟥 🟥 🟥 🟥",
+    "enunciado": "Cada quadradinho é um voto. Qual fruta teve mais votos?",
+    "alternativas": [
+      "Uva.",
+      "Maçã.",
+      "Banana."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A banana tem 5 quadradinhos, a uva tem 3, e a maçã tem 4.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.10-02",
+    "topicoId": "1.2.10",
+    "textoBase": "FRUTA PREFERIDA DA TURMA\nBanana: 🟨 🟨 🟨 🟨 🟨\nUva: 🟪 🟪 🟪\nMaçã: 🟥 🟥 🟥 🟥",
+    "enunciado": "Cada quadradinho é um voto. Quantos votos a uva teve?",
+    "alternativas": [
+      "3",
+      "4",
+      "5"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Conte os quadradinhos ao lado da palavra Uva: são 3.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.10-03",
+    "topicoId": "1.2.10",
+    "textoBase": "FRUTA PREFERIDA DA TURMA\nBanana: 🟨 🟨 🟨 🟨 🟨\nUva: 🟪 🟪 🟪\nMaçã: 🟥 🟥 🟥 🟥",
+    "enunciado": "Cada quadradinho é um voto. Quantos votos a uva e a maçã tiveram juntas?",
+    "alternativas": [
+      "6",
+      "7",
+      "8"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A uva teve 3 votos, e a maçã teve 4: 3 + 4 = 7.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.10-04",
+    "topicoId": "1.2.10",
+    "textoBase": "LIVROS LIDOS\nAna: 2\nBeto: 5\nCris: 3",
+    "enunciado": "Quem leu mais livros?",
+    "alternativas": [
+      "Cris.",
+      "Ana.",
+      "Beto."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O maior número da tabela é o 5, que está ao lado do nome do Beto.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.10-05",
+    "topicoId": "1.2.10",
+    "textoBase": "LIVROS LIDOS\nAna: 2\nBeto: 5\nCris: 3",
+    "enunciado": "Quantos livros Ana e Cris leram ao todo?",
+    "alternativas": [
+      "3",
+      "5",
+      "6"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Ana leu 2, e Cris leu 3: 2 + 3 = 5.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.10-06",
+    "topicoId": "1.2.10",
+    "textoBase": "LIVROS LIDOS\nAna: 2\nBeto: 5\nCris: 3",
+    "enunciado": "Quantos livros Beto leu a mais que Cris?",
+    "alternativas": [
+      "2",
+      "3",
+      "8"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Beto leu 5, e Cris leu 3: 5 – 3 = 2.",
     "revisada": false,
     "origem": "ia"
   }

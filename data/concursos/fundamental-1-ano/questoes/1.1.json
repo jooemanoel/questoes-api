@@ -14,6 +14,134 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.1-02",
+    "topicoId": "1.1.1",
+    "enunciado": "Qual destas letras é uma consoante?",
+    "alternativas": [
+      "B",
+      "O",
+      "A"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. As consoantes são as letras que não são vogais. A e O são vogais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.1-03",
+    "topicoId": "1.1.1",
+    "textoBase": "🍌",
+    "enunciado": "Com que letra começa o nome desta fruta?",
+    "alternativas": [
+      "B",
+      "V",
+      "D"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. É uma BANANA. O nome dela começa com B.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.1-04",
+    "topicoId": "1.1.1",
+    "enunciado": "Qual é a última letra da palavra SOL?",
+    "alternativas": [
+      "U",
+      "S",
+      "L"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. S, O, L: a última letra é o L. No fim da palavra, ele tem som parecido com o do U.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.1-05",
+    "topicoId": "1.1.1",
+    "enunciado": "Quantas letras tem a palavra PATO?",
+    "alternativas": [
+      "2",
+      "4",
+      "5"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. P, A, T, O: são 4 letras. O 2 é o número de sílabas: PA – TO.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.1-06",
+    "topicoId": "1.1.1",
+    "enunciado": "Qual palavra começa com vogal?",
+    "alternativas": [
+      "UVA",
+      "MAÇÃ",
+      "PERA"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. UVA começa com U, que é vogal. PERA começa com P, e MAÇÃ começa com M.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.1-07",
+    "topicoId": "1.1.1",
+    "enunciado": "Qual é a letra G minúscula?",
+    "alternativas": [
+      "j",
+      "q",
+      "g"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O G grande (maiúsculo) e o g pequeno (minúsculo) são a mesma letra. As outras são o q e o j.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.1-08",
+    "topicoId": "1.1.1",
+    "enunciado": "Qual palavra começa com a mesma letra de BOLA?",
+    "alternativas": [
+      "PATO",
+      "DADO",
+      "BOCA"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. BOLA e BOCA começam com a letra B.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.1-09",
+    "topicoId": "1.1.1",
+    "textoBase": "E __ C O L A",
+    "enunciado": "Que letra está faltando na palavra ESCOLA?",
+    "alternativas": [
+      "Z",
+      "X",
+      "S"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A palavra é ESCOLA: E, S, C, O, L, A. Falta o S.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.1-10",
+    "topicoId": "1.1.1",
+    "enunciado": "Qual grupo só tem vogais?",
+    "alternativas": [
+      "A, E, I",
+      "O, P, U",
+      "A, B, C"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A, E e I são vogais. Nos outros grupos há consoantes: B, C e P.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.2-01",
     "topicoId": "1.1.2",
     "enunciado": "Quantas sílabas (pedacinhos) tem a palavra BONECA?",
@@ -28,6 +156,134 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.2-02",
+    "topicoId": "1.1.2",
+    "enunciado": "Quantas sílabas (pedacinhos) tem a palavra PÉ?",
+    "alternativas": [
+      "1",
+      "2",
+      "3"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Falamos PÉ de uma vez só. É 1 sílaba, com 2 letras.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.2-03",
+    "topicoId": "1.1.2",
+    "enunciado": "Quantas sílabas (pedacinhos) tem a palavra BORBOLETA?",
+    "alternativas": [
+      "2",
+      "3",
+      "4"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Bata palmas: BOR – BO – LE – TA. São 4 sílabas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.2-04",
+    "topicoId": "1.1.2",
+    "enunciado": "Qual é a primeira sílaba da palavra MACACO?",
+    "alternativas": [
+      "CA",
+      "CO",
+      "MA"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. MA – CA – CO: a palavra começa com MA.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.2-05",
+    "topicoId": "1.1.2",
+    "enunciado": "Qual é a última sílaba da palavra PANELA?",
+    "alternativas": [
+      "PA",
+      "NE",
+      "LA"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. PA – NE – LA: a palavra termina com LA.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.2-06",
+    "topicoId": "1.1.2",
+    "textoBase": "LU + VA",
+    "enunciado": "Junte as sílabas. Que palavra se forma?",
+    "alternativas": [
+      "UVA",
+      "LUA",
+      "LUVA"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. LU com VA forma LUVA, que usamos para proteger as mãos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.2-07",
+    "topicoId": "1.1.2",
+    "enunciado": "Qual palavra tem 2 sílabas?",
+    "alternativas": [
+      "BOLO",
+      "CAVALO",
+      "SOL"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. BO – LO tem 2 sílabas. SOL tem 1, e CA – VA – LO tem 3.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.2-08",
+    "topicoId": "1.1.2",
+    "textoBase": "SA – ___ – TO",
+    "enunciado": "Que sílaba completa a palavra SAPATO?",
+    "alternativas": [
+      "BA",
+      "TA",
+      "PA"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. SA – PA – TO. A sílaba do meio é PA.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.2-09",
+    "topicoId": "1.1.2",
+    "enunciado": "Qual palavra começa com a mesma sílaba de CADEIRA?",
+    "alternativas": [
+      "MACACO",
+      "COPO",
+      "CAMELO"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. CADEIRA e CAMELO começam com CA. MACACO tem CA, mas não no começo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.2-10",
+    "topicoId": "1.1.2",
+    "enunciado": "Qual palavra tem mais sílabas?",
+    "alternativas": [
+      "ELEFANTE",
+      "PÃO",
+      "GATO"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. E – LE – FAN – TE tem 4 sílabas. GA – TO tem 2, e PÃO tem 1.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.3-01",
     "topicoId": "1.1.3",
     "enunciado": "Qual palavra rima com GATO?",
@@ -38,6 +294,134 @@
     ],
     "gabarito": "C",
     "comentario": "Gabarito: C. GATO e PATO terminam com o mesmo som: ATO. GALO começa igual a GATO, mas termina diferente.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3-02",
+    "topicoId": "1.1.3",
+    "enunciado": "Qual palavra rima com JANELA?",
+    "alternativas": [
+      "PANELA",
+      "JACARÉ",
+      "PORTA"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. JANELA e PANELA terminam com o mesmo som: ELA.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3-03",
+    "topicoId": "1.1.3",
+    "enunciado": "Qual palavra rima com PÃO?",
+    "alternativas": [
+      "PÉ",
+      "PATO",
+      "MÃO"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. PÃO e MÃO terminam com o mesmo som: ÃO. PÉ e PATO só começam com P.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3-04",
+    "topicoId": "1.1.3",
+    "enunciado": "Qual palavra rima com FLOR?",
+    "alternativas": [
+      "AMOR",
+      "FLAUTA",
+      "SOL"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. FLOR e AMOR terminam com o mesmo som: OR.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3-05",
+    "topicoId": "1.1.3",
+    "enunciado": "Qual palavra NÃO rima com BOLA?",
+    "alternativas": [
+      "BOCA",
+      "COLA",
+      "MOLA"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. BOLA, COLA e MOLA terminam com OLA. BOCA termina com OCA.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3-06",
+    "topicoId": "1.1.3",
+    "enunciado": "Qual palavra começa com o mesmo som de VACA?",
+    "alternativas": [
+      "SACO",
+      "FACA",
+      "VELA"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. VACA e VELA começam com o som do V. FACA rima com VACA, mas começa com F.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3-07",
+    "topicoId": "1.1.3",
+    "textoBase": "O rato roeu a roupa do rei de Roma.",
+    "enunciado": "Que letra aparece no começo de muitas palavras desta frase?",
+    "alternativas": [
+      "M",
+      "P",
+      "R"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. RATO, ROEU, ROUPA, REI e ROMA começam com R. É um trava-línguas!",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3-08",
+    "topicoId": "1.1.3",
+    "textoBase": "Lá no fundo do quintal\ncanta alegre o...",
+    "enunciado": "Que palavra completa o verso e rima com QUINTAL?",
+    "alternativas": [
+      "PARDAL",
+      "GALO",
+      "CANÁRIO"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. QUINTAL e PARDAL terminam com o mesmo som: AL.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3-09",
+    "topicoId": "1.1.3",
+    "enunciado": "Troque o B de BOLA por C. Que palavra se forma?",
+    "alternativas": [
+      "MOLA",
+      "BOCA",
+      "COLA"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Trocando só a primeira letra, BOLA vira COLA.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3-10",
+    "topicoId": "1.1.3",
+    "enunciado": "Qual palavra rima com CORAÇÃO?",
+    "alternativas": [
+      "BALÃO",
+      "CORAL",
+      "CAMISA"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. CORAÇÃO e BALÃO terminam com ÃO. CORAL só começa parecido com CORAÇÃO.",
     "revisada": false,
     "origem": "ia"
   },
@@ -57,6 +441,139 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.4-02",
+    "topicoId": "1.1.4",
+    "textoBase": "🐟",
+    "enunciado": "Qual é o nome deste animal?",
+    "alternativas": [
+      "PENTE",
+      "PEITO",
+      "PEIXE"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O desenho mostra um PEIXE: PEI – XE. As três palavras começam com PE, mas são diferentes.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.4-03",
+    "topicoId": "1.1.4",
+    "textoBase": "🏠",
+    "enunciado": "Qual palavra combina com a figura?",
+    "alternativas": [
+      "CAMA",
+      "CASA",
+      "CARA"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O desenho mostra uma CASA. Só uma letra muda entre CASA, CAMA e CARA.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.4-04",
+    "topicoId": "1.1.4",
+    "textoBase": "🦆",
+    "enunciado": "Qual é o nome deste animal?",
+    "alternativas": [
+      "GATO",
+      "PRATO",
+      "PATO"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O desenho mostra um PATO. PRATO tem um R a mais e é onde colocamos a comida.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.4-05",
+    "topicoId": "1.1.4",
+    "textoBase": "⚽",
+    "enunciado": "Qual palavra combina com a figura?",
+    "alternativas": [
+      "BOLA",
+      "BOLO",
+      "BALA"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O desenho mostra uma BOLA. BOLO e BALA são de comer.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.4-06",
+    "topicoId": "1.1.4",
+    "textoBase": "🌙",
+    "enunciado": "Qual palavra combina com a figura?",
+    "alternativas": [
+      "LUVA",
+      "LUA",
+      "RUA"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O desenho mostra a LUA, que vemos no céu.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.4-07",
+    "topicoId": "1.1.4",
+    "textoBase": "🐶",
+    "enunciado": "Qual palavra está escrita do jeito certo?",
+    "alternativas": [
+      "CACHORRO",
+      "CAXORRO",
+      "CACHORO"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. CACHORRO se escreve com CH e com dois erres: CA – CHOR – RO.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.4-08",
+    "topicoId": "1.1.4",
+    "enunciado": "Qual destas palavras é nome de pessoa?",
+    "alternativas": [
+      "MARIA",
+      "MILHO",
+      "MESA"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. MARIA é nome de pessoa. MESA é um móvel, e MILHO é um alimento.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.4-09",
+    "topicoId": "1.1.4",
+    "textoBase": "🐝",
+    "enunciado": "Qual é o nome deste animal?",
+    "alternativas": [
+      "OVELHA",
+      "ABELHA",
+      "ORELHA"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O desenho mostra uma ABELHA, que faz mel. A OVELHA dá lã, e a ORELHA é parte do corpo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.4-10",
+    "topicoId": "1.1.4",
+    "enunciado": "Qual destas palavras é nome de brinquedo?",
+    "alternativas": [
+      "PIA",
+      "PERA",
+      "PIPA"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A PIPA voa com o vento. A PIA fica na cozinha, e a PERA é uma fruta.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.5-01",
     "topicoId": "1.1.5",
     "textoBase": "Lia tem um cachorro. O nome dele é Totó. Totó gosta de brincar com a bola.",
@@ -72,6 +589,156 @@
     "origem": "ia"
   },
   {
+    "id": "1.1.5-02",
+    "topicoId": "1.1.5",
+    "textoBase": "Beto acordou cedo. Ele tomou leite e comeu pão. Depois, foi para a escola.",
+    "enunciado": "O que Beto comeu?",
+    "alternativas": [
+      "Banana.",
+      "Bolo.",
+      "Pão."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O texto diz que ele “tomou leite e comeu pão”.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.5-03",
+    "topicoId": "1.1.5",
+    "textoBase": "Beto acordou cedo. Ele tomou leite e comeu pão. Depois, foi para a escola.",
+    "enunciado": "Para onde Beto foi?",
+    "alternativas": [
+      "Para o mercado.",
+      "Para a escola.",
+      "Para a praça."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A última frase conta: “Depois, foi para a escola”.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.5-04",
+    "topicoId": "1.1.5",
+    "textoBase": "Nina plantou uma semente. Ela regou a terra todos os dias. Nasceu uma flor amarela.",
+    "enunciado": "De que cor era a flor?",
+    "alternativas": [
+      "Branca.",
+      "Vermelha.",
+      "Amarela."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O texto diz: “Nasceu uma flor amarela”.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.5-05",
+    "topicoId": "1.1.5",
+    "textoBase": "Nina plantou uma semente. Ela regou a terra todos os dias. Nasceu uma flor amarela.",
+    "enunciado": "O que Nina fez primeiro?",
+    "alternativas": [
+      "Plantou a semente.",
+      "Regou a terra.",
+      "Viu a flor amarela."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Primeiro ela plantou, depois regou e, por fim, a flor nasceu.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.5-06",
+    "topicoId": "1.1.5",
+    "textoBase": "O dia estava frio. Caio vestiu o casaco e calçou as meias.",
+    "enunciado": "Por que Caio vestiu o casaco?",
+    "alternativas": [
+      "Porque estava calor.",
+      "Porque ia nadar.",
+      "Porque estava frio."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A primeira frase explica: “O dia estava frio”.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.5-07",
+    "topicoId": "1.1.5",
+    "textoBase": "A gata Mimi subiu no telhado e ficou com medo. Papai pegou a escada e ajudou Mimi a descer.",
+    "enunciado": "Quem ajudou Mimi?",
+    "alternativas": [
+      "A vovó.",
+      "O papai.",
+      "O vizinho."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O texto diz: “Papai pegou a escada e ajudou Mimi a descer”.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.5-08",
+    "topicoId": "1.1.5",
+    "textoBase": "A gata Mimi subiu no telhado e ficou com medo. Papai pegou a escada e ajudou Mimi a descer.",
+    "enunciado": "Onde Mimi subiu?",
+    "alternativas": [
+      "No telhado.",
+      "Na árvore.",
+      "Na cama."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A primeira frase diz que Mimi “subiu no telhado”.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.5-09",
+    "topicoId": "1.1.5",
+    "textoBase": "Tenho dentes, mas não mordo. Sirvo para arrumar o cabelo.",
+    "enunciado": "Quem sou eu?",
+    "alternativas": [
+      "O chapéu.",
+      "O jacaré.",
+      "O pente."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O pente tem dentes finos e arruma o cabelo. O jacaré tem dentes, mas morde!",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.5-10",
+    "topicoId": "1.1.5",
+    "textoBase": "Tenho penas e uma crista vermelha. Bem cedinho, canto cocoricó!",
+    "enunciado": "Quem sou eu?",
+    "alternativas": [
+      "O galo.",
+      "O papagaio.",
+      "O pato."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Quem canta cocoricó de manhã é o galo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.5-11",
+    "topicoId": "1.1.5",
+    "textoBase": "👧 📖",
+    "enunciado": "Qual frase combina com a figura?",
+    "alternativas": [
+      "A menina lê o livro.",
+      "A menina joga bola.",
+      "A menina come pão."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A figura mostra uma menina e um livro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.1.6-01",
     "topicoId": "1.1.6",
     "textoBase": "MERCADO\n- arroz\n- feijão\n- leite\n- banana",
@@ -83,6 +750,494 @@
     ],
     "gabarito": "C",
     "comentario": "Gabarito: C. É uma lista de compras: ela traz um produto embaixo do outro, para a pessoa não esquecer nada no mercado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-02",
+    "topicoId": "1.1.6",
+    "textoBase": "CONVITE\nVenha para a minha festa!\nDia: sábado\nHora: 3 da tarde\nLocal: casa da Bia",
+    "enunciado": "Em que dia será a festa?",
+    "alternativas": [
+      "No sábado.",
+      "No domingo.",
+      "Na sexta-feira."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. No convite está escrito: “Dia: sábado”.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-03",
+    "topicoId": "1.1.6",
+    "textoBase": "CONVITE\nVenha para a minha festa!\nDia: sábado\nHora: 3 da tarde\nLocal: casa da Bia",
+    "enunciado": "Onde será a festa?",
+    "alternativas": [
+      "Na escola da Bia.",
+      "Na praça.",
+      "Na casa da Bia."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. No convite, a palavra “Local” mostra o lugar: casa da Bia.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-04",
+    "topicoId": "1.1.6",
+    "textoBase": "Mamãe,\nfui brincar na casa do Davi.\nVolto para o jantar.\nBeijos,\nRui",
+    "enunciado": "Quem escreveu este bilhete?",
+    "alternativas": [
+      "Davi.",
+      "Rui.",
+      "A mamãe."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Quem escreve o bilhete põe o nome no fim. Quem assinou foi o Rui.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-05",
+    "topicoId": "1.1.6",
+    "textoBase": "Mamãe,\nfui brincar na casa do Davi.\nVolto para o jantar.\nBeijos,\nRui",
+    "enunciado": "Para quem é este bilhete?",
+    "alternativas": [
+      "Para o Rui.",
+      "Para a mamãe.",
+      "Para o Davi."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O nome de quem vai receber o bilhete aparece no começo: “Mamãe”.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-06",
+    "topicoId": "1.1.6",
+    "textoBase": "SUCO DE LARANJA\nIngredientes: 4 laranjas e água.\nModo de fazer: esprema as laranjas e misture com a água.",
+    "enunciado": "Que tipo de texto é este?",
+    "alternativas": [
+      "Uma receita.",
+      "Um bilhete.",
+      "Um convite."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A receita mostra os ingredientes e o modo de fazer uma comida ou bebida.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-07",
+    "topicoId": "1.1.6",
+    "textoBase": "SILÊNCIO",
+    "enunciado": "Na biblioteca há uma placa com esta palavra. O que ela pede?",
+    "alternativas": [
+      "Cantar bem alto.",
+      "Correr bastante.",
+      "Falar baixinho."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Silêncio é não fazer barulho. Assim, todos podem ler em paz.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-08",
+    "topicoId": "1.1.6",
+    "enunciado": "Em que parte do livro vemos primeiro o título da história?",
+    "alternativas": [
+      "Na página do meio.",
+      "Na última página.",
+      "Na capa."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A capa fica na frente do livro e mostra o título e o nome de quem escreveu.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-09",
+    "topicoId": "1.1.6",
+    "enunciado": "Qual texto costuma começar com “Era uma vez...”?",
+    "alternativas": [
+      "A receita de bolo.",
+      "A lista de compras.",
+      "O conto de fadas."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. “Era uma vez” é o começo de muitas histórias, como os contos de fadas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-10",
+    "topicoId": "1.1.6",
+    "textoBase": "SEGUNDA: levar o livro\nTERÇA: levar a tinta\nQUARTA: levar uma fruta",
+    "enunciado": "O que é para levar na terça-feira?",
+    "alternativas": [
+      "A tinta.",
+      "O livro.",
+      "Uma fruta."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Procure a palavra TERÇA na agenda. Ao lado dela está escrito: levar a tinta.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7-01",
+    "topicoId": "1.1.7",
+    "enunciado": "No alfabeto, que letra vem logo depois do C?",
+    "alternativas": [
+      "D",
+      "B",
+      "F"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A, B, C, D: depois do C vem o D. O B vem antes.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7-02",
+    "topicoId": "1.1.7",
+    "enunciado": "No alfabeto, que letra vem logo antes do M?",
+    "alternativas": [
+      "N",
+      "L",
+      "P"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. J, K, L, M: antes do M vem o L. O N vem depois.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7-03",
+    "topicoId": "1.1.7",
+    "textoBase": "A – B – C – D – ___ – F",
+    "enunciado": "Que letra está faltando?",
+    "alternativas": [
+      "G",
+      "H",
+      "E"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A, B, C, D, E, F. Entre o D e o F fica o E.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7-04",
+    "topicoId": "1.1.7",
+    "enunciado": "Qual é a primeira letra do alfabeto?",
+    "alternativas": [
+      "B",
+      "A",
+      "Z"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O alfabeto começa com A e termina com Z.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7-05",
+    "topicoId": "1.1.7",
+    "enunciado": "Qual é a última letra do alfabeto?",
+    "alternativas": [
+      "X",
+      "A",
+      "Z"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. As últimas letras são X, Y e Z. O Z é a última de todas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7-06",
+    "topicoId": "1.1.7",
+    "enunciado": "Quantas letras tem o nosso alfabeto?",
+    "alternativas": [
+      "20",
+      "22",
+      "26"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O alfabeto vai de A a Z e tem 26 letras, contando o K, o W e o Y.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7-07",
+    "topicoId": "1.1.7",
+    "enunciado": "Na lista da chamada, em ordem alfabética, qual destes nomes vem primeiro?",
+    "alternativas": [
+      "ANA",
+      "CARLA",
+      "BRUNO"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A ordem alfabética segue o alfabeto: A, B, C. Por isso, ANA vem antes.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7-08",
+    "topicoId": "1.1.7",
+    "enunciado": "Em ordem alfabética, qual destas palavras vem por último?",
+    "alternativas": [
+      "VACA",
+      "BOI",
+      "PATO"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Olhe a primeira letra: o B vem antes do P, e o P vem antes do V.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8-01",
+    "topicoId": "1.1.8",
+    "enunciado": "Que sinal usamos no fim de uma pergunta?",
+    "alternativas": [
+      "Ponto de interrogação (?)",
+      "Ponto final (.)",
+      "Ponto de exclamação (!)"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O ponto de interrogação mostra que a frase é uma pergunta, como em “Que horas são?”.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8-02",
+    "topicoId": "1.1.8",
+    "textoBase": "Que susto eu levei ___",
+    "enunciado": "Que sinal mostra o susto no fim da frase?",
+    "alternativas": [
+      "Vírgula (,)",
+      "Ponto de exclamação (!)",
+      "Ponto de interrogação (?)"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O ponto de exclamação mostra susto, alegria ou surpresa: “Que susto eu levei!”.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8-03",
+    "topicoId": "1.1.8",
+    "enunciado": "Qual destas frases é uma pergunta?",
+    "alternativas": [
+      "Você quer brincar?",
+      "Vamos brincar!",
+      "Eu quero brincar."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A pergunta termina com o ponto de interrogação (?).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8-04",
+    "topicoId": "1.1.8",
+    "enunciado": "Como começa a escrita do nome de uma pessoa?",
+    "alternativas": [
+      "Com um número.",
+      "Com letra maiúscula.",
+      "Com letra minúscula."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Nomes de pessoas começam com letra maiúscula: Ana, Pedro, Lúcia.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8-05",
+    "topicoId": "1.1.8",
+    "enunciado": "Qual destes nomes está escrito do jeito certo?",
+    "alternativas": [
+      "joÃo",
+      "Paulo",
+      "maria"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Só a primeira letra do nome é maiúscula: Paulo, Maria, João.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8-06",
+    "topicoId": "1.1.8",
+    "enunciado": "Na escrita, o que fica entre uma palavra e outra da frase?",
+    "alternativas": [
+      "Um espaço.",
+      "Um número.",
+      "Um desenho."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Deixamos um espaço vazio entre as palavras para ficar fácil de ler.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8-07",
+    "topicoId": "1.1.8",
+    "textoBase": "O GATO BEBE LEITE",
+    "enunciado": "Quantas palavras tem esta frase?",
+    "alternativas": [
+      "3",
+      "4",
+      "5"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Conte uma de cada vez: O, GATO, BEBE, LEITE. O “O” também é uma palavra.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8-08",
+    "topicoId": "1.1.8",
+    "textoBase": "BOLA – A – ROLOU",
+    "enunciado": "Qual frase tem as palavras na ordem certa?",
+    "alternativas": [
+      "A BOLA ROLOU.",
+      "BOLA A ROLOU.",
+      "ROLOU BOLA A."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. “A bola rolou” é o jeito que falamos e entendemos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9-01",
+    "topicoId": "1.1.9",
+    "enunciado": "Qual é o contrário de GRANDE?",
+    "alternativas": [
+      "REDONDO",
+      "PEQUENO",
+      "ALTO"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O elefante é grande, e a formiga é pequena.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9-02",
+    "topicoId": "1.1.9",
+    "enunciado": "Qual é o contrário de DIA?",
+    "alternativas": [
+      "SOL",
+      "TARDE",
+      "NOITE"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. De dia está claro, e de noite está escuro. A tarde faz parte do dia.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9-03",
+    "topicoId": "1.1.9",
+    "enunciado": "Qual é o contrário de ABRIR?",
+    "alternativas": [
+      "ENTRAR",
+      "FECHAR",
+      "PUXAR"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Podemos abrir a porta e depois fechar a porta.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9-04",
+    "topicoId": "1.1.9",
+    "enunciado": "Qual palavra quer dizer quase o mesmo que BONITO?",
+    "alternativas": [
+      "LINDO",
+      "LIMPO",
+      "FEIO"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Bonito e lindo têm sentido parecido. Feio é o contrário.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9-05",
+    "topicoId": "1.1.9",
+    "enunciado": "Qual palavra quer dizer quase o mesmo que ALEGRE?",
+    "alternativas": [
+      "CALMO",
+      "FELIZ",
+      "TRISTE"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Alegre e feliz têm sentido parecido. Triste é o contrário.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9-06",
+    "topicoId": "1.1.9",
+    "enunciado": "O gato é macho. Como chamamos a fêmea?",
+    "alternativas": [
+      "GATINHO",
+      "GATOS",
+      "GATA"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A fêmea do gato é a gata. Gatinho é um gato pequeno, e gatos são vários.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9-07",
+    "topicoId": "1.1.9",
+    "textoBase": "🌷 🌷 🌷",
+    "enunciado": "Como falamos quando há mais de uma flor?",
+    "alternativas": [
+      "O FLOR",
+      "A FLOR",
+      "AS FLORES"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Uma só é “a flor”. Quando são várias, falamos “as flores”.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9-08",
+    "topicoId": "1.1.9",
+    "enunciado": "BANANA, UVA e MELÃO são nomes de quê?",
+    "alternativas": [
+      "De brinquedos.",
+      "De bichos.",
+      "De frutas."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Banana, uva e melão são frutas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9-09",
+    "topicoId": "1.1.9",
+    "enunciado": "Qual destas palavras é nome de cor?",
+    "alternativas": [
+      "VENTO",
+      "VELA",
+      "VERDE"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. VERDE é a cor das folhas. As três palavras começam com VE, mas só uma é cor.",
     "revisada": false,
     "origem": "ia"
   }

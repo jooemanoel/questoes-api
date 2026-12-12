@@ -14,6 +14,118 @@
     "origem": "ia"
   },
   {
+    "id": "1.4.1-02",
+    "topicoId": "1.4.1",
+    "enunciado": "O irmão do seu pai é o seu...",
+    "alternativas": [
+      "tio.",
+      "avô.",
+      "primo."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Os irmãos do pai e da mãe são os tios. O pai do seu pai é o avô.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.1-03",
+    "topicoId": "1.4.1",
+    "enunciado": "O filho da sua tia é o seu...",
+    "alternativas": [
+      "irmão.",
+      "primo.",
+      "avô."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Os filhos dos tios são os primos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.1-04",
+    "topicoId": "1.4.1",
+    "enunciado": "O pai da sua mãe é o seu...",
+    "alternativas": [
+      "irmão.",
+      "tio.",
+      "avô."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O pai da mãe e o pai do pai são os avôs.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.1-05",
+    "topicoId": "1.4.1",
+    "enunciado": "Que documento mostra o dia e o lugar em que você nasceu?",
+    "alternativas": [
+      "A certidão de nascimento.",
+      "O bilhete da professora.",
+      "A carteirinha da biblioteca."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A certidão de nascimento é o primeiro documento de uma pessoa. Nela estão o nome, o dia e o lugar do nascimento.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.1-06",
+    "topicoId": "1.4.1",
+    "enunciado": "O que comemoramos no nosso aniversário?",
+    "alternativas": [
+      "O primeiro dia de aula.",
+      "O começo das férias.",
+      "O dia em que nascemos."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A cada aniversário, completamos mais um ano de vida.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.1-07",
+    "topicoId": "1.4.1",
+    "enunciado": "Há famílias grandes, pequenas, com avós, com um só dos pais. O que isso mostra?",
+    "alternativas": [
+      "Que há vários tipos de família.",
+      "Que só um tipo de família é certo.",
+      "Que todas as famílias são iguais."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Cada família tem um jeito. O importante é o cuidado e o carinho.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.1-08",
+    "topicoId": "1.4.1",
+    "enunciado": "Como você pode saber como era quando era bebê?",
+    "alternativas": [
+      "Olhando no espelho.",
+      "Vendo fotos antigas.",
+      "Olhando pela janela."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. As fotos e as histórias contadas pela família mostram o nosso passado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.1-09",
+    "topicoId": "1.4.1",
+    "enunciado": "O que cada um pode fazer para ajudar em casa?",
+    "alternativas": [
+      "Esperar os outros fazerem.",
+      "Deixar tudo no chão.",
+      "Cuidar das suas coisas."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Guardar os brinquedos e arrumar a cama são jeitos de ajudar em casa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.4.2-01",
     "topicoId": "1.4.2",
     "enunciado": "Antigamente, muitas casas não tinham luz elétrica. O que as pessoas usavam para iluminar a casa à noite?",
@@ -24,6 +136,346 @@
     ],
     "gabarito": "C",
     "comentario": "Gabarito: C. O lampião dá luz queimando querosene ou gás, sem precisar de eletricidade. A televisão e o celular vieram depois e precisam de energia elétrica.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.2-02",
+    "topicoId": "1.4.2",
+    "enunciado": "Antigamente, antes dos carros, o que muitas pessoas usavam para viajar?",
+    "alternativas": [
+      "O avião.",
+      "A carroça.",
+      "O metrô."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A carroça era puxada por animais, como cavalos e bois.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.2-03",
+    "topicoId": "1.4.2",
+    "enunciado": "Antes do telefone, como as pessoas mandavam notícias para quem morava longe?",
+    "alternativas": [
+      "Por carta.",
+      "Por e-mail.",
+      "Por vídeo."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A carta era escrita em papel e podia levar muitos dias para chegar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.2-04",
+    "topicoId": "1.4.2",
+    "enunciado": "A bisavó de Nina escrevia textos na máquina de escrever. O que usamos hoje no lugar dela?",
+    "alternativas": [
+      "O rádio.",
+      "O fogão.",
+      "O computador."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. No computador também há um teclado com letras, e dá para corrigir sem gastar papel.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.2-05",
+    "topicoId": "1.4.2",
+    "textoBase": "👶 🧒 🧑",
+    "enunciado": "Qual é a ordem certa da vida de uma pessoa?",
+    "alternativas": [
+      "Criança, adulto, bebê.",
+      "Bebê, criança, adulto.",
+      "Adulto, bebê, criança."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Nascemos bebês, viramos crianças e, depois, adultos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.2-06",
+    "topicoId": "1.4.2",
+    "enunciado": "O que aconteceu primeiro na sua vida?",
+    "alternativas": [
+      "Entrar na escola.",
+      "Aprender a falar.",
+      "Nascer."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Primeiro nascemos. Depois aprendemos a falar e, mais tarde, vamos para a escola.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.2-07",
+    "topicoId": "1.4.2",
+    "textoBase": "📻",
+    "enunciado": "Antes de existir a televisão, como as famílias ouviam notícias em casa?",
+    "alternativas": [
+      "Pela internet.",
+      "Pelo rádio.",
+      "Pelo celular."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. As famílias se juntavam em volta do rádio para ouvir notícias, músicas e histórias.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.2-08",
+    "topicoId": "1.4.2",
+    "enunciado": "Antigamente, a roupa era lavada à mão. O que muitas famílias usam hoje para lavar a roupa?",
+    "alternativas": [
+      "A lavadora.",
+      "O ventilador.",
+      "A geladeira."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A lavadora, ou máquina de lavar, faz boa parte do trabalho que antes era feito à mão.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.2-09",
+    "topicoId": "1.4.2",
+    "enunciado": "Qual destes brinquedos já existia no tempo dos seus bisavós?",
+    "alternativas": [
+      "A boneca de pano.",
+      "O tablet.",
+      "O videogame."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A boneca de pano é feita à mão há muito tempo. O videogame e o tablet são bem mais novos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.3-01",
+    "topicoId": "1.4.3",
+    "enunciado": "Quem ensina os alunos na sala de aula?",
+    "alternativas": [
+      "A professora.",
+      "A dentista.",
+      "A motorista."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. As professoras e os professores ensinam a ler, a escrever, a contar e muito mais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.3-02",
+    "topicoId": "1.4.3",
+    "enunciado": "Quem prepara a comida da escola?",
+    "alternativas": [
+      "A bibliotecária.",
+      "A merendeira.",
+      "A diretora."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A merendeira prepara a merenda. A diretora cuida da escola toda, e a bibliotecária cuida dos livros.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.3-03",
+    "topicoId": "1.4.3",
+    "enunciado": "O que é bom fazer quando você quer falar na roda de conversa?",
+    "alternativas": [
+      "Gritar bem alto.",
+      "Empurrar o colega.",
+      "Levantar a mão."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Levantando a mão, cada um fala na sua vez, e todos se escutam.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.3-04",
+    "topicoId": "1.4.3",
+    "enunciado": "Um colega caiu no recreio. O que você deve fazer?",
+    "alternativas": [
+      "Rir do colega.",
+      "Continuar correndo.",
+      "Ajudar o colega."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Ajude o colega e chame um adulto.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.3-05",
+    "topicoId": "1.4.3",
+    "enunciado": "Dois colegas querem o mesmo brinquedo. Qual é a melhor solução?",
+    "alternativas": [
+      "Brigar pelo brinquedo.",
+      "Brincar um de cada vez.",
+      "Quebrar o brinquedo."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Combinar a vez de cada um é um jeito justo de resolver.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.3-06",
+    "topicoId": "1.4.3",
+    "enunciado": "Há uma fila para beber água, e você acabou de chegar. Onde você deve ficar?",
+    "alternativas": [
+      "No meio da fila.",
+      "No começo da fila.",
+      "No fim da fila."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Quem chega por último fica no fim. Assim, cada um espera a sua vez.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.3-07",
+    "topicoId": "1.4.3",
+    "enunciado": "Acabou a aula de pintura. O que a turma deve fazer?",
+    "alternativas": [
+      "Deixar a tinta aberta.",
+      "Guardar os materiais.",
+      "Jogar os pincéis no chão."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Quando todos ajudam a arrumar, a sala fica pronta para a próxima atividade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.3-08",
+    "topicoId": "1.4.3",
+    "enunciado": "Chegou um aluno novo na turma. O que é legal fazer?",
+    "alternativas": [
+      "Esconder a mochila dele.",
+      "Convidar para brincar.",
+      "Fingir que não viu."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Ser bem recebido deixa qualquer pessoa mais feliz e à vontade.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.4-01",
+    "topicoId": "1.4.4",
+    "enunciado": "Em que festa dançamos quadrilha e comemos comidas de milho?",
+    "alternativas": [
+      "No Carnaval.",
+      "Na festa junina.",
+      "No Ano-Novo."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A festa junina costuma acontecer em junho e tem quadrilha, bandeirinhas, pamonha e canjica.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.4-02",
+    "topicoId": "1.4.4",
+    "textoBase": "🎭",
+    "enunciado": "Em que festa há blocos de rua e muitas pessoas usam fantasias?",
+    "alternativas": [
+      "No Carnaval.",
+      "Na Páscoa.",
+      "No Natal."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O Carnaval tem música, dança, blocos, desfiles e fantasias.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.4-03",
+    "topicoId": "1.4.4",
+    "enunciado": "Em que brincadeira pulamos em casas numeradas riscadas no chão?",
+    "alternativas": [
+      "No cabo de guerra.",
+      "Na peteca.",
+      "Na amarelinha."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Na amarelinha, jogamos uma pedrinha e pulamos as casas até o céu.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.4-04",
+    "topicoId": "1.4.4",
+    "enunciado": "Em que brincadeira uma criança conta e depois procura as outras?",
+    "alternativas": [
+      "No cabo de guerra.",
+      "No esconde-esconde.",
+      "Na amarelinha."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. No esconde-esconde, um fecha os olhos e conta enquanto os outros se escondem.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.4-05",
+    "topicoId": "1.4.4",
+    "enunciado": "O dia 19 de abril lembra os primeiros moradores do Brasil. Quem são eles?",
+    "alternativas": [
+      "Os povos indígenas.",
+      "Os marinheiros.",
+      "Os astronautas."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Os povos indígenas já viviam aqui muito antes de os portugueses chegarem. O 19 de abril é o Dia dos Povos Indígenas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.4-06",
+    "topicoId": "1.4.4",
+    "textoBase": "🇧🇷",
+    "enunciado": "O que o Brasil comemora no dia 7 de setembro?",
+    "alternativas": [
+      "A Independência.",
+      "O Ano-Novo.",
+      "O Carnaval."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Em 7 de setembro de 1822, o Brasil se separou de Portugal.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.4-07",
+    "topicoId": "1.4.4",
+    "enunciado": "Qual brinquedo tem penas e é jogado para cima com a palma da mão?",
+    "alternativas": [
+      "O pião.",
+      "A pipa.",
+      "A peteca."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A peteca é uma herança dos povos indígenas. O pião gira no chão, e a pipa voa com o vento.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.4-08",
+    "topicoId": "1.4.4",
+    "enunciado": "Em que brincadeira dois batem a corda e os outros saltam?",
+    "alternativas": [
+      "Pular corda.",
+      "Cabo de guerra.",
+      "Corrida de saco."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Cada um pula na sua vez. No cabo de guerra também há corda, mas os grupos puxam.",
     "revisada": false,
     "origem": "ia"
   }

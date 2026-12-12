@@ -14,6 +14,120 @@
     "origem": "ia"
   },
   {
+    "id": "1.5.1-02",
+    "topicoId": "1.5.1",
+    "enunciado": "Está muito frio. Que roupa é melhor usar?",
+    "alternativas": [
+      "O short.",
+      "O maiô.",
+      "O casaco."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O casaco ajuda a manter o corpo quentinho.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.1-03",
+    "topicoId": "1.5.1",
+    "enunciado": "Está muito calor. Que roupa é melhor usar?",
+    "alternativas": [
+      "O casaco de lã.",
+      "O cachecol.",
+      "A camiseta leve."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. As roupas leves ajudam a não sentir tanto calor.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.1-04",
+    "topicoId": "1.5.1",
+    "textoBase": "🌈",
+    "enunciado": "O que pode aparecer no céu quando há sol e chuva ao mesmo tempo?",
+    "alternativas": [
+      "O arco-íris.",
+      "A Lua cheia.",
+      "Uma estrela."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A luz do Sol passa pelas gotas de chuva e mostra várias cores: é o arco-íris.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.1-05",
+    "topicoId": "1.5.1",
+    "enunciado": "O céu ficou cheio de nuvens escuras. O que pode acontecer?",
+    "alternativas": [
+      "Pode chover.",
+      "Pode cair areia.",
+      "Pode ficar sem nuvens."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Nuvens escuras costumam trazer chuva.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.1-06",
+    "topicoId": "1.5.1",
+    "enunciado": "Qual é a estação mais quente do ano?",
+    "alternativas": [
+      "O verão.",
+      "O inverno.",
+      "O outono."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O verão é a estação do calor. O inverno é a mais fria.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.1-07",
+    "topicoId": "1.5.1",
+    "enunciado": "Qual é a estação mais fria do ano?",
+    "alternativas": [
+      "O verão.",
+      "O inverno.",
+      "A primavera."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. No inverno, muitos lugares ficam mais frios. No Brasil, ele começa em junho.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.1-08",
+    "topicoId": "1.5.1",
+    "textoBase": "🌸",
+    "enunciado": "Qual estação do ano é conhecida como a estação das flores?",
+    "alternativas": [
+      "A primavera.",
+      "O outono.",
+      "O inverno."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Na primavera, muitas plantas ficam floridas. No Brasil, ela começa em setembro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.1-09",
+    "topicoId": "1.5.1",
+    "enunciado": "O que faz a pipa voar?",
+    "alternativas": [
+      "O trovão.",
+      "O vento.",
+      "A chuva."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O vento empurra a pipa para o alto. Solte pipa longe dos fios de luz!",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.5.2-01",
     "topicoId": "1.5.2",
     "textoBase": "🐶  🐱  🐰",
@@ -25,6 +139,371 @@
     ],
     "gabarito": "B",
     "comentario": "Gabarito: B. O gato está entre o cachorro e o coelho. O cachorro está em uma ponta, e o coelho, na outra.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.2-02",
+    "topicoId": "1.5.2",
+    "textoBase": "FILA: Ana (primeira), Beto, Caio, Duda",
+    "enunciado": "Quem está logo atrás do Beto?",
+    "alternativas": [
+      "Duda.",
+      "Caio.",
+      "Ana."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A ordem é Ana, Beto, Caio, Duda. Depois do Beto vem o Caio.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.2-03",
+    "topicoId": "1.5.2",
+    "textoBase": "FILA: Ana (primeira), Beto, Caio, Duda",
+    "enunciado": "Quem é a última pessoa da fila?",
+    "alternativas": [
+      "Caio.",
+      "Ana.",
+      "Duda."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Depois da Duda não há mais ninguém. Ela é a última.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.2-04",
+    "topicoId": "1.5.2",
+    "textoBase": "O livro está em cima da mesa. O gato está embaixo da mesa.",
+    "enunciado": "Onde está o gato?",
+    "alternativas": [
+      "Em cima da mesa.",
+      "Ao lado da mesa.",
+      "Embaixo da mesa."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Quem está em cima da mesa é o livro. O gato está embaixo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.2-05",
+    "topicoId": "1.5.2",
+    "textoBase": "🍎 🍐",
+    "enunciado": "Qual fruta está do lado esquerdo?",
+    "alternativas": [
+      "Nenhuma.",
+      "A maçã.",
+      "A pera."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O lado esquerdo é aquele em que começamos a ler. Ali está a maçã. A pera está do lado direito.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.2-06",
+    "topicoId": "1.5.2",
+    "textoBase": "🐸 🐢 🐷",
+    "enunciado": "Qual animal está na ponta do lado direito?",
+    "alternativas": [
+      "A tartaruga.",
+      "O sapo.",
+      "O porco."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O lado direito é aquele em que a linha de leitura termina. Ali está o porco.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.2-07",
+    "topicoId": "1.5.2",
+    "enunciado": "O peixinho mora no aquário. Onde ele fica?",
+    "alternativas": [
+      "Atrás do aquário.",
+      "Embaixo do aquário.",
+      "Dentro do aquário."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O peixe precisa da água, que está dentro do aquário.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.2-08",
+    "topicoId": "1.5.2",
+    "enunciado": "Qual destas coisas está mais longe de nós?",
+    "alternativas": [
+      "O teto da sala.",
+      "A Lua.",
+      "O portão da escola."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A Lua fica no espaço, muito longe. Para chegar lá, é preciso um foguete.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.2-09",
+    "topicoId": "1.5.2",
+    "textoBase": "🥖 Padaria — 💊 Farmácia — 🏫 Escola",
+    "enunciado": "O que fica entre a padaria e a escola?",
+    "alternativas": [
+      "A farmácia.",
+      "O mercado.",
+      "A praça."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Entre quer dizer no meio. No desenho, a farmácia está no meio das duas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.2-10",
+    "topicoId": "1.5.2",
+    "enunciado": "Quando o passarinho voa sobre a casa, onde ele está?",
+    "alternativas": [
+      "Dentro da casa.",
+      "Acima da casa.",
+      "Embaixo da casa."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O passarinho voa no alto, acima do telhado.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.3-01",
+    "topicoId": "1.5.3",
+    "enunciado": "Em que lugar costuma haver balanço e escorregador?",
+    "alternativas": [
+      "Na padaria.",
+      "No parquinho.",
+      "No hospital."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O parquinho é um lugar feito para brincar. Vamos cuidar dele!",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.3-02",
+    "topicoId": "1.5.3",
+    "enunciado": "Em que lugar compramos pão?",
+    "alternativas": [
+      "Na farmácia.",
+      "Na padaria.",
+      "Na sapataria."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Na padaria se faz pão. Na farmácia compramos remédios, e na sapataria, sapatos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.3-03",
+    "topicoId": "1.5.3",
+    "textoBase": "🏢",
+    "enunciado": "Como se chama cada moradia que fica em um prédio?",
+    "alternativas": [
+      "Apartamento.",
+      "Barraca.",
+      "Castelo."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Um prédio tem vários andares, com muitos apartamentos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.3-04",
+    "topicoId": "1.5.3",
+    "enunciado": "Em que parte da casa preparamos a comida?",
+    "alternativas": [
+      "No quarto.",
+      "Na cozinha.",
+      "No banheiro."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Na cozinha ficam o fogão, a pia e a geladeira.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.3-05",
+    "topicoId": "1.5.3",
+    "enunciado": "Em que parte da casa tomamos banho?",
+    "alternativas": [
+      "No banheiro.",
+      "Na sala.",
+      "Na cozinha."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O chuveiro fica no banheiro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.3-06",
+    "topicoId": "1.5.3",
+    "enunciado": "Em que lugar podemos ler e pegar livros emprestados?",
+    "alternativas": [
+      "Na biblioteca.",
+      "No açougue.",
+      "No posto de gasolina."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A biblioteca guarda muitos livros. Depois de ler, devolvemos o livro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.3-07",
+    "topicoId": "1.5.3",
+    "enunciado": "Como se chama uma moradia tradicional de alguns povos indígenas, feita de madeira e palha?",
+    "alternativas": [
+      "Oca.",
+      "Prédio.",
+      "Iglu."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A oca é feita com materiais da natureza. O iglu é feito de neve. Hoje, muitos indígenas também moram em outros tipos de casa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.3-08",
+    "topicoId": "1.5.3",
+    "textoBase": "🌾 🐄",
+    "enunciado": "Em que lugar vemos mais plantações e criação de gado?",
+    "alternativas": [
+      "No centro da cidade.",
+      "Na praia.",
+      "No campo."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. No campo há sítios e fazendas. No centro da cidade há mais prédios e lojas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.4-01",
+    "topicoId": "1.5.4",
+    "textoBase": "🚒",
+    "enunciado": "Quem apaga os incêndios?",
+    "alternativas": [
+      "O padeiro.",
+      "O carteiro.",
+      "O bombeiro."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Os bombeiros apagam o fogo e salvam pessoas e animais.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.4-02",
+    "topicoId": "1.5.4",
+    "textoBase": "🦷",
+    "enunciado": "Quem cuida dos nossos dentes?",
+    "alternativas": [
+      "O cantor.",
+      "O dentista.",
+      "O pintor."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O dentista trata os dentes e ensina a escovar direitinho.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.4-03",
+    "topicoId": "1.5.4",
+    "textoBase": "🥖",
+    "enunciado": "Quem faz o pão que compramos na padaria?",
+    "alternativas": [
+      "O pedreiro.",
+      "O bombeiro.",
+      "O padeiro."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O padeiro faz o pão. O pedreiro constrói casas. Os nomes são parecidos!",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.4-04",
+    "topicoId": "1.5.4",
+    "textoBase": "📬",
+    "enunciado": "Quem entrega as cartas nas casas?",
+    "alternativas": [
+      "O dentista.",
+      "O cozinheiro.",
+      "O carteiro."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O carteiro leva as cartas e as encomendas até a nossa porta.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.4-05",
+    "topicoId": "1.5.4",
+    "enunciado": "Quem planta e colhe os alimentos no campo?",
+    "alternativas": [
+      "O motorista.",
+      "O agricultor.",
+      "O enfermeiro."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O agricultor cuida da terra e planta alimentos, como arroz, feijão e milho.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.4-06",
+    "topicoId": "1.5.4",
+    "textoBase": "🚌",
+    "enunciado": "Quem dirige o ônibus?",
+    "alternativas": [
+      "O motorista.",
+      "O passageiro.",
+      "O mecânico."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O motorista dirige, os passageiros viajam, e o mecânico conserta o ônibus.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.4-07",
+    "topicoId": "1.5.4",
+    "textoBase": "🧹",
+    "enunciado": "Quem varre as ruas da cidade?",
+    "alternativas": [
+      "O pescador.",
+      "O médico.",
+      "O gari."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Os garis deixam a cidade limpa. Podemos ajudar jogando o lixo na lixeira.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.4-08",
+    "topicoId": "1.5.4",
+    "textoBase": "🐶",
+    "enunciado": "Quem cuida dos animais quando eles ficam doentes?",
+    "alternativas": [
+      "O veterinário.",
+      "O jardineiro.",
+      "O professor."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O veterinário é o médico dos animais.",
     "revisada": false,
     "origem": "ia"
   }

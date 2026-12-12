@@ -14,6 +14,146 @@
     "origem": "ia"
   },
   {
+    "id": "1.3.1-02",
+    "topicoId": "1.3.1",
+    "enunciado": "Com qual parte do corpo vemos as cores?",
+    "alternativas": [
+      "Com os ouvidos.",
+      "Com os olhos.",
+      "Com o nariz."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Os olhos são usados para ver: é a visão.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.1-03",
+    "topicoId": "1.3.1",
+    "enunciado": "Com qual parte do corpo ouvimos uma música?",
+    "alternativas": [
+      "Com os ouvidos.",
+      "Com os olhos.",
+      "Com a língua."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Os ouvidos percebem os sons: é a audição.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.1-04",
+    "topicoId": "1.3.1",
+    "enunciado": "Com qual parte do corpo sentimos o gosto da comida?",
+    "alternativas": [
+      "Com o queixo.",
+      "Com os dentes.",
+      "Com a língua."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A língua sente se a comida é doce, salgada, azeda ou amarga.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.1-05",
+    "topicoId": "1.3.1",
+    "enunciado": "Ao tocar no gelo, sentimos frio. Que parte do corpo sente isso?",
+    "alternativas": [
+      "A unha.",
+      "A pele.",
+      "O cabelo."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A pele sente o frio, o calor e o toque: é o tato.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.1-06",
+    "topicoId": "1.3.1",
+    "enunciado": "Que parte do corpo fica no meio do braço e dobra?",
+    "alternativas": [
+      "O joelho.",
+      "O cotovelo.",
+      "O tornozelo."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O cotovelo dobra o braço. O joelho dobra a perna, e o tornozelo fica perto do pé.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.1-07",
+    "topicoId": "1.3.1",
+    "enunciado": "Que parte do corpo fica no meio da perna e dobra?",
+    "alternativas": [
+      "O joelho.",
+      "O ombro.",
+      "O cotovelo."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O joelho dobra quando andamos, corremos e nos sentamos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.1-08",
+    "topicoId": "1.3.1",
+    "enunciado": "Que parte do corpo liga a cabeça ao tronco?",
+    "alternativas": [
+      "O pescoço.",
+      "O punho.",
+      "O umbigo."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O pescoço fica embaixo da cabeça e ajuda a virar o rosto para os lados.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.1-09",
+    "topicoId": "1.3.1",
+    "enunciado": "O que usamos para mastigar os alimentos?",
+    "alternativas": [
+      "Os cabelos.",
+      "Os dentes.",
+      "Os olhos."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Os dentes cortam e amassam a comida. Assim, fica mais fácil engolir.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.1-10",
+    "topicoId": "1.3.1",
+    "enunciado": "As pessoas têm cor de pele, cabelo e altura diferentes. O que devemos fazer?",
+    "alternativas": [
+      "Rir de quem é diferente.",
+      "Respeitar todas elas.",
+      "Brincar só com os iguais."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Cada pessoa é de um jeito, e todas merecem respeito e carinho.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.1-11",
+    "topicoId": "1.3.1",
+    "enunciado": "Em que parte do corpo fica o coração?",
+    "alternativas": [
+      "Na cabeça.",
+      "No pé.",
+      "No peito."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O coração fica dentro do peito. Coloque a mão ali e sinta bater!",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.3.2-01",
     "topicoId": "1.3.2",
     "enunciado": "O que devemos fazer antes de comer?",
@@ -24,6 +164,133 @@
     ],
     "gabarito": "C",
     "comentario": "Gabarito: C. Lavar as mãos com água e sabão tira a sujeira e os micróbios, que podem causar doenças.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2-02",
+    "topicoId": "1.3.2",
+    "enunciado": "O que usamos para limpar os dentes?",
+    "alternativas": [
+      "Pente e gel.",
+      "Escova e pasta.",
+      "Pano e vassoura."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A escova com pasta de dentes tira os restos de comida. O fio dental também ajuda.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2-03",
+    "topicoId": "1.3.2",
+    "enunciado": "Qual é um bom momento para escovar os dentes?",
+    "alternativas": [
+      "Depois de comer.",
+      "No meio do almoço.",
+      "Só no fim de semana."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Escovar depois das refeições e antes de dormir ajuda a evitar cáries.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2-04",
+    "topicoId": "1.3.2",
+    "enunciado": "Por que é bom manter as unhas curtas e limpas?",
+    "alternativas": [
+      "Para mudarem de cor.",
+      "Para não juntar sujeira.",
+      "Para ficarem bem moles."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Embaixo das unhas compridas se juntam sujeira e micróbios. Peça ajuda a um adulto para cortar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2-05",
+    "topicoId": "1.3.2",
+    "enunciado": "Qual destes lanches é o mais saudável?",
+    "alternativas": [
+      "Uma fruta.",
+      "Um saco de balas.",
+      "Um refrigerante."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. As frutas têm vitaminas. Balas e refrigerantes têm muito açúcar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2-06",
+    "topicoId": "1.3.2",
+    "enunciado": "O que devemos fazer ao tossir ou espirrar?",
+    "alternativas": [
+      "Tossir em cima da comida.",
+      "Virar o rosto para o colega.",
+      "Cobrir a boca com o braço."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Cobrir a boca e o nariz com o braço ajuda a não espalhar doenças.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2-07",
+    "topicoId": "1.3.2",
+    "enunciado": "Que água é boa para beber?",
+    "alternativas": [
+      "A água da enxurrada.",
+      "A água filtrada.",
+      "A água da poça."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A água filtrada ou fervida é mais segura. A água suja pode causar doenças.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2-08",
+    "topicoId": "1.3.2",
+    "enunciado": "O que protege a nossa pele quando brincamos no sol?",
+    "alternativas": [
+      "O xampu.",
+      "A pasta de dentes.",
+      "O protetor solar."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O protetor solar, o boné e a sombra ajudam a evitar queimaduras.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2-09",
+    "topicoId": "1.3.2",
+    "enunciado": "Por que precisamos dormir bem à noite?",
+    "alternativas": [
+      "Para o cabelo secar.",
+      "Para o corpo descansar.",
+      "Para a comida esfriar."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Dormindo, o corpo descansa e cresce, e ficamos prontos para aprender e brincar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2-10",
+    "topicoId": "1.3.2",
+    "textoBase": "💉",
+    "enunciado": "Para que serve a vacina?",
+    "alternativas": [
+      "Para matar a nossa fome.",
+      "Para proteger de doenças.",
+      "Para dar muito sono."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A vacina ajuda o corpo a se defender de algumas doenças.",
     "revisada": false,
     "origem": "ia"
   },
@@ -42,6 +309,134 @@
     "origem": "ia"
   },
   {
+    "id": "1.3.3-02",
+    "topicoId": "1.3.3",
+    "enunciado": "Para ver a rua pela janela fechada, de que material ela deve ser?",
+    "alternativas": [
+      "De vidro.",
+      "De madeira.",
+      "De ferro."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O vidro é transparente: dá para ver através dele. Pela madeira e pelo ferro, não dá.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3-03",
+    "topicoId": "1.3.3",
+    "enunciado": "De que material são feitas as folhas do caderno?",
+    "alternativas": [
+      "De vidro.",
+      "De metal.",
+      "De papel."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O papel é fino e bom para escrever e desenhar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3-04",
+    "topicoId": "1.3.3",
+    "enunciado": "De onde vem a madeira usada para fazer uma mesa?",
+    "alternativas": [
+      "Do mar.",
+      "Das árvores.",
+      "Das pedras."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A madeira vem do tronco das árvores.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3-05",
+    "topicoId": "1.3.3",
+    "textoBase": "🍳",
+    "enunciado": "Por que a frigideira é feita de metal, e não de papel?",
+    "alternativas": [
+      "Porque o papel é duro.",
+      "Porque o papel é pesado.",
+      "Porque o papel pega fogo."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O metal aguenta o calor do fogão. O papel queimaria.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3-06",
+    "topicoId": "1.3.3",
+    "textoBase": "👕",
+    "enunciado": "De que material é feita a camiseta?",
+    "alternativas": [
+      "De madeira.",
+      "De vidro.",
+      "De tecido."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O tecido é macio e dobra com facilidade. Por isso, é bom para fazer roupas.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3-07",
+    "topicoId": "1.3.3",
+    "enunciado": "Bia vai jogar uma folha de papel usada na coleta de recicláveis. Qual é a cor da lixeira do papel?",
+    "alternativas": [
+      "Vermelha.",
+      "Azul.",
+      "Verde."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A lixeira azul é a do papel. A vermelha é a do plástico, e a verde é a do vidro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3-08",
+    "topicoId": "1.3.3",
+    "enunciado": "Como deve ficar a torneira enquanto escovamos os dentes?",
+    "alternativas": [
+      "Pingando.",
+      "Aberta.",
+      "Fechada."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Com a torneira fechada, economizamos água. Abrimos só para enxaguar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3-09",
+    "topicoId": "1.3.3",
+    "enunciado": "Caio comeu uma bala na rua e não achou lixeira. O que ele deve fazer com o papel?",
+    "alternativas": [
+      "Guardar até achar uma.",
+      "Jogar no chão da rua.",
+      "Jogar dentro do rio."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Lixo no chão suja a rua e entope os bueiros. Guarde no bolso e jogue na lixeira depois.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3-10",
+    "topicoId": "1.3.3",
+    "enunciado": "Qual destas atitudes reaproveita um pote vazio?",
+    "alternativas": [
+      "Quebrar o pote.",
+      "Guardar lápis nele.",
+      "Jogar o pote na rua."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Reaproveitar é usar de novo. Assim, fazemos menos lixo.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
     "id": "1.3.4-01",
     "topicoId": "1.3.4",
     "enunciado": "Qual destes animais costuma ficar acordado à noite para caçar?",
@@ -52,6 +447,248 @@
     ],
     "gabarito": "A",
     "comentario": "Gabarito: A. A maioria das corujas caça à noite e descansa de dia. A galinha e a borboleta-azul ficam ativas de dia.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4-02",
+    "topicoId": "1.3.4",
+    "enunciado": "O que ilumina a Terra durante o dia?",
+    "alternativas": [
+      "A lanterna.",
+      "A Lua.",
+      "O Sol."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A luz do Sol deixa o dia claro e aquece a Terra.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4-03",
+    "topicoId": "1.3.4",
+    "enunciado": "O que podemos ver no céu de uma noite sem nuvens?",
+    "alternativas": [
+      "O nascer do sol.",
+      "O arco-íris.",
+      "As estrelas."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Quando o céu está escuro, vemos muitas estrelas. De dia, a luz do Sol não deixa.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4-04",
+    "topicoId": "1.3.4",
+    "enunciado": "Qual refeição costumamos fazer no meio do dia?",
+    "alternativas": [
+      "O almoço.",
+      "O café da manhã.",
+      "O jantar."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O café da manhã é quando acordamos, o almoço é no meio do dia, e o jantar é à noite.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4-05",
+    "topicoId": "1.3.4",
+    "enunciado": "Qual é a ordem certa das partes do dia?",
+    "alternativas": [
+      "Noite, tarde, manhã.",
+      "Tarde, manhã, noite.",
+      "Manhã, tarde, noite."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Acordamos de manhã, depois vem a tarde e, por fim, chega a noite.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4-06",
+    "topicoId": "1.3.4",
+    "textoBase": "🌅",
+    "enunciado": "O que começa quando o Sol nasce?",
+    "alternativas": [
+      "A tarde.",
+      "A manhã.",
+      "A noite."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O Sol nasce de manhã. Quando ele se põe, começa a noite.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4-07",
+    "topicoId": "1.3.4",
+    "enunciado": "O que a maioria das crianças faz tarde da noite?",
+    "alternativas": [
+      "Dorme.",
+      "Toma sol.",
+      "Vai ao recreio."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A noite é a hora de descansar. O recreio acontece no horário da escola.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4-08",
+    "topicoId": "1.3.4",
+    "enunciado": "O vaga-lume solta uma luzinha. Quando é mais fácil ver essa luz?",
+    "alternativas": [
+      "Ao meio-dia.",
+      "À noite.",
+      "De manhã."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. No escuro, a luzinha do vaga-lume aparece bem.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4-09",
+    "topicoId": "1.3.4",
+    "enunciado": "Em um dia de muito sol, onde fica mais fresco?",
+    "alternativas": [
+      "Em cima da areia.",
+      "No meio do pátio.",
+      "Na sombra da árvore."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A árvore tapa a luz do Sol e faz sombra. Por isso, ali fica mais fresco.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.5-01",
+    "topicoId": "1.3.5",
+    "enunciado": "Qual destes animais vive na água?",
+    "alternativas": [
+      "O peixe.",
+      "A galinha.",
+      "O cavalo."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O peixe nada e respira dentro da água. A galinha e o cavalo vivem na terra.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.5-02",
+    "topicoId": "1.3.5",
+    "enunciado": "Qual destes animais dá o leite que muitas pessoas bebem?",
+    "alternativas": [
+      "A galinha.",
+      "A abelha.",
+      "A vaca."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A vaca dá leite, a galinha dá ovos, e a abelha faz mel.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.5-03",
+    "topicoId": "1.3.5",
+    "textoBase": "🥚",
+    "enunciado": "Qual destes filhotes nasce de um ovo?",
+    "alternativas": [
+      "O pintinho.",
+      "O bezerro.",
+      "O gatinho."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O pintinho sai do ovo da galinha. O bezerro e o gatinho nascem da barriga da mãe.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.5-04",
+    "topicoId": "1.3.5",
+    "textoBase": "🌱",
+    "enunciado": "Do que uma planta precisa para crescer?",
+    "alternativas": [
+      "De leite e de pão.",
+      "De água e de luz.",
+      "De suco e de bala."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A planta precisa de água, de luz e de ar. Quase todas também crescem na terra.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.5-05",
+    "topicoId": "1.3.5",
+    "enunciado": "Que parte da árvore costuma ficar embaixo da terra?",
+    "alternativas": [
+      "A folha.",
+      "A flor.",
+      "A raiz."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. A raiz segura a árvore e puxa a água da terra.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.5-06",
+    "topicoId": "1.3.5",
+    "enunciado": "Qual é o filhote da vaca?",
+    "alternativas": [
+      "O bezerro.",
+      "O pintinho.",
+      "O potro."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O bezerro é filhote da vaca. O potro é filhote da égua, e o pintinho, da galinha.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.5-07",
+    "topicoId": "1.3.5",
+    "textoBase": "🐕",
+    "enunciado": "Quantas patas tem um cachorro?",
+    "alternativas": [
+      "2",
+      "4",
+      "6"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O cachorro tem 4 patas: duas na frente e duas atrás.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.5-08",
+    "topicoId": "1.3.5",
+    "enunciado": "Qual destes animais tem o corpo coberto de penas?",
+    "alternativas": [
+      "O cavalo.",
+      "O sapo.",
+      "O pato."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. As aves têm penas, como o pato. O cavalo tem pelos, e o sapo tem a pele úmida.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.5-09",
+    "topicoId": "1.3.5",
+    "enunciado": "Qual destes é um ser vivo?",
+    "alternativas": [
+      "A árvore.",
+      "A cadeira.",
+      "A pedra."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A árvore nasce, cresce e precisa de água. A pedra e a cadeira não têm vida.",
     "revisada": false,
     "origem": "ia"
   }

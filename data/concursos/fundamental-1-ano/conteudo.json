@@ -56,6 +56,27 @@
     "titulo": "Textos do dia a dia: lista, bilhete e convite"
   },
   {
+    "id": "1.1.7",
+    "parentId": "1.1",
+    "nivel": 3,
+    "ordem": 7,
+    "titulo": "Ordem alfabética"
+  },
+  {
+    "id": "1.1.8",
+    "parentId": "1.1",
+    "nivel": 3,
+    "ordem": 8,
+    "titulo": "Frases, pontuação e letra maiúscula"
+  },
+  {
+    "id": "1.1.9",
+    "parentId": "1.1",
+    "nivel": 3,
+    "ordem": 9,
+    "titulo": "Sentido das palavras: contrários, parecidos e grupos"
+  },
+  {
     "id": "1.2",
     "parentId": "1",
     "nivel": 2,
@@ -105,6 +126,34 @@
     "titulo": "Tempo: dias da semana e calendário"
   },
   {
+    "id": "1.2.7",
+    "parentId": "1.2",
+    "nivel": 3,
+    "ordem": 7,
+    "titulo": "Comparação de quantidades e de números"
+  },
+  {
+    "id": "1.2.8",
+    "parentId": "1.2",
+    "nivel": 3,
+    "ordem": 8,
+    "titulo": "Medidas e dinheiro"
+  },
+  {
+    "id": "1.2.9",
+    "parentId": "1.2",
+    "nivel": 3,
+    "ordem": 9,
+    "titulo": "Sequências e padrões"
+  },
+  {
+    "id": "1.2.10",
+    "parentId": "1.2",
+    "nivel": 3,
+    "ordem": 10,
+    "titulo": "Tabelas e gráficos"
+  },
+  {
     "id": "1.3",
     "parentId": "1",
     "nivel": 2,
@@ -140,6 +189,13 @@
     "titulo": "Dia e noite"
   },
   {
+    "id": "1.3.5",
+    "parentId": "1.3",
+    "nivel": 3,
+    "ordem": 5,
+    "titulo": "Animais e plantas"
+  },
+  {
     "id": "1.4",
     "parentId": "1",
     "nivel": 2,
@@ -161,6 +217,20 @@
     "titulo": "Antigamente e hoje"
   },
   {
+    "id": "1.4.3",
+    "parentId": "1.4",
+    "nivel": 3,
+    "ordem": 3,
+    "titulo": "Escola e convivência"
+  },
+  {
+    "id": "1.4.4",
+    "parentId": "1.4",
+    "nivel": 3,
+    "ordem": 4,
+    "titulo": "Festas e brincadeiras"
+  },
+  {
     "id": "1.5",
     "parentId": "1",
     "nivel": 2,
@@ -180,5 +250,19 @@
     "nivel": 3,
     "ordem": 2,
     "titulo": "Posição: na frente, atrás, ao lado e no meio"
+  },
+  {
+    "id": "1.5.3",
+    "parentId": "1.5",
+    "nivel": 3,
+    "ordem": 3,
+    "titulo": "Moradias e lugares"
+  },
+  {
+    "id": "1.5.4",
+    "parentId": "1.5",
+    "nivel": 3,
+    "ordem": 4,
+    "titulo": "Profissões"
   }
 ]
