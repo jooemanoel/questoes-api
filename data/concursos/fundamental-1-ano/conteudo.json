@@ -1,0 +1,184 @@
+[
+  {
+    "id": "1",
+    "parentId": null,
+    "nivel": 1,
+    "ordem": 1,
+    "titulo": "PRIMEIRO ANO"
+  },
+  {
+    "id": "1.1",
+    "parentId": "1",
+    "nivel": 2,
+    "ordem": 1,
+    "titulo": "LÍNGUA PORTUGUESA"
+  },
+  {
+    "id": "1.1.1",
+    "parentId": "1.1",
+    "nivel": 3,
+    "ordem": 1,
+    "titulo": "Letras: vogais e consoantes"
+  },
+  {
+    "id": "1.1.2",
+    "parentId": "1.1",
+    "nivel": 3,
+    "ordem": 2,
+    "titulo": "Sílabas"
+  },
+  {
+    "id": "1.1.3",
+    "parentId": "1.1",
+    "nivel": 3,
+    "ordem": 3,
+    "titulo": "Rimas e sons das palavras"
+  },
+  {
+    "id": "1.1.4",
+    "parentId": "1.1",
+    "nivel": 3,
+    "ordem": 4,
+    "titulo": "Leitura e escrita de palavras"
+  },
+  {
+    "id": "1.1.5",
+    "parentId": "1.1",
+    "nivel": 3,
+    "ordem": 5,
+    "titulo": "Leitura de frases e de pequenos textos"
+  },
+  {
+    "id": "1.1.6",
+    "parentId": "1.1",
+    "nivel": 3,
+    "ordem": 6,
+    "titulo": "Textos do dia a dia: lista, bilhete e convite"
+  },
+  {
+    "id": "1.2",
+    "parentId": "1",
+    "nivel": 2,
+    "ordem": 2,
+    "titulo": "MATEMÁTICA"
+  },
+  {
+    "id": "1.2.1",
+    "parentId": "1.2",
+    "nivel": 3,
+    "ordem": 1,
+    "titulo": "Contagem de objetos"
+  },
+  {
+    "id": "1.2.2",
+    "parentId": "1.2",
+    "nivel": 3,
+    "ordem": 2,
+    "titulo": "Ordem dos números"
+  },
+  {
+    "id": "1.2.3",
+    "parentId": "1.2",
+    "nivel": 3,
+    "ordem": 3,
+    "titulo": "Adição"
+  },
+  {
+    "id": "1.2.4",
+    "parentId": "1.2",
+    "nivel": 3,
+    "ordem": 4,
+    "titulo": "Subtração"
+  },
+  {
+    "id": "1.2.5",
+    "parentId": "1.2",
+    "nivel": 3,
+    "ordem": 5,
+    "titulo": "Figuras e formas"
+  },
+  {
+    "id": "1.2.6",
+    "parentId": "1.2",
+    "nivel": 3,
+    "ordem": 6,
+    "titulo": "Tempo: dias da semana e calendário"
+  },
+  {
+    "id": "1.3",
+    "parentId": "1",
+    "nivel": 2,
+    "ordem": 3,
+    "titulo": "CIÊNCIAS"
+  },
+  {
+    "id": "1.3.1",
+    "parentId": "1.3",
+    "nivel": 3,
+    "ordem": 1,
+    "titulo": "Corpo humano e sentidos"
+  },
+  {
+    "id": "1.3.2",
+    "parentId": "1.3",
+    "nivel": 3,
+    "ordem": 2,
+    "titulo": "Higiene e saúde"
+  },
+  {
+    "id": "1.3.3",
+    "parentId": "1.3",
+    "nivel": 3,
+    "ordem": 3,
+    "titulo": "Materiais e reciclagem"
+  },
+  {
+    "id": "1.3.4",
+    "parentId": "1.3",
+    "nivel": 3,
+    "ordem": 4,
+    "titulo": "Dia e noite"
+  },
+  {
+    "id": "1.4",
+    "parentId": "1",
+    "nivel": 2,
+    "ordem": 4,
+    "titulo": "HISTÓRIA"
+  },
+  {
+    "id": "1.4.1",
+    "parentId": "1.4",
+    "nivel": 3,
+    "ordem": 1,
+    "titulo": "Eu e a minha família"
+  },
+  {
+    "id": "1.4.2",
+    "parentId": "1.4",
+    "nivel": 3,
+    "ordem": 2,
+    "titulo": "Antigamente e hoje"
+  },
+  {
+    "id": "1.5",
+    "parentId": "1",
+    "nivel": 2,
+    "ordem": 5,
+    "titulo": "GEOGRAFIA"
+  },
+  {
+    "id": "1.5.1",
+    "parentId": "1.5",
+    "nivel": 3,
+    "ordem": 1,
+    "titulo": "Tempo e clima no dia a dia"
+  },
+  {
+    "id": "1.5.2",
+    "parentId": "1.5",
+    "nivel": 3,
+    "ordem": 2,
+    "titulo": "Posição: na frente, atrás, ao lado e no meio"
+  }
+]

@@ -1,0 +1,1646 @@
+[
+  {
+    "id": "1.1.1-01",
+    "topicoId": "1.1.1",
+    "enunciado": "A Constituição Federal estabelece que é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer. Na classificação de José Afonso da Silva, essa norma é de eficácia",
+    "alternativas": [
+      "plena, pois produz todos os seus efeitos e não admite restrição por lei.",
+      "contida, pois produz efeitos desde logo, mas pode ser restringida por lei.",
+      "limitada de princípio institutivo, pois depende de lei que organize o instituto.",
+      "limitada de princípio programático, pois traça um programa a ser cumprido.",
+      "exaurida, pois seus efeitos se esgotaram com a edição das leis profissionais."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 5º, XIII, tem aplicação imediata: sem lei que exija qualificação, a profissão é livre. A lei pode, porém, restringir o exercício, o que caracteriza a eficácia contida. Na norma de eficácia limitada ocorre o contrário: a lei é necessária para que ela produza todos os efeitos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.1-02",
+    "topicoId": "1.1.1",
+    "enunciado": "Segundo a doutrina constitucional clássica, o poder constituinte originário caracteriza-se por ser",
+    "alternativas": [
+      "derivado, por retirar sua força da Constituição anterior.",
+      "condicionado, por seguir o procedimento fixado para as emendas.",
+      "inicial, por inaugurar uma nova ordem jurídica.",
+      "decorrente, por organizar os estados-membros.",
+      "subordinado, por respeitar as cláusulas pétreas anteriores."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O poder originário é inicial, ilimitado juridicamente e incondicionado, na concepção clássica. Derivado, condicionado e subordinado são atributos do poder de reforma, que edita emendas. O poder decorrente é o dos estados-membros para elaborar suas Constituições.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.2-01",
+    "topicoId": "1.1.2",
+    "enunciado": "Segundo a Constituição Federal, constitui objetivo fundamental da República Federativa do Brasil:",
+    "alternativas": [
+      "erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.",
+      "a soberania, a cidadania e o pluralismo político.",
+      "a prevalência dos direitos humanos e a cooperação entre os povos para o progresso da humanidade.",
+      "a independência nacional e a autodeterminação dos povos nas relações internacionais.",
+      "a dignidade da pessoa humana e os valores sociais do trabalho e da livre iniciativa."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Os objetivos fundamentais (art. 3º) são expressos por verbos: construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização e reduzir as desigualdades; e promover o bem de todos. Soberania, cidadania, dignidade, valores sociais do trabalho e da livre iniciativa e pluralismo político são fundamentos (art. 1º); os demais itens são princípios das relações internacionais (art. 4º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.1-01"
+  },
+  {
+    "id": "1.1.2-02",
+    "topicoId": "1.1.2",
+    "enunciado": "Segundo a Constituição Federal, todo o poder emana do povo, que o exerce",
+    "alternativas": [
+      "exclusivamente por meio de representantes eleitos pelo voto direto e secreto.",
+      "por meio dos partidos políticos, únicos legitimados a representar a vontade popular.",
+      "por meio dos três Poderes, cujos membros são todos escolhidos pelo voto popular.",
+      "diretamente, por plebiscito e referendo, vedada a representação por mandatários eleitos.",
+      "por meio de representantes eleitos ou diretamente, nos termos da Constituição."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. É o parágrafo único do art. 1º da CF: todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos da Constituição. A democracia brasileira é semidireta: combina representação com instrumentos como plebiscito, referendo e iniciativa popular (art. 14).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.1-02"
+  },
+  {
+    "id": "1.1.2-03",
+    "topicoId": "1.1.2",
+    "enunciado": "Conforme a Constituição Federal, são Poderes da União",
+    "alternativas": [
+      "o Legislativo, o Executivo e o Judiciário, independentes e harmônicos entre si.",
+      "o Executivo e o Legislativo, cabendo ao Judiciário apenas função auxiliar e consultiva.",
+      "o Legislativo, o Executivo e o Judiciário, hierarquicamente subordinados ao Congresso Nacional.",
+      "o Legislativo, o Executivo e o Judiciário, vedada qualquer forma de controle recíproco entre eles.",
+      "o Legislativo, o Executivo, o Judiciário e o Ministério Público, subordinados ao Executivo."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 2º da CF estabelece que são Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário. A harmonia pressupõe controles recíprocos (freios e contrapesos). O Ministério Público é função essencial à Justiça, e não um Poder.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.1-03"
+  },
+  {
+    "id": "1.1.2-04",
+    "topicoId": "1.1.2",
+    "enunciado": "Constitui fundamento da República Federativa do Brasil, segundo o art. 1º da Constituição Federal:",
+    "alternativas": [
+      "a defesa da paz nas relações internacionais.",
+      "garantir o desenvolvimento nacional.",
+      "construir uma sociedade livre, justa e solidária.",
+      "os valores sociais do trabalho e da livre iniciativa.",
+      "a não intervenção nos assuntos internos de outros Estados."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. São fundamentos (art. 1º): soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político. Garantir o desenvolvimento nacional e construir uma sociedade livre, justa e solidária são objetivos (art. 3º); não intervenção e defesa da paz, princípios das relações internacionais (art. 4º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.1-04"
+  },
+  {
+    "id": "1.1.2-05",
+    "topicoId": "1.1.2",
+    "enunciado": "São, respectivamente, fundamento, objetivo fundamental e princípio das relações internacionais da República Federativa do Brasil:",
+    "alternativas": [
+      "construir uma sociedade solidária; a soberania; o repúdio ao terrorismo e ao racismo.",
+      "a cidadania; erradicar a pobreza; a concessão de asilo político.",
+      "o pluralismo político; a autodeterminação dos povos; a dignidade da pessoa humana.",
+      "a prevalência dos direitos humanos; a cidadania; reduzir as desigualdades regionais.",
+      "a soberania; a defesa da paz; garantir o desenvolvimento nacional."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A cidadania é fundamento (art. 1º, II); erradicar a pobreza e a marginalização é objetivo fundamental (art. 3º, III); a concessão de asilo político é princípio das relações internacionais (art. 4º, X). Dica: os objetivos do art. 3º começam por verbos (construir, garantir, erradicar, promover).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.1-05"
+  },
+  {
+    "id": "1.1.2-06",
+    "topicoId": "1.1.2",
+    "enunciado": "NÃO constitui princípio que rege a República Federativa do Brasil em suas relações internacionais:",
+    "alternativas": [
+      "igualdade entre os Estados.",
+      "garantir o desenvolvimento nacional.",
+      "repúdio ao terrorismo e ao racismo.",
+      "solução pacífica dos conflitos.",
+      "concessão de asilo político."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 4º lista independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação entre os povos e concessão de asilo político. Garantir o desenvolvimento nacional é objetivo fundamental (art. 3º, II).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.1-06"
+  },
+  {
+    "id": "1.1.2-07",
+    "topicoId": "1.1.2",
+    "enunciado": "Segundo o parágrafo único do art. 4º da Constituição Federal, a República Federativa do Brasil buscará",
+    "alternativas": [
+      "a integração exclusivamente econômica dos povos da América do Sul, vedada a integração política e cultural.",
+      "a formação de uma federação latino-americana, com cessão de parcela da soberania nacional aos países vizinhos.",
+      "a unificação monetária com os países do Mercosul, por meio de emenda constitucional aprovada em plebiscito.",
+      "a adesão automática a todos os tratados de livre comércio firmados pelos países do continente americano.",
+      "a integração econômica, política, social e cultural dos povos da América Latina."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. É o parágrafo único do art. 4º: o Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações. A norma não prevê cessão de soberania, unificação monetária nem adesão automática a tratados.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.1-07"
+  },
+  {
+    "id": "1.1.2-08",
+    "topicoId": "1.1.2",
+    "enunciado": "Um movimento político propõe que determinado estado se separe do Brasil, mediante plebiscito realizado apenas entre seus eleitores. À luz da Constituição Federal, a proposta",
+    "alternativas": [
+      "é incompatível com a Constituição, pois a Federação é formada pela união indissolúvel de estados, municípios e DF.",
+      "depende apenas de autorização do Senado Federal, por resolução aprovada pela maioria de seus membros.",
+      "é válida, se aprovada pela maioria absoluta da população do estado em plebiscito convocado pela Assembleia.",
+      "é válida, se aprovada por lei complementar federal e por dois terços dos membros da Assembleia Legislativa.",
+      "é válida, desde que o estado assuma a parcela da dívida pública federal correspondente à sua população."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O caput do art. 1º da CF define a República como formada pela união indissolúvel dos estados, dos municípios e do DF. Não há direito de secessão. A forma federativa é, ainda, cláusula pétrea (art. 60, § 4º, I).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.1-08"
+  },
+  {
+    "id": "1.1.2-09",
+    "topicoId": "1.1.2",
+    "enunciado": "Uma norma municipal passou a negar o acesso a determinado programa público a pessoas com mais de 60 anos, sem qualquer justificativa técnica. Essa norma contraria diretamente o objetivo fundamental da República de",
+    "alternativas": [
+      "garantir o pluralismo político e a liberdade de associação partidária de todos os cidadãos brasileiros.",
+      "assegurar a prevalência dos direitos humanos nas relações internacionais e a cooperação entre os povos.",
+      "assegurar a soberania nacional e a independência e a harmonia entre os Poderes da União.",
+      "promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e outras formas de discriminação.",
+      "promover a integração econômica, política, social e cultural dos povos da América Latina."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 3º, IV, da CF estabelece como objetivo fundamental promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação. A idade é expressamente mencionada. As demais alternativas trazem princípios internacionais (art. 4º) e fundamentos (art. 1º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.1-09"
+  },
+  {
+    "id": "1.1.2-10",
+    "topicoId": "1.1.2",
+    "enunciado": "São fundamentos da República Federativa do Brasil, entre outros, a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre-iniciativa e o pluralismo político.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. São exatamente os cinco fundamentos do art. 1º da CF. Para memorizar: SO-CI-DI-VA-PLU.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.4.1-01"
+  },
+  {
+    "id": "1.1.2-11",
+    "topicoId": "1.1.2",
+    "enunciado": "Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais são fundamentos da República Federativa do Brasil, conforme o art. 1º da Constituição Federal.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Trata-se de objetivo fundamental, previsto no art. 3º, III, da CF, e não de fundamento (art. 1º). Os objetivos são construídos com verbos: construir, garantir, erradicar e reduzir, promover. A troca entre fundamentos e objetivos é uma armadilha clássica de prova.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.4.1-02"
+  },
+  {
+    "id": "1.1.2-12",
+    "topicoId": "1.1.2",
+    "enunciado": "A Constituição Federal de 1988 elenca, entre os fundamentos da República, a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e a prevalência dos direitos humanos. Entre os objetivos fundamentais, figura a erradicação da pobreza e da marginalização e a redução das desigualdades sociais e regionais, bem como a garantia do desenvolvimento nacional.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O quinto fundamento do art. 1º é o pluralismo político; a prevalência dos direitos humanos é princípio das relações internacionais (art. 4º, II). Os objetivos estão corretos: a erradicação da pobreza e a redução das desigualdades (art. 3º, III) e a garantia do desenvolvimento nacional (art. 3º, II) são objetivos fundamentais. Não confunda fundamentos (art. 1º), objetivos (art. 3º) e princípios das relações internacionais (art. 4º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.4.1-06"
+  },
+  {
+    "id": "1.1.3-01",
+    "topicoId": "1.1.3",
+    "enunciado": "Para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público, a Constituição Federal prevê o",
+    "alternativas": [
+      "mandado de injunção.",
+      "habeas data.",
+      "habeas corpus.",
+      "mandado de segurança.",
+      "ação popular."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O habeas data (art. 5º, LXXII) serve para conhecer e para retificar informações pessoais em registros públicos. O mandado de segurança protege direito líquido e certo não amparado por habeas corpus ou habeas data; o mandado de injunção supre a falta de norma regulamentadora; a ação popular anula ato lesivo ao patrimônio público; e o habeas corpus protege a liberdade de locomoção.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-01"
+  },
+  {
+    "id": "1.1.3-02",
+    "topicoId": "1.1.3",
+    "enunciado": "Segundo a Constituição Federal, a casa é asilo inviolável do indivíduo, e ninguém nela pode penetrar sem consentimento do morador, salvo",
+    "alternativas": [
+      "por determinação de autoridade sanitária, em qualquer horário, para fins de fiscalização.",
+      "em caso de flagrante delito, ou, a qualquer hora do dia ou da noite, por determinação judicial.",
+      "em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial.",
+      "em nenhuma hipótese, pois a inviolabilidade do domicílio é garantia absoluta.",
+      "por determinação de autoridade policial, a qualquer hora, quando houver investigação criminal em curso sobre o morador."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. É o art. 5º, XI, da CF. Flagrante delito, desastre e prestação de socorro autorizam a entrada a qualquer hora; a ordem judicial, só durante o dia. Não há previsão de entrada por ordem de autoridade policial ou administrativa sem mandado judicial, e a inviolabilidade não é absoluta.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-02"
+  },
+  {
+    "id": "1.1.3-03",
+    "topicoId": "1.1.3",
+    "enunciado": "Uma associação de usuários do SUS planeja manifestação pacífica, sem armas, em praça pública. Segundo a Constituição Federal, essa reunião",
+    "alternativas": [
+      "depende de autorização prévia do prefeito, que pode negá-la por simples conveniência administrativa.",
+      "independe de autorização, exigidos o prévio aviso à autoridade e o respeito a reunião anteriormente convocada.",
+      "depende de autorização judicial, por envolver a ocupação de espaço público por tempo prolongado.",
+      "é vedada em praças próximas a unidades de saúde, para preservar o atendimento aos pacientes.",
+      "é livre, dispensado qualquer aviso, ainda que outra reunião já esteja convocada para o mesmo local."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 5º, XVI, assegura a reunião pacífica, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustre outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-03"
+  },
+  {
+    "id": "1.1.3-04",
+    "topicoId": "1.1.3",
+    "enunciado": "Segundo a Constituição Federal, o direito de receber dos órgãos públicos informações de interesse particular, coletivo ou geral",
+    "alternativas": [
+      "depende da demonstração de interesse jurídico do requerente, comprovado em ação judicial.",
+      "só pode ser exercido por meio de habeas data impetrado perante o Poder Judiciário.",
+      "é absoluto, vedado ao poder público manter em sigilo qualquer informação de interesse coletivo.",
+      "ressalva as informações cujo sigilo seja imprescindível à segurança da sociedade e do Estado.",
+      "restringe-se às informações de interesse particular, excluídas as de interesse coletivo ou geral."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 5º, XXXIII, assegura a todos o direito de receber dos órgãos públicos informações de seu interesse particular, coletivo ou geral, prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado. A Lei nº 12.527/2011 regulamenta o dispositivo.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-04"
+  },
+  {
+    "id": "1.1.3-05",
+    "topicoId": "1.1.3",
+    "enunciado": "Um candidato aprovado dentro das vagas teve negada sua nomeação por ato ilegal de autoridade pública, e dispõe de prova documental pré-constituída do seu direito. Não se trata de liberdade de locomoção nem de informações pessoais. O remédio constitucional adequado é o",
+    "alternativas": [
+      "habeas data.",
+      "ação popular.",
+      "mandado de injunção.",
+      "habeas corpus.",
+      "mandado de segurança."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O mandado de segurança protege direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público (art. 5º, LXIX). Direito líquido e certo é o comprovado de plano, por documentos.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-05"
+  },
+  {
+    "id": "1.1.3-06",
+    "topicoId": "1.1.3",
+    "enunciado": "Um servidor não consegue exercer um direito assegurado na Constituição porque, passados muitos anos, ainda não foi editada a norma regulamentadora necessária. O remédio constitucional cabível é o",
+    "alternativas": [
+      "mandado de injunção.",
+      "habeas data.",
+      "habeas corpus.",
+      "ação popular.",
+      "mandado de segurança."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania (art. 5º, LXXI). O mandado de segurança pressupõe ato ilegal, e não omissão normativa.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-06"
+  },
+  {
+    "id": "1.1.3-07",
+    "topicoId": "1.1.3",
+    "enunciado": "Um cidadão constatou que o município firmou contrato lesivo ao patrimônio público e à moralidade administrativa e pretende anulá-lo. Segundo a Constituição Federal, ele poderá",
+    "alternativas": [
+      "propor ação popular, arcando com custas e honorários se perder, independentemente de má-fé.",
+      "propor ação civil pública, que pode ser ajuizada por qualquer pessoa física, sem advogado.",
+      "apenas representar ao Ministério Público, pois o cidadão não tem legitimidade para agir em juízo.",
+      "impetrar mandado de injunção, por se tratar de omissão do poder público municipal.",
+      "propor ação popular, isento de custas e do ônus da sucumbência, salvo comprovada má-fé."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 5º, LXXIII, legitima qualquer cidadão a propor ação popular para anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-07"
+  },
+  {
+    "id": "1.1.3-08",
+    "topicoId": "1.1.3",
+    "enunciado": "Segundo a Constituição Federal, os tratados e as convenções internacionais sobre direitos humanos serão equivalentes às emendas constitucionais quando aprovados",
+    "alternativas": [
+      "em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros.",
+      "em cada Casa do Congresso Nacional, em turno único, por dois terços dos votos dos membros.",
+      "pela Câmara dos Deputados, em dois turnos, por maioria absoluta, dispensada a votação no Senado.",
+      "em sessão conjunta do Congresso Nacional, em turno único, por maioria absoluta dos votos.",
+      "pelo Senado Federal, em turno único, pela maioria simples dos votos dos senadores presentes."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. É o § 3º do art. 5º da CF: tratados e convenções sobre direitos humanos aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, equivalem às emendas constitucionais. É o mesmo quórum exigido para aprovar emendas (art. 60, § 2º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-08"
+  },
+  {
+    "id": "1.1.3-09",
+    "topicoId": "1.1.3",
+    "enunciado": "Segundo a Constituição Federal, as normas definidoras dos direitos e garantias fundamentais",
+    "alternativas": [
+      "só produzem efeitos após cinco anos.",
+      "têm aplicação imediata.",
+      "dependem sempre de lei complementar.",
+      "dependem de referendo popular para valer.",
+      "aplicam-se apenas aos brasileiros natos."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O § 1º do art. 5º da CF dispõe que as normas definidoras dos direitos e garantias fundamentais têm aplicação imediata. Os direitos do art. 5º se estendem a brasileiros e estrangeiros residentes no País (caput), e a jurisprudência os aplica também aos estrangeiros em trânsito.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-09"
+  },
+  {
+    "id": "1.1.3-10",
+    "topicoId": "1.1.3",
+    "enunciado": "Constituem direitos sociais expressamente previstos no art. 6º da Constituição Federal:",
+    "alternativas": [
+      "a educação, a herança, a segurança e o trabalho.",
+      "o trabalho, o voto, a alimentação e a assistência aos desamparados.",
+      "a saúde, a propriedade, o lazer e a moradia.",
+      "a saúde, a alimentação, o transporte e o lazer.",
+      "a moradia, a nacionalidade, a previdência social e o lazer."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 6º lista educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados. Propriedade e herança são direitos individuais (art. 5º), a nacionalidade tem capítulo próprio, e o voto é direito político.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-10"
+  },
+  {
+    "id": "1.1.3-11",
+    "topicoId": "1.1.3",
+    "enunciado": "Segundo a Constituição Federal, o sigilo das comunicações telefônicas pode ser afastado",
+    "alternativas": [
+      "por ordem judicial, para instruir qualquer processo civil, trabalhista ou administrativo em curso.",
+      "por ordem judicial, na forma da lei, para fins de investigação criminal ou instrução processual penal.",
+      "por determinação do Ministério Público, em processos civis e administrativos de qualquer natureza.",
+      "por requisição da autoridade policial, para fins de investigação de qualquer infração administrativa.",
+      "por decisão de comissão parlamentar de inquérito, para fins de investigação criminal ou civil."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 5º, XII, admite a quebra do sigilo das comunicações telefônicas por ordem judicial, nas hipóteses e na forma que a lei estabelecer, para fins de investigação criminal ou instrução processual penal. A interceptação é reservada à jurisdição e à esfera penal.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-11"
+  },
+  {
+    "id": "1.1.3-12",
+    "topicoId": "1.1.3",
+    "enunciado": "Segundo a Constituição Federal, ninguém será considerado culpado",
+    "alternativas": [
+      "após a confirmação da condenação em segunda instância.",
+      "até o recebimento da denúncia pelo juiz criminal competente.",
+      "até a conclusão do inquérito policial, salvo prisão preventiva.",
+      "depois da prisão em flagrante, se houver confissão.",
+      "até o trânsito em julgado de sentença penal condenatória."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. É o princípio da presunção de inocência (ou de não culpabilidade), do art. 5º, LVII: ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória. A prisão cautelar continua possível, mas não equivale a culpa formada.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-12"
+  },
+  {
+    "id": "1.1.3-13",
+    "topicoId": "1.1.3",
+    "enunciado": "Uma criança nasceu em São Paulo, filha de pais argentinos que estavam no Brasil a turismo, sem qualquer serviço a seu país. Segundo a Constituição Federal, essa criança é",
+    "alternativas": [
+      "brasileira naturalizada, desde que resida no País até a maioridade.",
+      "brasileira nata apenas se registrada em repartição consular.",
+      "estrangeira, por ser filha de pais estrangeiros.",
+      "brasileira nata.",
+      "apátrida até optar por uma das nacionalidades aos 18 anos."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. São brasileiros natos os nascidos no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país (art. 12, I, 'a'). Como os pais estavam a turismo, prevalece o critério do território (ius soli).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-13"
+  },
+  {
+    "id": "1.1.3-14",
+    "topicoId": "1.1.3",
+    "enunciado": "Uma jovem de 17 anos, alfabetizada, pretende votar nas próximas eleições. Segundo a Constituição Federal, para ela, o alistamento eleitoral e o voto são",
+    "alternativas": [
+      "facultativos.",
+      "obrigatórios.",
+      "obrigatórios, se trabalhar.",
+      "vedados até os 18 anos.",
+      "permitidos só com autorização dos pais."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O § 1º do art. 14 torna o alistamento e o voto obrigatórios para os maiores de 18 anos e facultativos para os analfabetos, os maiores de 70 anos e os maiores de 16 e menores de 18 anos. Aos 17 anos, a jovem pode votar se quiser.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.2-14"
+  },
+  {
+    "id": "1.1.3-15",
+    "topicoId": "1.1.3",
+    "enunciado": "Os direitos fundamentais previstos na Constituição Federal são absolutos, não admitindo qualquer restrição, ainda que para compatibilizá-los com outros direitos fundamentais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Os direitos fundamentais são relativos: podem sofrer restrições previstas na própria Constituição ou em lei e, em caso de colisão, são harmonizados por ponderação e pelo princípio da proporcionalidade (por exemplo, liberdade de expressão e direito à honra).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.4.1-04"
+  },
+  {
+    "id": "1.1.3-16",
+    "topicoId": "1.1.3",
+    "enunciado": "De acordo com a Constituição Federal, aos litigantes em processo judicial ou administrativo e aos acusados em geral são assegurados o contraditório e a ampla defesa, com os meios e recursos a ela inerentes.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 5º, LV, da CF. A garantia vale expressamente também para o processo administrativo, o que é central na atuação de controle e correição: conclusões que afetam direitos exigem oportunidade de manifestação do interessado.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.4.1-05"
+  },
+  {
+    "id": "1.1.3-17",
+    "topicoId": "1.1.3",
+    "enunciado": "Conforme a Constituição Federal, aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e a ampla defesa, com os meios e recursos a ela inerentes. São inadmissíveis, no processo, as provas obtidas por meios ilícitos, e ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 5º, LV, LVI e LVII, da CF. O contraditório e a ampla defesa alcançam expressamente o processo administrativo, o que fundamenta as garantias no processo disciplinar e no processo administrativo de responsabilização.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.4.1-07"
+  },
+  {
+    "id": "1.1.3-18",
+    "topicoId": "1.1.3",
+    "enunciado": "Nos termos da Constituição Federal, o alistamento eleitoral e o voto são obrigatórios para os maiores de dezoito anos e facultativos para os analfabetos, para os maiores de sessenta e cinco anos e para os maiores de dezesseis e menores de dezoito anos. Os inalistáveis e os analfabetos são inelegíveis.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Pelo art. 14, § 1º, II, b, da CF, o voto é facultativo para os maiores de setenta anos, e não de sessenta e cinco. O restante está correto, inclusive a inelegibilidade dos inalistáveis e dos analfabetos (art. 14, § 4º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.4.1-08"
+  },
+  {
+    "id": "1.1.3-19",
+    "topicoId": "1.1.3",
+    "enunciado": "A Constituição Federal de 1988 adotou exclusivamente a democracia representativa, não prevendo instrumentos de participação direta dos cidadãos no exercício do poder.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 1º, parágrafo único, dispõe que o poder é exercido por meio de representantes eleitos ou diretamente. O art. 14 prevê plebiscito, referendo e iniciativa popular, o que caracteriza uma democracia semidireta (ou participativa).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.2.1-02"
+  },
+  {
+    "id": "1.1.3-20",
+    "topicoId": "1.1.3",
+    "enunciado": "Segundo a Constituição Federal, o mandado de segurança coletivo pode ser impetrado por",
+    "alternativas": [
+      "qualquer cidadão no gozo dos direitos políticos.",
+      "partido político com representação em câmara municipal.",
+      "associação constituída há seis meses, em defesa de seus associados.",
+      "organização sindical, em defesa dos interesses de seus membros.",
+      "grupo de dez eleitores, em defesa do patrimônio público."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. É o art. 5º, LXX, da CF: podem impetrá-lo partido político com representação no Congresso Nacional e organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano. O cidadão é legitimado para a ação popular (art. 5º, LXXIII).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.4-01",
+    "topicoId": "1.1.4",
+    "enunciado": "De acordo com a Constituição Federal, cuidar da saúde e da assistência pública é competência",
+    "alternativas": [
+      "exclusiva dos municípios, cabendo à União apenas o financiamento das ações.",
+      "exclusiva dos estados, cabendo aos municípios apenas a execução das ações.",
+      "comum da União, dos estados, do Distrito Federal e dos municípios.",
+      "concorrente da União e dos estados, excluídos o Distrito Federal e os municípios.",
+      "privativa da União, que pode delegá-la aos estados por meio de lei complementar."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Cuidar da saúde e da assistência pública é competência administrativa comum dos quatro entes (art. 23, II). Não confunda com a competência para legislar sobre proteção e defesa da saúde, que é concorrente da União, dos estados e do DF (art. 24, XII), cabendo aos municípios suplementar a legislação no que couber (art. 30, II).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.3-01"
+  },
+  {
+    "id": "1.1.4-02",
+    "topicoId": "1.1.4",
+    "enunciado": "Compete privativamente à União legislar sobre",
+    "alternativas": [
+      "orçamento.",
+      "direito tributário e financeiro.",
+      "proteção e defesa da saúde.",
+      "educação, cultura e ensino.",
+      "direito do trabalho."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O direito do trabalho está entre as matérias de competência legislativa privativa da União (art. 22, I, da CF), ao lado do direito civil, comercial, penal, processual e eleitoral, entre outros. As demais são de competência concorrente da União, dos estados e do DF (art. 24): direito tributário e financeiro (I), orçamento (II), educação, cultura e ensino (IX) e proteção e defesa da saúde (XII).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.3-02"
+  },
+  {
+    "id": "1.1.4-03",
+    "topicoId": "1.1.4",
+    "enunciado": "Segundo a Constituição Federal, a organização político-administrativa da República Federativa do Brasil compreende",
+    "alternativas": [
+      "a União, os estados, o Distrito Federal e os municípios, todos autônomos.",
+      "a União, os estados e os Territórios Federais, cabendo aos municípios autonomia limitada.",
+      "a União, soberana, e os demais entes, subordinados hierarquicamente a ela.",
+      "a União, os estados, o DF, os municípios e os Territórios, todos com autonomia política.",
+      "a União e os estados, sendo os municípios meras divisões administrativas dos estados."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 18 da CF inclui na organização político-administrativa a União, os estados, o DF e os municípios, todos autônomos. Os Territórios Federais integram a União e não são entes autônomos (art. 18, § 2º). A soberania é da República, não da União.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.3-03"
+  },
+  {
+    "id": "1.1.4-04",
+    "topicoId": "1.1.4",
+    "enunciado": "Um distrito pretende emancipar-se e tornar-se município. Segundo a Constituição Federal, a criação de municípios",
+    "alternativas": [
+      "far-se-á por decreto do governador, após parecer favorável da Assembleia Legislativa e do Tribunal de Contas.",
+      "far-se-á por lei estadual, após plebiscito e Estudos de Viabilidade Municipal, no período da lei complementar.",
+      "far-se-á por lei federal, após aprovação da maioria absoluta dos moradores do distrito em plebiscito.",
+      "depende apenas de lei municipal do município de origem, dispensada a consulta à população envolvida.",
+      "depende apenas de plebiscito entre os moradores do distrito, dispensados os estudos de viabilidade."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O § 4º do art. 18 exige lei estadual, dentro do período determinado por lei complementar federal, consulta prévia, mediante plebiscito, às populações dos municípios envolvidos, e divulgação dos Estudos de Viabilidade Municipal. O plebiscito alcança todos os municípios envolvidos, e não só o distrito.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.3-04"
+  },
+  {
+    "id": "1.1.4-05",
+    "topicoId": "1.1.4",
+    "enunciado": "Um município recusou-se a aceitar certidão de nascimento emitida por cartório de outro estado, exigindo nova certidão local. À luz da Constituição Federal, essa recusa",
+    "alternativas": [
+      "é válida, se o município cobrar taxa reduzida pela emissão da nova certidão.",
+      "é válida, desde que prevista na lei orgânica do município que a exige.",
+      "é vedada apenas para documentos federais, sendo livre quanto aos estaduais.",
+      "é válida, pois cada ente só reconhece os documentos emitidos em seu território.",
+      "é vedada, pois os entes não podem recusar fé aos documentos públicos."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 19, II, da CF veda à União, aos estados, ao DF e aos municípios recusar fé aos documentos públicos. O mesmo artigo proíbe criar distinções entre brasileiros ou preferências entre si (III) e estabelecer cultos religiosos ou subvencioná-los (I).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.3-05"
+  },
+  {
+    "id": "1.1.4-06",
+    "topicoId": "1.1.4",
+    "enunciado": "Na falta de lei federal sobre normas gerais de proteção e defesa da saúde, um estado editou lei exercendo competência legislativa plena. Anos depois, sobreveio lei federal de normas gerais contrária a parte da lei estadual. Segundo a Constituição Federal,",
+    "alternativas": [
+      "a lei estadual prevalece, por ter sido editada antes da lei federal sobre o tema.",
+      "a lei estadual é nula desde a origem, pois o estado não podia legislar sobre saúde.",
+      "as duas leis permanecem válidas e eficazes, cabendo ao juiz escolher qual aplicar.",
+      "a lei federal suspende a eficácia da lei estadual no que lhe for contrário.",
+      "a lei federal revoga integralmente a lei estadual, inclusive nos pontos compatíveis."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Na competência concorrente (art. 24), a União edita normas gerais e os estados suplementam (§§ 1º e 2º); inexistindo lei federal, os estados exercem competência plena (§ 3º); e a superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual no que lhe for contrário (§ 4º). Suspensão não é revogação.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.3-06"
+  },
+  {
+    "id": "1.1.4-07",
+    "topicoId": "1.1.4",
+    "enunciado": "Segundo a Constituição Federal, compete aos municípios, em matéria de saúde,",
+    "alternativas": [
+      "prestar sozinhos todos os serviços de saúde, vedada a cooperação financeira da União e do estado.",
+      "editar normas gerais sobre vigilância sanitária de portos, aeroportos e fronteiras em seu território.",
+      "prestar, com a cooperação técnica e financeira da União e do estado, serviços de atendimento à saúde da população.",
+      "fixar o piso salarial nacional dos profissionais de enfermagem que atuam em seu território.",
+      "legislar privativamente sobre normas gerais de proteção e defesa da saúde, vinculando a União e o estado."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O art. 30, VII, atribui aos municípios prestar, com a cooperação técnica e financeira da União e do estado, serviços de atendimento à saúde da população. Eles podem suplementar a legislação federal e a estadual no que couber (II), mas normas gerais de saúde são da União (art. 24, § 1º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.3-07"
+  },
+  {
+    "id": "1.1.4-08",
+    "topicoId": "1.1.4",
+    "enunciado": "Segundo a Constituição Federal, a União poderá intervir em um estado para assegurar a observância de princípios constitucionais sensíveis, entre os quais a",
+    "alternativas": [
+      "transferência de todos os hospitais estaduais para a gestão do Ministério da Saúde.",
+      "aplicação de recursos estaduais exclusivamente em hospitais de alta complexidade.",
+      "aplicação do mínimo exigido da receita de impostos estaduais na saúde.",
+      "contratação obrigatória de serviços privados de saúde pelo estado, sem licitação.",
+      "adoção, pelo estado, do mesmo plano de carreira dos servidores federais da área da saúde."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O art. 34, VII, 'e', autoriza a intervenção federal para assegurar a aplicação do mínimo exigido da receita resultante de impostos estaduais, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde. O mínimo da saúde é um princípio constitucional sensível.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.3-08"
+  },
+  {
+    "id": "1.1.4-09",
+    "topicoId": "1.1.4",
+    "enunciado": "Segundo a Constituição Federal, o Distrito Federal",
+    "alternativas": [
+      "acumula apenas as competências legislativas municipais, cabendo à União as estaduais.",
+      "é Território Federal administrado pela União, sem autonomia política nem governador eleito.",
+      "rege-se por constituição estadual promulgada pela Câmara Legislativa em turno único.",
+      "não pode ser dividido em municípios e acumula as competências legislativas de estados e municípios.",
+      "divide-se em municípios autônomos, cada qual com sua própria câmara de vereadores eleita."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 32 da CF veda a divisão do DF em municípios e determina que se reja por lei orgânica, votada em dois turnos e aprovada por dois terços da Câmara Legislativa. O § 1º atribui ao DF as competências legislativas reservadas aos estados e aos municípios.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.3-09"
+  },
+  {
+    "id": "1.1.4-10",
+    "topicoId": "1.1.4",
+    "enunciado": "Quanto às matérias de competência legislativa privativa da União, a Constituição Federal estabelece que",
+    "alternativas": [
+      "os municípios podem legislar sobre elas, desde que haja interesse local comprovado.",
+      "lei ordinária estadual pode autorizar o próprio estado a legislar sobre essas matérias.",
+      "a competência é indelegável, vedada qualquer autorização aos estados, em qualquer hipótese.",
+      "os estados podem legislar livremente sobre elas, sempre que a União permanecer omissa.",
+      "lei complementar poderá autorizar os estados a legislar sobre questões específicas dessas matérias."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O parágrafo único do art. 22 da CF permite que lei complementar autorize os estados a legislar sobre questões específicas das matérias de competência privativa da União. Sem essa autorização, a omissão da União não abre espaço para os estados, diferentemente do que ocorre na competência concorrente (art. 24, § 3º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.3-10"
+  },
+  {
+    "id": "1.1.4-11",
+    "topicoId": "1.1.4",
+    "enunciado": "Segundo a Constituição Federal, incluem-se entre os bens da União",
+    "alternativas": [
+      "os recursos minerais, inclusive os do subsolo.",
+      "as terras devolutas não compreendidas entre as da União.",
+      "as áreas das ilhas oceânicas que estiverem sob domínio do estado.",
+      "as ilhas fluviais e lacustres não pertencentes à União.",
+      "as águas superficiais ou subterrâneas, fluentes e em depósito."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Os recursos minerais, inclusive os do subsolo, são bens da União (art. 20, IX). As demais alternativas descrevem bens dos estados (art. 26): terras devolutas não compreendidas entre as da União, ilhas fluviais e lacustres não pertencentes à União, águas superficiais ou subterrâneas (ressalvadas as decorrentes de obras da União) e áreas de ilhas oceânicas em seu domínio.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.3-11"
+  },
+  {
+    "id": "1.1.4-12",
+    "topicoId": "1.1.4",
+    "enunciado": "Conforme a Constituição Federal, os Territórios Federais",
+    "alternativas": [
+      "foram extintos pela Constituição de 1988, que proibiu a criação de novos territórios federais.",
+      "integram a União, e sua criação ou transformação em estado será regulada em lei complementar.",
+      "integram a União, e sua criação depende apenas de decreto do Presidente da República.",
+      "integram os estados de cuja área foram desmembrados, e sua criação depende de lei estadual.",
+      "são entes federativos autônomos, com governador eleito e assembleia legislativa própria."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O § 2º do art. 18 da CF dispõe que os Territórios Federais integram a União e que sua criação, transformação em estado ou reintegração ao estado de origem serão reguladas em lei complementar. Hoje não há Territórios, mas a Constituição admite sua criação.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.3-12"
+  },
+  {
+    "id": "1.1.4-13",
+    "topicoId": "1.1.4",
+    "enunciado": "Nos termos da Constituição Federal, a organização político-administrativa da República Federativa do Brasil compreende a União, os estados, o Distrito Federal e os municípios, todos autônomos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o texto do art. 18, caput, da CF. Os municípios integram a federação como entes autônomos, o que é uma particularidade do federalismo brasileiro. Autonomia (auto-organização, autogoverno, autoadministração) não se confunde com soberania, que é da República.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.3.1-01"
+  },
+  {
+    "id": "1.1.4-14",
+    "topicoId": "1.1.4",
+    "enunciado": "No federalismo brasileiro, a autonomia dos entes federativos impede a existência de competências administrativas comuns, de modo que cada política pública, como saúde ou educação, é atribuída exclusivamente a um único nível de governo.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 23 da CF lista competências comuns da União, dos estados, do DF e dos municípios, como cuidar da saúde e proporcionar meios de acesso à educação. Daí o federalismo cooperativo, com sistemas nacionais (como o SUS) e coordenação entre os entes.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.3.1-02"
+  },
+  {
+    "id": "1.1.4-15",
+    "topicoId": "1.1.4",
+    "textoBase": "A União editou lei com normas gerais sobre proteção ambiental. Anos antes, na ausência de lei federal, um estado havia editado lei própria sobre o tema, com regras que agora contrariam parte da norma federal.",
+    "enunciado": "A proteção do meio ambiente é matéria de competência legislativa concorrente da União, dos estados e do Distrito Federal, na qual a União estabelece normas gerais e os estados exercem competência suplementar. Inexistindo lei federal, os estados exercem competência legislativa plena. A superveniência de lei federal sobre normas gerais revoga a lei estadual no que lhe for contrário.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 24 da CF prevê a competência concorrente, as normas gerais da União (§ 1º), a suplementar dos estados (§ 2º) e a plena na ausência de lei federal (§ 3º). Mas, pelo § 4º, a lei federal superveniente suspende a eficácia da lei estadual no que lhe for contrário; não a revoga.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.3.1-06"
+  },
+  {
+    "id": "1.1.5-01",
+    "topicoId": "1.1.5",
+    "enunciado": "Segundo a Constituição Federal, havendo compatibilidade de horários, é permitida a acumulação remunerada de",
+    "alternativas": [
+      "três cargos de professor, em instituições públicas diferentes.",
+      "dois cargos técnicos ou científicos, de qualquer área de atuação.",
+      "um cargo técnico ou científico com outro cargo de qualquer natureza.",
+      "dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.",
+      "dois cargos administrativos de nível superior, desde que em entes federativos diferentes."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 37, XVI, da CF permite, com compatibilidade de horários, acumular dois cargos de professor; um de professor com outro de qualquer natureza (redação da EC nº 138/2025; antes, só com cargo técnico ou científico); ou dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. Fora dessas hipóteses, a acumulação remunerada é vedada, inclusive entre entes diferentes.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-01"
+  },
+  {
+    "id": "1.1.5-02",
+    "topicoId": "1.1.5",
+    "enunciado": "Conforme a Constituição Federal, o prazo de validade do concurso público será de",
+    "alternativas": [
+      "até dois anos, prorrogável uma vez, por até um ano.",
+      "até dois anos, prorrogável uma vez, por igual período.",
+      "até um ano, prorrogável duas vezes, por igual período.",
+      "até quatro anos, improrrogável.",
+      "dois anos, prorrogável sucessivamente, a critério da administração."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. É o art. 37, III, da CF: até dois anos, prorrogável uma vez, por igual período. Assim, um concurso com validade de um ano só pode ser prorrogado por mais um ano. Durante o prazo improrrogável do edital, o aprovado tem prioridade sobre novos concursados para assumir o cargo (art. 37, IV).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-02"
+  },
+  {
+    "id": "1.1.5-03",
+    "topicoId": "1.1.5",
+    "enunciado": "Segundo a Constituição Federal, a contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público",
+    "alternativas": [
+      "ocorrerá nos casos estabelecidos em lei.",
+      "só é admitida para as atribuições de direção, chefia e assessoramento.",
+      "dispensa previsão legal, bastando ato do chefe do Poder Executivo.",
+      "assegura ao contratado estabilidade após três anos de efetivo exercício.",
+      "exige prévia aprovação em concurso público de provas e títulos."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 37, IX, da CF determina que a lei estabeleça os casos dessa contratação; na esfera federal, é a Lei nº 8.745/1993, base dos processos seletivos simplificados como o do Ministério da Saúde. Direção, chefia e assessoramento são atribuições de cargos em comissão e funções de confiança (art. 37, V), e a estabilidade é própria dos servidores efetivos nomeados por concurso (art. 41).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-03"
+  },
+  {
+    "id": "1.1.5-04",
+    "topicoId": "1.1.5",
+    "enunciado": "NÃO constitui princípio expresso no caput do art. 37 da Constituição Federal:",
+    "alternativas": [
+      "impessoalidade.",
+      "eficiência.",
+      "publicidade.",
+      "legalidade.",
+      "razoabilidade."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O caput do art. 37 enumera legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE). Razoabilidade e proporcionalidade são princípios implícitos na CF, embora expressos em leis como a Lei nº 9.784/1999 e a Lei nº 14.133/2021.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-04"
+  },
+  {
+    "id": "1.1.5-05",
+    "topicoId": "1.1.5",
+    "enunciado": "Segundo a Constituição Federal, os cargos, empregos e funções públicas",
+    "alternativas": [
+      "são acessíveis aos brasileiros que preencham os requisitos legais e aos estrangeiros, na forma da lei.",
+      "são acessíveis a brasileiros e estrangeiros, independentemente de requisitos previstos em lei.",
+      "são acessíveis apenas aos brasileiros natos, vedado o acesso a naturalizados e estrangeiros.",
+      "são acessíveis aos estrangeiros somente nos cargos em comissão de livre nomeação e exoneração.",
+      "são acessíveis aos estrangeiros apenas se residentes no País há mais de quinze anos ininterruptos."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 37, I, torna os cargos, empregos e funções públicas acessíveis aos brasileiros que preencham os requisitos legais e aos estrangeiros, na forma da lei. Alguns cargos, porém, são privativos de brasileiros natos (art. 12, § 3º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-05"
+  },
+  {
+    "id": "1.1.5-06",
+    "topicoId": "1.1.5",
+    "enunciado": "Segundo a Constituição Federal, a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvadas",
+    "alternativas": [
+      "as admissões em empregos públicos de empresas estatais, sempre dispensadas de concurso.",
+      "as nomeações para cargos efetivos de nível médio, preenchidos por análise de currículo.",
+      "as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração.",
+      "as nomeações de parentes da autoridade nomeante, quando houver urgência na contratação.",
+      "as nomeações para cargos técnicos, quando houver notória especialização do candidato."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O art. 37, II, exige concurso para cargo ou emprego público, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração. Empregos em empresas estatais também exigem concurso, e o nepotismo é vedado (Súmula Vinculante nº 13 do STF).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-06"
+  },
+  {
+    "id": "1.1.5-07",
+    "topicoId": "1.1.5",
+    "enunciado": "Um secretário municipal pretende designar, para uma função de confiança, pessoa sem qualquer vínculo com a administração. À luz da Constituição Federal, essa designação",
+    "alternativas": [
+      "é válida, se a pessoa tiver formação superior compatível com as atribuições da função de confiança.",
+      "é válida, desde que a função envolva atribuições técnicas, e não de direção, chefia ou assessoramento.",
+      "é vedada apenas nos municípios com menos de cinquenta mil habitantes, conforme a lei orgânica.",
+      "é vedada, pois as funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo.",
+      "é válida, pois as funções de confiança são de livre provimento, inclusive por pessoas sem vínculo."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 37, V, reserva as funções de confiança exclusivamente a servidores ocupantes de cargo efetivo; os cargos em comissão são preenchidos por servidores de carreira nos casos e percentuais mínimos da lei. Ambos se destinam apenas a atribuições de direção, chefia e assessoramento.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-07"
+  },
+  {
+    "id": "1.1.5-08",
+    "topicoId": "1.1.5",
+    "enunciado": "Segundo a Constituição Federal, quanto às pessoas com deficiência, a lei",
+    "alternativas": [
+      "dispensará essas pessoas do concurso público, com admissão direta em qualquer cargo público.",
+      "reservará percentual dos cargos e empregos públicos e definirá os critérios de sua admissão.",
+      "garantirá estabilidade imediata no cargo, dispensado o estágio probatório e a avaliação especial.",
+      "reservará todas as vagas de nível médio, vedada a participação delas nos concursos de nível superior.",
+      "assegurará apenas a gratuidade da inscrição, sem qualquer reserva de vagas nos concursos."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 37, VIII, determina que a lei reserve percentual dos cargos e empregos públicos para as pessoas com deficiência e defina os critérios de sua admissão. A reserva não dispensa o concurso nem o estágio probatório.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-08"
+  },
+  {
+    "id": "1.1.5-09",
+    "topicoId": "1.1.5",
+    "enunciado": "Segundo a Constituição Federal, a remuneração dos servidores públicos municipais, incluídas as vantagens pessoais, não poderá exceder o",
+    "alternativas": [
+      "subsídio dos vereadores do município.",
+      "subsídio do Governador do estado.",
+      "subsídio do Prefeito.",
+      "subsídio dos deputados estaduais.",
+      "dobro do salário mínimo nacional."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O art. 37, XI, fixa como teto geral o subsídio dos Ministros do STF e, nos municípios, o subsídio do Prefeito. Nos estados e no DF, há subtetos por Poder: Governador (Executivo), deputados estaduais e distritais (Legislativo) e desembargadores do Tribunal de Justiça (Judiciário).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-09"
+  },
+  {
+    "id": "1.1.5-10",
+    "topicoId": "1.1.5",
+    "enunciado": "Uma prefeitura lançou campanha de vacinação com cartazes que exibem a foto e o nome do prefeito ao lado do slogan da gestão. À luz da Constituição Federal, essa publicidade",
+    "alternativas": [
+      "é válida, pois a campanha tem caráter educativo e a exibição do prefeito reforça a confiança da população.",
+      "é vedada apenas em ano eleitoral, sendo livre a promoção pessoal nos demais anos do mandato.",
+      "é válida, desde que custeada com recursos próprios do município, e não com transferências da União.",
+      "é vedada, pois a publicidade oficial não pode conter nomes, símbolos ou imagens que caracterizem promoção pessoal.",
+      "é válida, se aprovada previamente pela Câmara Municipal e pelo Conselho Municipal de Saúde."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O § 1º do art. 37 exige que a publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos tenha caráter educativo, informativo ou de orientação social, vedados nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores. É aplicação direta da impessoalidade.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-10"
+  },
+  {
+    "id": "1.1.5-11",
+    "topicoId": "1.1.5",
+    "enunciado": "Uma ambulância do serviço municipal de urgência colidiu com um veículo particular, causando danos ao motorista. Segundo a Constituição Federal,",
+    "alternativas": [
+      "o condutor da ambulância responde pessoalmente perante a vítima, sem qualquer responsabilidade do município.",
+      "não há responsabilidade do município, pois a ambulância prestava serviço essencial de urgência.",
+      "o município só responde se a vítima comprovar a culpa do condutor da ambulância no acidente.",
+      "o município responde, mas sem direito de regresso contra o condutor, ainda que haja dolo.",
+      "o município responde pelos danos, assegurado o direito de regresso contra o condutor em caso de dolo ou culpa."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O § 6º do art. 37 consagra a responsabilidade objetiva: as pessoas jurídicas de direito público e as de direito privado prestadoras de serviço público respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa. A vítima não precisa provar culpa.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-11"
+  },
+  {
+    "id": "1.1.5-12",
+    "topicoId": "1.1.5",
+    "enunciado": "Segundo a Constituição Federal, os atos de improbidade administrativa importarão, na forma e na gradação previstas em lei, EXCETO:",
+    "alternativas": [
+      "a cassação dos direitos políticos.",
+      "a suspensão dos direitos políticos.",
+      "a perda da função pública.",
+      "a indisponibilidade dos bens.",
+      "o ressarcimento ao erário."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O § 4º do art. 37 prevê suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal. A cassação de direitos políticos é vedada pela CF (art. 15); admite-se apenas perda ou suspensão.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-12"
+  },
+  {
+    "id": "1.1.5-13",
+    "topicoId": "1.1.5",
+    "enunciado": "Um enfermeiro, servidor efetivo de autarquia municipal, foi eleito vereador e há compatibilidade de horários entre o mandato e o cargo. Segundo a Constituição Federal, ele",
+    "alternativas": [
+      "será afastado do cargo, recebendo apenas a remuneração do mandato.",
+      "perceberá as vantagens de seu cargo, sem prejuízo da remuneração do cargo eletivo.",
+      "deverá ser exonerado do cargo efetivo para tomar posse como vereador.",
+      "será afastado do cargo, podendo optar pela remuneração do cargo efetivo.",
+      "acumulará as duas funções, mas receberá só a maior das remunerações."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 38, III, prevê que o servidor investido no mandato de vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo sem prejuízo da remuneração do cargo eletivo; sem compatibilidade, aplica-se a regra do prefeito: afastamento com opção pela remuneração (II).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-13"
+  },
+  {
+    "id": "1.1.5-14",
+    "topicoId": "1.1.5",
+    "enunciado": "Segundo a Constituição Federal, o servidor público estável NÃO perderá o cargo em virtude de",
+    "alternativas": [
+      "avaliação periódica de desempenho, na forma de lei complementar, com ampla defesa.",
+      "excesso de despesa com pessoal, observados os requisitos do art. 169 da Constituição.",
+      "processo administrativo em que lhe seja assegurada ampla defesa.",
+      "decisão da chefia imediata, por conveniência administrativa, sem processo.",
+      "sentença judicial transitada em julgado."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O § 1º do art. 41 prevê a perda do cargo do estável por sentença judicial transitada em julgado, processo administrativo com ampla defesa e avaliação periódica de desempenho na forma de lei complementar, com ampla defesa. O art. 169, § 4º, admite ainda a perda para adequar a despesa com pessoal. Decisão discricionária da chefia não basta.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-14"
+  },
+  {
+    "id": "1.1.5-15",
+    "topicoId": "1.1.5",
+    "enunciado": "Uma lei extinguiu o cargo ocupado por um servidor estável. Segundo a Constituição Federal, esse servidor",
+    "alternativas": [
+      "será exonerado de ofício, com direito a indenização equivalente a um mês por ano de serviço.",
+      "será demitido, sem direito a qualquer remuneração após a extinção do cargo que ocupava.",
+      "ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até ser aproveitado.",
+      "será aposentado compulsoriamente, com proventos integrais, independentemente da idade.",
+      "ficará em disponibilidade, sem qualquer remuneração, até ser aproveitado em outro cargo."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O § 3º do art. 41 dispõe que, extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo. Demissão é penalidade e não se aplica a esse caso.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.4-15"
+  },
+  {
+    "id": "1.1.5-16",
+    "topicoId": "1.1.5",
+    "enunciado": "A Constituição Federal estabelece que a administração pública direta e indireta de qualquer dos Poderes da União, dos estados, do Distrito Federal e dos municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 37, caput, da CF (LIMPE). A eficiência foi incluída pela Emenda Constitucional nº 19/1998.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.4.1-03"
+  },
+  {
+    "id": "1.1.5-17",
+    "topicoId": "1.1.5",
+    "enunciado": "A nomeação de cônjuge, companheiro ou parente da autoridade nomeante, até o terceiro grau, para cargo em comissão ou função de confiança viola a Constituição Federal, conforme a Súmula Vinculante nº 13 do STF.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. A Súmula Vinculante nº 13 veda o nepotismo, inclusive o nepotismo cruzado (ajuste mediante designações recíprocas). O STF tem entendimento de que a vedação, em regra, não alcança cargos de natureza política, como o de ministro ou secretário, salvo fraude ou falta de qualificação.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.6.2-02"
+  },
+  {
+    "id": "1.1.5-18",
+    "topicoId": "1.1.5",
+    "textoBase": "O secretário de administração de um município nomeou o sobrinho para cargo em comissão de assessor. Em troca, o secretário de obras nomeou a cunhada do primeiro para função gratificada em sua pasta.",
+    "enunciado": "Conforme a Súmula Vinculante nº 13 do STF, a nomeação de parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor investido em cargo de direção, chefia ou assessoramento, para cargo em comissão ou de confiança ou função gratificada, viola a Constituição, compreendido o ajuste mediante designações recíprocas. O caso descreve nepotismo, inclusive na modalidade cruzada.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. A SV 13 alcança parentes até o terceiro grau (o sobrinho é colateral de 3º grau; a cunhada, afim de 2º grau) e o nepotismo cruzado (designações recíprocas). O STF tem afastado a súmula para cargos de natureza política, salvo fraude ou falta de qualificação, o que não é o caso de assessor.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.6.2-05"
+  },
+  {
+    "id": "1.1.5-19",
+    "topicoId": "1.1.5",
+    "enunciado": "A Emenda Constitucional nº 19/1998, associada à reforma gerencial do Estado, incluiu a eficiência entre os princípios expressos da administração pública no art. 37 da Constituição Federal.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. A EC nº 19/1998 decorreu do Plano Diretor da Reforma do Aparelho do Estado (1995) e trouxe, entre outras mudanças, o princípio da eficiência e a possibilidade de contrato de gestão para ampliar a autonomia de órgãos e entidades (art. 37, § 8º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.2.1-03"
+  },
+  {
+    "id": "1.1.6-01",
+    "topicoId": "1.1.6",
+    "enunciado": "O Presidente da República editou medida provisória que ainda não foi votada pelo Congresso Nacional. Segundo a Constituição Federal, a medida perderá a eficácia, desde a edição, se não for convertida em lei no prazo de",
+    "alternativas": [
+      "sessenta dias, prorrogável uma vez por igual período.",
+      "quarenta e cinco dias, prorrogável uma vez por igual período.",
+      "trinta dias, prorrogável uma vez por igual período.",
+      "noventa dias, vedada a prorrogação.",
+      "cento e vinte dias, prorrogável por mais sessenta."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. É o art. 62, § 3º, da CF, na redação da EC 32/2001. O prazo conta-se da publicação e fica suspenso no recesso do Congresso (§ 4º). Os 45 dias marcam outra coisa: o início do regime de urgência, que tranca a pauta (§ 6º). Os 30 dias eram o prazo da redação original.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-02",
+    "topicoId": "1.1.6",
+    "enunciado": "Deputados pretendem criar, na Câmara dos Deputados, comissão parlamentar de inquérito para investigar contratos de um ministério. Segundo a Constituição Federal, a criação da comissão depende de requerimento de",
+    "alternativas": [
+      "maioria absoluta dos membros da Casa, para investigação de tema geral e por prazo certo.",
+      "maioria simples dos membros da Casa, para apuração de fato determinado e sem prazo.",
+      "um quinto dos membros da Casa, para apuração de fato determinado e por prazo certo.",
+      "um terço dos membros da Casa, para investigação de tema geral e sem prazo.",
+      "um terço dos membros da Casa, para apuração de fato determinado e por prazo certo."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. É o art. 58, § 3º, da CF: um terço dos membros, fato determinado e prazo certo. A CPI tem poderes de investigação próprios das autoridades judiciais, mas não pune: suas conclusões são encaminhadas, se for o caso, ao Ministério Público.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-03",
+    "topicoId": "1.1.6",
+    "enunciado": "O Presidente da República foi acusado da prática de crime de responsabilidade. Segundo a Constituição Federal, admitida a acusação por dois terços da Câmara dos Deputados, o julgamento caberá ao",
+    "alternativas": [
+      "Supremo Tribunal Federal.",
+      "Superior Tribunal de Justiça.",
+      "Senado Federal.",
+      "Congresso Nacional, em sessão conjunta.",
+      "Tribunal Superior Eleitoral."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. É o art. 86 da CF: depois da admissão por dois terços da Câmara, o Senado julga os crimes de responsabilidade e o STF, as infrações penais comuns. No Senado, o Presidente só fica suspenso das funções após a instauração do processo (§ 1º, II).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-04",
+    "topicoId": "1.1.6",
+    "enunciado": "Segundo a Constituição Federal, não será objeto de deliberação a proposta de emenda tendente a abolir",
+    "alternativas": [
+      "a forma republicana de governo.",
+      "a forma federativa de Estado.",
+      "o sistema presidencialista de governo.",
+      "a obrigatoriedade do voto.",
+      "a iniciativa popular das leis."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. As cláusulas pétreas do art. 60, § 4º, são a forma federativa de Estado, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais. A república e a obrigatoriedade do voto não aparecem nessa lista expressa, o que é uma confusão comum.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.7-01",
+    "topicoId": "1.1.7",
+    "enunciado": "São princípios institucionais do Ministério Público, segundo a Constituição Federal,",
+    "alternativas": [
+      "a unidade, a hierarquia e a independência funcional.",
+      "a unidade, a indivisibilidade e a vitaliciedade.",
+      "a indivisibilidade, a inamovibilidade e a autonomia financeira.",
+      "a unidade, a indivisibilidade e a independência funcional.",
+      "a vitaliciedade, a inamovibilidade e a irredutibilidade de subsídio."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. É o art. 127, § 1º, da CF. Vitaliciedade, inamovibilidade e irredutibilidade de subsídio são garantias dos membros (art. 128, § 5º, I), e não princípios institucionais. A Defensoria Pública tem os mesmos três princípios (art. 134, § 4º).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8-01",
+    "topicoId": "1.1.8",
+    "enunciado": "Segundo a Constituição Federal, NÃO pode propor ação direta de inconstitucionalidade perante o Supremo Tribunal Federal",
+    "alternativas": [
+      "o Governador do Distrito Federal.",
+      "a Mesa de Assembleia Legislativa.",
+      "o Procurador-Geral da República.",
+      "o Conselho Federal da Ordem dos Advogados do Brasil.",
+      "o Prefeito de capital de estado."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O rol do art. 103 da CF não inclui prefeitos, nem de capitais. As demais alternativas estão nos incisos IV a VII. Também são legitimados o Presidente da República, as Mesas do Senado e da Câmara, partido político com representação no Congresso e confederação sindical ou entidade de classe de âmbito nacional.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.8-02",
+    "topicoId": "1.1.8",
+    "enunciado": "Um legitimado pretende questionar no Supremo Tribunal Federal, em controle concentrado, lei municipal editada em 2024 que contraria preceito fundamental da Constituição Federal. A ação cabível é a",
+    "alternativas": [
+      "arguição de descumprimento de preceito fundamental.",
+      "ação direta de inconstitucionalidade.",
+      "ação declaratória de constitucionalidade.",
+      "ação direta de inconstitucionalidade interventiva.",
+      "ação direta de inconstitucionalidade por omissão."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A ADI alcança lei ou ato normativo federal ou estadual, e a ADC, o federal (CF, art. 102, I, a). A lei municipal pode ser discutida no STF por ADPF, conforme a Lei nº 9.882/1999, que inclui os atos municipais e os anteriores à Constituição (art. 1º, parágrafo único, I).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.9-01",
+    "topicoId": "1.1.9",
+    "enunciado": "Nos termos da Constituição Federal, o controle externo da União é exercido pelo Congresso Nacional com o auxílio do Tribunal de Contas da União, e cada Poder deve manter sistema de controle interno.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. Arts. 70 e 71 da CF (controle externo pelo Congresso, com auxílio do TCU) e art. 74 (os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno). A CGU é o órgão central do sistema de controle interno do Executivo federal.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.5.1-03"
+  },
+  {
+    "id": "1.1.9-02",
+    "topicoId": "1.1.9",
+    "enunciado": "Segundo a Constituição Federal, os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a finalidade de avaliar o cumprimento das metas previstas no plano plurianual e a execução dos programas de governo e dos orçamentos, comprovar a legalidade e avaliar os resultados da gestão, exercer o controle das operações de crédito, avais e garantias e julgar as contas dos administradores e demais responsáveis por dinheiros públicos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. As finalidades do art. 74, I a III, da CF estão corretas. A quarta finalidade é apoiar o controle externo no exercício de sua missão institucional (inciso IV). Julgar as contas dos administradores é competência do TCU (art. 71, II).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.5.1-06"
+  },
+  {
+    "id": "1.1.9-03",
+    "topicoId": "1.1.9",
+    "enunciado": "Nos termos da Constituição Federal, os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno, que tem entre suas finalidades apoiar o controle externo no exercício de sua missão institucional.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 74, caput e inciso IV, da CF. Controle interno e controle externo são complementares.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.1-01"
+  },
+  {
+    "id": "1.1.9-04",
+    "topicoId": "1.1.9",
+    "enunciado": "Conforme a Constituição Federal, a fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder. Os responsáveis pelo controle interno, ao tomarem conhecimento de irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas da União, sob pena de responsabilidade subsidiária.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O caput do art. 70 da CF está correto. O erro está no art. 74, § 1º: a omissão em dar ciência ao TCU gera responsabilidade solidária, e não subsidiária. Na solidariedade, o responsável pelo controle interno pode responder pelo débito juntamente com o gestor, sem benefício de ordem.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.1-04"
+  },
+  {
+    "id": "1.1.9-05",
+    "topicoId": "1.1.9",
+    "enunciado": "Entre as finalidades do sistema de controle interno previstas na Constituição Federal estão avaliar o cumprimento das metas do plano plurianual, a execução dos programas de governo e dos orçamentos, bem como avaliar os resultados quanto à eficácia e à eficiência da gestão orçamentária, financeira e patrimonial.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 74, I e II, da CF. Note que o texto constitucional já fala em avaliar resultados, e não apenas em conferir a legalidade.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.2-01"
+  },
+  {
+    "id": "1.1.9-06",
+    "topicoId": "1.1.9",
+    "enunciado": "Compete ao Tribunal de Contas da União julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 71, II, da CF. Atenção: as contas anuais do Presidente da República não são julgadas pelo TCU, que emite parecer prévio; o julgamento é do Congresso Nacional (art. 71, I, e art. 49, IX).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.3-01"
+  },
+  {
+    "id": "1.1.9-07",
+    "topicoId": "1.1.9",
+    "enunciado": "Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas da União, sob pena de responsabilidade solidária.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 74, § 1º, da CF. É um ponto de ligação obrigatória entre controle interno e externo.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.3-03"
+  },
+  {
+    "id": "1.1.10-01",
+    "topicoId": "1.1.10",
+    "enunciado": "O plano plurianual tem vigência de quatro anos, iniciando-se no segundo ano do mandato presidencial e encerrando-se no primeiro ano do mandato subsequente.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. A defasagem garante continuidade: o novo governo executa, no primeiro ano, o último ano do PPA anterior enquanto elabora o seu. O prazo de vigência decorre do art. 35, § 2º, I, do ADCT.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.4.1-01"
+  },
+  {
+    "id": "1.1.10-02",
+    "topicoId": "1.1.10",
+    "enunciado": "A lei orçamentária anual estabelece as metas e prioridades da administração pública federal e orienta a elaboração da lei de diretrizes orçamentárias.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Os papéis estão invertidos. É a LDO que compreende as metas e prioridades e orienta a elaboração da LOA (art. 165, § 2º, da CF). A sequência lógica é PPA (planejamento de médio prazo), LDO (ponte com prioridades anuais) e LOA (orçamento do exercício).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.4.1-02"
+  },
+  {
+    "id": "1.1.10-03",
+    "topicoId": "1.1.10",
+    "enunciado": "A lei orçamentária anual compreende o orçamento fiscal, o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto e o orçamento da seguridade social.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 165, § 5º, da CF. As estatais dependentes do Tesouro entram no orçamento fiscal e da seguridade; o orçamento de investimento abrange apenas os investimentos das demais empresas controladas.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.4.1-03"
+  },
+  {
+    "id": "1.1.10-04",
+    "topicoId": "1.1.10",
+    "enunciado": "Conforme a Constituição Federal, a lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração pública federal, estabelecerá as diretrizes de política fiscal e respectivas metas, orientará a elaboração da lei orçamentária anual e disporá sobre as alterações na legislação tributária. A lei orçamentária anual, por sua vez, não poderá conter autorização para abertura de créditos suplementares, sob pena de violação ao princípio da exclusividade.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O conteúdo da LDO corresponde ao art. 165, § 2º, da CF. O erro está na exceção ao princípio da exclusividade: o art. 165, § 8º, permite que a LOA autorize a abertura de créditos suplementares e a contratação de operações de crédito, ainda que por antecipação de receita.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.4.1-06"
+  },
+  {
+    "id": "1.1.10-05",
+    "topicoId": "1.1.10",
+    "enunciado": "O plano plurianual, instituído por lei, estabelece de forma regionalizada as diretrizes, os objetivos e as metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada. Sua vigência coincide com o mandato presidencial, abrangendo do primeiro ao quarto ano de governo.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O conteúdo do PPA (art. 165, § 1º, da CF) está correto. Mas, pelo art. 35, § 2º, I, do ADCT, ele vigora do segundo ano do mandato até o fim do primeiro ano do mandato seguinte. Isso garante continuidade na transição e dá ao novo governo o primeiro ano para elaborar o seu plano.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.4.1-07"
+  },
+  {
+    "id": "1.1.11-01",
+    "topicoId": "1.1.11",
+    "enunciado": "Ressalvados os casos previstos na Constituição Federal, a exploração direta de atividade econômica pelo Estado só será permitida quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 173, caput, da CF. A atuação empresarial do Estado é excepcional e precisa de justificativa legal. As estatais que exploram atividade econômica sujeitam-se, em regra, ao regime próprio das empresas privadas (art. 173, § 1º, II).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.9.4-01"
+  },
+  {
+    "id": "1.1.11-02",
+    "topicoId": "1.1.11",
+    "enunciado": "Como agente normativo e regulador da atividade econômica, o Estado exerce funções de fiscalização, incentivo e planejamento, sendo este determinante tanto para o setor público quanto para o setor privado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Pelo art. 174 da CF, o planejamento é determinante para o setor público e indicativo para o setor privado. O Estado orienta a iniciativa privada, mas não lhe impõe o plano.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.9.4-02"
+  },
+  {
+    "id": "1.1.11-03",
+    "topicoId": "1.1.11",
+    "enunciado": "Incumbe ao poder público, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre por meio de licitação, a prestação de serviços públicos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 175, caput, da CF. A prestação pode ser direta ou delegada, mas a delegação por concessão ou permissão exige licitação.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.9.4-03"
+  },
+  {
+    "id": "1.1.11-04",
+    "topicoId": "1.1.11",
+    "enunciado": "Nos termos da Constituição Federal, ressalvados os casos nela previstos, a exploração direta de atividade econômica pelo Estado só será permitida quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei. Como agente normativo e regulador da atividade econômica, o Estado exercerá as funções de fiscalização, incentivo e planejamento, sendo este determinante para o setor público e para o setor privado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A primeira parte reproduz o art. 173, caput, da CF. O erro está no art. 174: o planejamento é determinante para o setor público e indicativo para o setor privado. Isso preserva a livre iniciativa (art. 170), já que o Estado orienta, mas não impõe, o planejamento aos agentes privados.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.9.4-04"
+  },
+  {
+    "id": "1.1.11-05",
+    "topicoId": "1.1.11",
+    "enunciado": "Segundo a Constituição Federal, a ordem econômica funda-se na valorização do trabalho humano e na livre iniciativa e observa princípios como a função social da propriedade, a livre concorrência e a defesa do consumidor. Incumbe ao poder público, na forma da lei, a prestação de serviços públicos, diretamente ou sob regime de concessão ou permissão, dispensada a licitação quando houver interesse público devidamente justificado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 170 da CF está corretamente descrito. Mas o art. 175 diz que a concessão ou permissão de serviços públicos se faz sempre por licitação. A Constituição não prevê dispensa por interesse público justificado.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.9.4-05"
+  },
+  {
+    "id": "1.1.12-01",
+    "topicoId": "1.1.12",
+    "enunciado": "Segundo a Constituição Federal, as ações e os serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único, organizado de acordo com diretrizes que incluem:",
+    "alternativas": [
+      "descentralização, com direção única em cada esfera de governo; atendimento integral, com prioridade para os serviços assistenciais, sem prejuízo das atividades preventivas; e participação da comunidade.",
+      "descentralização, com direção única em cada esfera de governo; atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais; e participação da comunidade.",
+      "centralização, com direção única na União; atendimento integral, com prioridade para os serviços assistenciais; e participação da comunidade.",
+      "regionalização, com direção única nos estados; atendimento universal restrito à atenção primária; e participação dos gestores.",
+      "descentralização, com direção compartilhada entre as esferas de governo; atendimento seletivo; e controle exclusivo do Poder Legislativo."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. São as diretrizes dos incisos I a III do art. 198 da CF (a EC nº 140/2026 acrescentou um inciso IV, sobre os agentes comunitários de saúde e de combate às endemias). Atenção à ordem da prioridade: o atendimento integral prioriza as atividades preventivas, sem prejuízo dos serviços assistenciais, e não o contrário. A direção é única em cada esfera de governo, e a participação é da comunidade.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.5-01"
+  },
+  {
+    "id": "1.1.12-02",
+    "topicoId": "1.1.12",
+    "enunciado": "Quanto à participação da iniciativa privada na saúde, a Constituição Federal estabelece que",
+    "alternativas": [
+      "a assistência à saúde é atividade exclusiva do Estado, vedada à iniciativa privada.",
+      "a lei pode autorizar a comercialização de órgãos e de tecidos humanos destinados a transplante.",
+      "as instituições privadas com fins lucrativos têm preferência na participação complementar no SUS.",
+      "é livre a participação direta de empresas e de capitais estrangeiros na assistência à saúde no País, independentemente de lei.",
+      "é vedada a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. É o § 2º do art. 199 da CF. A assistência à saúde é livre à iniciativa privada (caput); as instituições privadas participam do SUS de forma complementar, com preferência para as filantrópicas e as sem fins lucrativos (§ 1º); a participação de empresas ou capitais estrangeiros é vedada, salvo nos casos previstos em lei (§ 3º); e é vedado todo tipo de comercialização de órgãos, tecidos e substâncias humanas (§ 4º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.5-02"
+  },
+  {
+    "id": "1.1.12-03",
+    "topicoId": "1.1.12",
+    "enunciado": "Segundo o art. 196 da Constituição Federal, a saúde é direito de todos e dever do Estado, garantido mediante",
+    "alternativas": [
+      "ações exclusivamente curativas, prestadas nos hospitais públicos de cada município do País.",
+      "contribuições específicas dos usuários, que lhes garantem prioridade no atendimento hospitalar.",
+      "seguro obrigatório de saúde, pago pelos empregadores e administrado pela previdência social.",
+      "planos privados de assistência custeados pelo Estado para os cidadãos que comprovem baixa renda.",
+      "políticas sociais e econômicas de redução do risco de doença e de acesso universal e igualitário."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 196 garante a saúde mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação. Não há contrapartida do usuário nem limitação a ações curativas.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.5-03"
+  },
+  {
+    "id": "1.1.12-04",
+    "topicoId": "1.1.12",
+    "enunciado": "Conforme a Constituição Federal, as ações e serviços de saúde são de relevância pública, e sua execução deve ser feita",
+    "alternativas": [
+      "diretamente ou através de terceiros e, também, por pessoa física ou jurídica de direito privado.",
+      "exclusivamente pelo poder público, vedada a participação de pessoas físicas ou jurídicas privadas.",
+      "exclusivamente por pessoas jurídicas de direito privado, cabendo ao Estado apenas fiscalizá-las.",
+      "diretamente pelo Ministério da Saúde, vedada a descentralização da execução aos estados.",
+      "apenas por entidades filantrópicas, vedada a execução direta pelo poder público em qualquer caso."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 197 declara de relevância pública as ações e serviços de saúde, cabendo ao poder público dispor sobre sua regulamentação, fiscalização e controle, devendo sua execução ser feita diretamente ou através de terceiros e, também, por pessoa física ou jurídica de direito privado.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.5-04"
+  },
+  {
+    "id": "1.1.12-05",
+    "topicoId": "1.1.12",
+    "enunciado": "Segundo a Constituição Federal, o Sistema Único de Saúde será financiado",
+    "alternativas": [
+      "exclusivamente com recursos da União, por meio do Fundo Nacional de Saúde e de emendas parlamentares.",
+      "com recursos do orçamento da seguridade social dos quatro entes federativos, além de outras fontes.",
+      "com contribuições dos usuários, cobradas em proporção à renda declarada no momento do atendimento.",
+      "com recursos das operadoras de planos privados, vedada a utilização do orçamento da seguridade social.",
+      "exclusivamente com recursos dos municípios, que recebem dos estados apenas apoio técnico e operacional."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O § 1º do art. 198 determina que o SUS seja financiado, nos termos do art. 195, com recursos do orçamento da seguridade social da União, dos estados, do DF e dos municípios, além de outras fontes. O financiamento é tripartite.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.5-05"
+  },
+  {
+    "id": "1.1.12-06",
+    "topicoId": "1.1.12",
+    "enunciado": "Segundo a Constituição Federal, a União aplicará anualmente em ações e serviços públicos de saúde recursos mínimos não inferiores a",
+    "alternativas": [
+      "10% da receita corrente líquida.",
+      "12% da receita corrente líquida.",
+      "15% da receita corrente líquida.",
+      "18% da receita corrente líquida.",
+      "25% da receita corrente líquida."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O § 2º, I, do art. 198 fixa para a União o mínimo de 15% da receita corrente líquida do respectivo exercício. Estados e DF aplicam no mínimo 12% e municípios, 15% da receita de impostos e transferências indicada nos incisos II e III, percentuais definidos pela LC nº 141/2012.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.5-06"
+  },
+  {
+    "id": "1.1.12-07",
+    "topicoId": "1.1.12",
+    "enunciado": "Com a Emenda Constitucional nº 140/2026, o art. 198 da Constituição Federal passou a prever, como diretriz do SUS, a",
+    "alternativas": [
+      "contratação dos agentes comunitários de saúde exclusivamente por meio de cooperativas de trabalho.",
+      "extinção dos agentes de combate às endemias, cujas funções passaram aos agentes de vigilância sanitária.",
+      "atuação facultativa dos agentes comunitários, conforme a conveniência e a disponibilidade de cada município.",
+      "atuação obrigatória e permanente de agentes comunitários e de combate às endemias, exclusiva de Estado.",
+      "terceirização obrigatória dos agentes comunitários de saúde, por meio de organizações sociais."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O inciso IV do art. 198, incluído pela EC nº 140/2026, prevê a atuação obrigatória e permanente de agentes comunitários de saúde e de agentes de combate às endemias, cuja atividade é essencial ao SUS e exclusiva de Estado. Os demais incisos tratam de descentralização, atendimento integral e participação da comunidade.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.5-07"
+  },
+  {
+    "id": "1.1.12-08",
+    "topicoId": "1.1.12",
+    "enunciado": "Um município pretende contratar, por processo seletivo simplificado e com contrato temporário, agentes comunitários de saúde para atuação regular, fora de qualquer emergência em saúde pública. À luz da Constituição Federal, essa contratação",
+    "alternativas": [
+      "é válida, desde que o contrato não ultrapasse dois anos e haja dotação orçamentária específica.",
+      "é vedada apenas para agentes de combate às endemias, sendo livre para os agentes comunitários.",
+      "é vedada, pois a contratação temporária desses agentes só cabe em emergência em saúde pública.",
+      "é válida, pois a Lei nº 8.745/1993 autoriza qualquer contratação temporária para atividades de saúde.",
+      "é válida, se aprovada pelo Conselho Municipal de Saúde e homologada pelo prefeito municipal."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O § 4º-A do art. 198 veda a contratação temporária ou terceirizada de agentes comunitários de saúde e de agentes de combate às endemias, salvo emergência em saúde pública, na forma da lei. A admissão regular se faz por processo seletivo público (§ 4º), e eles se submetem ao regime dos servidores efetivos (§ 4º-B).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.5-08"
+  },
+  {
+    "id": "1.1.12-09",
+    "topicoId": "1.1.12",
+    "enunciado": "NÃO compete ao Sistema Único de Saúde, nos termos do art. 200 da Constituição Federal:",
+    "alternativas": [
+      "fiscalizar e inspecionar alimentos, bem como bebidas e águas para consumo humano.",
+      "administrar os benefícios do Regime Geral de Previdência Social.",
+      "colaborar na proteção do meio ambiente, nele compreendido o do trabalho.",
+      "participar da formulação da política e da execução das ações de saneamento básico.",
+      "ordenar a formação de recursos humanos na área de saúde."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 200 atribui ao SUS, entre outras, controlar procedimentos e produtos, executar vigilância sanitária, epidemiológica e de saúde do trabalhador, ordenar a formação de recursos humanos, participar do saneamento, incrementar a ciência e a inovação, fiscalizar alimentos, bebidas e águas, controlar substâncias tóxicas e colaborar na proteção do meio ambiente. A previdência é outra área da seguridade (art. 201).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.5-09"
+  },
+  {
+    "id": "1.1.12-10",
+    "topicoId": "1.1.12",
+    "enunciado": "Segundo a Constituição Federal, com a redação da Emenda Constitucional nº 140/2026, os agentes comunitários de saúde e os agentes de combate às endemias",
+    "alternativas": [
+      "submetem-se ao regime celetista, por serem contratados por organizações sociais.",
+      "não têm vínculo com o poder público, atuando como voluntários remunerados.",
+      "são contratados exclusivamente por tempo determinado, renovável a cada ano.",
+      "submetem-se ao regime dos cargos em comissão, de livre nomeação e exoneração.",
+      "submetem-se ao regime jurídico dos servidores nomeados para cargo de provimento efetivo."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O § 4º-B do art. 198 submete esses agentes ao regime jurídico dos servidores nomeados para cargo de provimento efetivo. Eles são admitidos por processo seletivo público (§ 4º), e lei federal dispõe sobre seu regime jurídico, piso salarial e planos de carreira (§ 5º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.4.5-10"
+  },
+  {
+    "id": "1.1.12-11",
+    "topicoId": "1.1.12",
+    "enunciado": "A Constituição Federal reconhece aos índios os direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las, protegê-las e fazer respeitar os seus bens. Essas terras são inalienáveis e indisponíveis, e os direitos sobre elas, imprescritíveis. Por serem de propriedade dos povos indígenas, cabe a estes o domínio pleno do solo e do subsolo, inclusive das riquezas minerais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 231 da CF garante os direitos originários e a inalienabilidade, indisponibilidade e imprescritibilidade. Mas as terras tradicionalmente ocupadas são bens da União (art. 20, XI), com posse permanente e usufruto exclusivo das riquezas do solo, rios e lagos pelos indígenas. A mineração depende de autorização do Congresso (art. 231, § 3º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.2.4.1-07"
+  }
+]

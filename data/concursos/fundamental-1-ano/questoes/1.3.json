@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1.3.1-01",
+    "topicoId": "1.3.1",
+    "enunciado": "Com qual parte do corpo sentimos o cheiro das flores?",
+    "alternativas": [
+      "Com o nariz.",
+      "Com as orelhas.",
+      "Com a língua."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O nariz sente os cheiros: é o olfato. Com as orelhas ouvimos os sons, e com a língua sentimos os gostos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.2-01",
+    "topicoId": "1.3.2",
+    "enunciado": "O que devemos fazer antes de comer?",
+    "alternativas": [
+      "Calçar os sapatos.",
+      "Pentear os cabelos.",
+      "Lavar as mãos."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Lavar as mãos com água e sabão tira a sujeira e os micróbios, que podem causar doenças.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.3-01",
+    "topicoId": "1.3.3",
+    "enunciado": "Leo vai jogar uma garrafa de plástico na coleta de recicláveis. Qual é a cor da lixeira do plástico?",
+    "alternativas": [
+      "Azul.",
+      "Vermelha.",
+      "Verde."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A lixeira vermelha é a do plástico. A azul é a do papel, e a verde é a do vidro.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.3.4-01",
+    "topicoId": "1.3.4",
+    "enunciado": "Qual destes animais costuma ficar acordado à noite para caçar?",
+    "alternativas": [
+      "A coruja.",
+      "A galinha.",
+      "A borboleta-azul."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A maioria das corujas caça à noite e descansa de dia. A galinha e a borboleta-azul ficam ativas de dia.",
+    "revisada": false,
+    "origem": "ia"
+  }
+]

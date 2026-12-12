@@ -1,0 +1,31 @@
+[
+  {
+    "id": "1.5.1-01",
+    "topicoId": "1.5.1",
+    "enunciado": "Está chovendo, e Pedro vai a pé para a escola. O que ele deve levar?",
+    "alternativas": [
+      "O guarda-chuva.",
+      "Os óculos de sol.",
+      "O ventilador."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O guarda-chuva protege da chuva. Os óculos de sol são para dias ensolarados.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.5.2-01",
+    "topicoId": "1.5.2",
+    "textoBase": "🐶  🐱  🐰",
+    "enunciado": "Qual animal está no meio?",
+    "alternativas": [
+      "O cachorro.",
+      "O gato.",
+      "O coelho."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O gato está entre o cachorro e o coelho. O cachorro está em uma ponta, e o coelho, na outra.",
+    "revisada": false,
+    "origem": "ia"
+  }
+]

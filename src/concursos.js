@@ -11,12 +11,18 @@ import cgu2026 from "../data/concursos/cgu-2026/concurso.json" with { type: "jso
 import cgu2026Conteudo from "../data/concursos/cgu-2026/conteudo.json" with { type: "json" };
 import msPss2026 from "../data/concursos/ms-pss-2026-analista/concurso.json" with { type: "json" };
 import msPss2026Conteudo from "../data/concursos/ms-pss-2026-analista/conteudo.json" with { type: "json" };
+import conhecimentos from "../data/concursos/conhecimentos/concurso.json" with { type: "json" };
+import conhecimentosConteudo from "../data/concursos/conhecimentos/conteudo.json" with { type: "json" };
+import fundamental1 from "../data/concursos/fundamental-1-ano/concurso.json" with { type: "json" };
+import fundamental1Conteudo from "../data/concursos/fundamental-1-ano/conteudo.json" with { type: "json" };
 
 export const FORMATOS = ["certo-errado", "multipla-escolha"];
 
 const lista = [
   { dados: cgu2026, conteudo: cgu2026Conteudo },
   { dados: msPss2026, conteudo: msPss2026Conteudo },
+  { dados: conhecimentos, conteudo: conhecimentosConteudo },
+  { dados: fundamental1, conteudo: fundamental1Conteudo },
 ];
 
 /** id -> { id, dados, conteudo, topicoPorId } */

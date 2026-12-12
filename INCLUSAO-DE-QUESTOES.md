@@ -30,6 +30,8 @@ Concursos de hoje:
 | --- | --- | --- |
 | `cgu-2026` | CGU 2026, AFFC, cargo 4 (Tecnologia), Cebraspe | `certo-errado` |
 | `ms-pss-2026-analista` | PSS do Ministério da Saúde 2026, cargo 403 (conteúdo comum aos cargos 401 a 405), Instituto Avalia | `multipla-escolha` |
+| `conhecimentos` | Direito Constitucional e Administrativo, sem edital: questões próprias e cópias dos outros concursos | `multipla-escolha` |
+| `fundamental-1-ano` | 1º ano do ensino fundamental (crianças de 6 e 7 anos), 3 alternativas | `multipla-escolha` |
 
 No Firestore, cada concurso é um documento da coleção `concursos`:
 
@@ -126,6 +128,7 @@ Campos comuns aos dois formatos:
 | `comentario` | sim | Começa com `"Certo."`/`"Errado."` (Certo ou Errado) ou `"Gabarito: X."` (múltipla escolha) e justifica. |
 | `revisada` | sim | `false` para questão gerada por IA e não conferida; `true` só depois de uma pessoa conferir. Os apps mostram um aviso nas não revisadas. |
 | `origem` | não | Hoje sempre `"ia"`. Os apps não usam o campo; ele serve para controle. |
+| `copiaDe` | não | Nas cópias, a questão original (`<concurso>/<id>`). Ao corrigir a original, corrija também a cópia. |
 | `codigo` | não | Trecho de código exibido em fonte monoespaçada, como string com `\n` nas quebras de linha. |
 | `textoBase` | não | Texto de apoio exibido antes do enunciado (ex.: um caso, um trecho de lei). |
 
@@ -165,6 +168,9 @@ A questão não pode ter o campo `alternativas`.
 
 - `alternativas` é uma lista com exatamente o número de alternativas do concurso (5 no MS),
   sem textos vazios ou repetidos. A letra vem da posição: a primeira é A, a segunda é B…
+- **Item de Certo ou Errado em concurso de múltipla escolha** (como os da CGU copiados para
+  `conhecimentos`): `alternativas` é exatamente `["Certo", "Errado"]`, o gabarito é `A` ou
+  `B` e o comentário começa com `Gabarito: A. Certo.` ou `Gabarito: B. Errado.`.
 - Os apps mostram as alternativas **na ordem do arquivo** (não embaralham), então o
   comentário pode citar letras.
 
@@ -209,6 +215,14 @@ A questão não pode ter o campo `alternativas`.
   - uma confusão comum com outra área ("25%, como na educação").
 - **Equilíbrio dos gabaritos:** distribua as letras corretas (cerca de 20% cada). O
   validador mostra a contagem por letra.
+
+### 1º ano do ensino fundamental
+
+- Frases curtas, palavras do dia a dia e uma ideia por questão, para a criança ler sozinha
+  ou com a ajuda de um adulto. Três alternativas curtas.
+- Figuras são emojis no `textoBase` (ex.: maçãs para contar).
+- O comentário é curto e explica como chegar à resposta. Os limites de tamanho acima não
+  valem aqui.
 
 ### Para os dois formatos
 

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "1.2.1-01",
+    "topicoId": "1.2.1",
+    "textoBase": "🍎 🍎 🍎 🍎 🍎 🍎 🍎",
+    "enunciado": "Conte as maçãs. Quantas são?",
+    "alternativas": [
+      "6",
+      "7",
+      "8"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Aponte para cada maçã e conte uma vez só: 1, 2, 3, 4, 5, 6, 7. São 7 maçãs.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2-01",
+    "topicoId": "1.2.2",
+    "textoBase": "12 · 13 · ___ · 15",
+    "enunciado": "Qual número está faltando?",
+    "alternativas": [
+      "14",
+      "16",
+      "11"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Contando de um em um: 12, 13, 14, 15. O número que fica entre o 13 e o 15 é o 14.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-01",
+    "topicoId": "1.2.3",
+    "enunciado": "Ana tinha 4 figurinhas. Ela ganhou mais 3. Com quantas figurinhas Ana ficou?",
+    "alternativas": [
+      "5",
+      "6",
+      "7"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Ganhar é juntar: 4 + 3 = 7. Comece no 4 e conte mais três nos dedos: 5, 6, 7.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-01",
+    "topicoId": "1.2.4",
+    "enunciado": "Havia 8 passarinhos na árvore. 5 voaram. Quantos passarinhos ficaram na árvore?",
+    "alternativas": [
+      "3",
+      "4",
+      "13"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Quem voou saiu da árvore, então é para tirar: 8 – 5 = 3. O 13 seria o resultado de juntar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.5-01",
+    "topicoId": "1.2.5",
+    "enunciado": "Qual destas coisas tem a forma mais parecida com a de uma bola?",
+    "alternativas": [
+      "Uma caixa de sapatos.",
+      "Uma laranja.",
+      "Um livro."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A laranja é redonda de todos os lados, como a bola. A caixa de sapatos e o livro têm cantos.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.6-01",
+    "topicoId": "1.2.6",
+    "enunciado": "Hoje é quarta-feira. Que dia será amanhã?",
+    "alternativas": [
+      "Terça-feira.",
+      "Sexta-feira.",
+      "Quinta-feira."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Depois da quarta-feira vem a quinta-feira. A terça-feira foi ontem, e a sexta-feira será depois de amanhã.",
+    "revisada": false,
+    "origem": "ia"
+  }
+]

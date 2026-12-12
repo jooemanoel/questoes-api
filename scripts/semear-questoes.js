@@ -102,7 +102,11 @@ function lerEValidar(concurso) {
 
     if (multipla) {
       const alternativas = q.alternativas;
-      if (!Array.isArray(alternativas) || alternativas.length !== qtdAlternativas) {
+      // Item de Certo ou Errado copiado para um concurso de múltipla escolha: duas alternativas.
+      const certoErrado = Array.isArray(alternativas) && alternativas.join("|") === "Certo|Errado";
+      if (certoErrado) {
+        if (!["A", "B"].includes(q.gabarito)) erro("item Certo/Errado: gabarito deve ser A (Certo) ou B (Errado)");
+      } else if (!Array.isArray(alternativas) || alternativas.length !== qtdAlternativas) {
         erro(`alternativas deve ser uma lista com ${qtdAlternativas} textos`);
       } else {
         if (alternativas.some((a) => typeof a !== "string" || !a.trim())) erro("há alternativa vazia");

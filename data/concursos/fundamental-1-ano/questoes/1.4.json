@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1.4.1-01",
+    "topicoId": "1.4.1",
+    "enunciado": "A mãe da sua mãe é a sua...",
+    "alternativas": [
+      "tia.",
+      "avó.",
+      "prima."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A mãe da mãe e a mãe do pai são as avós. A tia é a irmã da mãe ou do pai, e a prima é a filha dos tios.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.4.2-01",
+    "topicoId": "1.4.2",
+    "enunciado": "Antigamente, muitas casas não tinham luz elétrica. O que as pessoas usavam para iluminar a casa à noite?",
+    "alternativas": [
+      "A televisão.",
+      "O celular.",
+      "O lampião."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O lampião dá luz queimando querosene ou gás, sem precisar de eletricidade. A televisão e o celular vieram depois e precisam de energia elétrica.",
+    "revisada": false,
+    "origem": "ia"
+  }
+]

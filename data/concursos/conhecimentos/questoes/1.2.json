@@ -1,0 +1,2789 @@
+[
+  {
+    "id": "1.2.1-01",
+    "topicoId": "1.2.1",
+    "enunciado": "Uma empresa contratada por um órgão público atrasou a entrega de materiais, e a administração aplicou-lhe a multa prevista no contrato, após assegurar a defesa. Essa sanção decorre do poder",
+    "alternativas": [
+      "de polícia.",
+      "hierárquico.",
+      "disciplinar.",
+      "regulamentar.",
+      "normativo."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O poder disciplinar alcança servidores e particulares que têm vínculo específico com a administração, como os contratados. O poder de polícia atinge os particulares em geral, como na multa de trânsito. Entre o órgão e a empresa contratada não há hierarquia.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.1-02",
+    "topicoId": "1.2.1",
+    "enunciado": "Para punir um servidor com quem tinha desavenças, o chefe competente removeu-o de ofício para outra cidade, alegando necessidade do serviço. O vício desse ato configura",
+    "alternativas": [
+      "excesso de poder, por defeito de competência.",
+      "usurpação de função, por falta de investidura.",
+      "abuso de forma, por falta de processo disciplinar.",
+      "erro de objeto, por impossibilidade jurídica da remoção.",
+      "desvio de poder, por defeito de finalidade."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O chefe era competente, mas usou a remoção com fim diverso do previsto na lei: é desvio de poder, ou de finalidade. No excesso de poder, o agente ultrapassa os limites de sua competência. Os dois são espécies de abuso de poder.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.2-01",
+    "topicoId": "1.2.2",
+    "enunciado": "Desconcentração é a distribuição interna de competências entre órgãos de uma mesma pessoa jurídica, ao passo que descentralização é a transferência de atividades para outra pessoa, física ou jurídica, como autarquias e empresas estatais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. Na desconcentração, cria-se órgão (sem personalidade jurídica) dentro da mesma pessoa, com hierarquia. Na descentralização, a atividade passa a outra pessoa, criada pelo Estado (por outorga, como autarquias) ou particular (por delegação, como concessionárias), sem hierarquia.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.1.1-01"
+  },
+  {
+    "id": "1.2.2-02",
+    "topicoId": "1.2.2",
+    "enunciado": "A administração pública indireta compreende os ministérios e as secretarias, que atuam de forma subordinada à Presidência da República.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Ministérios e secretarias são órgãos da administração direta. Pelo art. 4º do Decreto-Lei nº 200/1967, a administração indireta compreende entidades com personalidade jurídica própria: autarquias, empresas públicas, sociedades de economia mista e fundações públicas.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.1.1-02"
+  },
+  {
+    "id": "1.2.2-03",
+    "topicoId": "1.2.2",
+    "enunciado": "As entidades da administração indireta vinculam-se aos órgãos da administração direta por meio de supervisão ministerial, também chamada de tutela, e não por subordinação hierárquica.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. Como têm personalidade jurídica própria e autonomia, as entidades da administração indireta não estão subordinadas hierarquicamente ao ministério. Sujeitam-se ao controle finalístico (supervisão ministerial), que verifica se cumprem as finalidades previstas em lei.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.1.1-03"
+  },
+  {
+    "id": "1.2.2-04",
+    "topicoId": "1.2.2",
+    "enunciado": "Agente público é apenas o servidor ocupante de cargo efetivo, aprovado em concurso público, não abrangendo ocupantes de cargos em comissão, empregados públicos nem agentes políticos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Agente público é o gênero que abrange todos que exercem função pública, ainda que transitoriamente ou sem remuneração: agentes políticos, servidores estatutários, empregados públicos, ocupantes de cargos em comissão, temporários e particulares em colaboração. A Lei de Improbidade (Lei nº 8.429/1992, art. 2º) adota conceito amplo nesse sentido.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.1.1-04"
+  },
+  {
+    "id": "1.2.2-05",
+    "topicoId": "1.2.2",
+    "enunciado": "Termos de colaboração e de fomento, previstos no Marco Regulatório das Organizações da Sociedade Civil (Lei nº 13.019/2014), são instrumentos de parceria entre a administração pública e entidades sem fins lucrativos para a consecução de finalidades de interesse público.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. O termo de colaboração é proposto pela administração; o termo de fomento, pela organização da sociedade civil; ambos envolvem transferência de recursos. O acordo de cooperação é o instrumento sem transferência de recursos financeiros.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.1.1-05"
+  },
+  {
+    "id": "1.2.2-06",
+    "topicoId": "1.2.2",
+    "textoBase": "A União criou, por lei específica, entidade com personalidade jurídica de direito público para fiscalizar o setor de mineração. Em seguida, o ministério supervisor reorganizou suas secretarias internas, criando uma diretoria regional sem personalidade jurídica própria.",
+    "enunciado": "A criação da entidade fiscalizadora configura descentralização por outorga, com transferência da titularidade e da execução do serviço a uma autarquia. A criação da diretoria regional configura desconcentração, pois a distribuição de competências ocorre dentro da mesma pessoa jurídica. Entre o ministério e a autarquia há subordinação hierárquica, o que permite ao ministro rever de ofício os atos da entidade.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Descentralização por outorga para a autarquia e desconcentração na diretoria regional estão corretas. O erro está na relação: entre ente e autarquia não há hierarquia, e sim vinculação, com controle finalístico (tutela ou supervisão ministerial) nos limites da lei. A revisão hierárquica ampla não cabe; o recurso hierárquico impróprio só existe se a lei o previr.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.1.1-06"
+  },
+  {
+    "id": "1.2.2-07",
+    "topicoId": "1.2.2",
+    "textoBase": "Um estado pretende criar uma entidade para administrar o metrô da capital, com capital integralmente público e atuação em regime de mercado, e outra para fiscalizar o transporte intermunicipal, com poder de polícia.",
+    "enunciado": "Para a fiscalização com poder de polícia, a forma adequada é a autarquia, pessoa jurídica de direito público criada por lei específica. Para a operação do metrô, pode-se adotar empresa pública, pessoa jurídica de direito privado que, conforme a Constituição Federal, também é criada diretamente por lei específica, dispensando-se o registro de seus atos constitutivos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A escolha da autarquia para a fiscalização e da empresa pública para o metrô está correta. Mas, pelo art. 37, XIX, da CF, a lei específica cria a autarquia e apenas autoriza a instituição da empresa pública, da sociedade de economia mista e da fundação. A empresa pública só adquire personalidade jurídica com o registro de seus atos constitutivos.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.1.1-07"
+  },
+  {
+    "id": "1.2.2-08",
+    "topicoId": "1.2.2",
+    "enunciado": "Segundo a Lei nº 13.848/2019, a natureza especial conferida às agências reguladoras federais caracteriza-se pela ausência de tutela ou de subordinação hierárquica, pela autonomia funcional, decisória, administrativa e financeira e pela investidura a termo de seus dirigentes e estabilidade durante os mandatos. Os membros do conselho diretor ou da diretoria colegiada têm mandato de cinco anos, vedada a recondução.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 3º da Lei nº 13.848/2019 e o art. 6º da Lei nº 9.986/2000, com a redação dada pela lei de 2019. O mandato fixo e não coincidente, sem recondução, protege a autonomia técnica contra pressões políticas de curto prazo.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.1.1-08"
+  },
+  {
+    "id": "1.2.2-09",
+    "topicoId": "1.2.2",
+    "enunciado": "A Lei nº 13.303/2016 (Lei das Estatais) estabelece regras de governança, transparência e gestão de riscos aplicáveis às empresas públicas e às sociedades de economia mista.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. A Lei nº 13.303/2016 trata do estatuto jurídico das estatais: requisitos para dirigentes e conselheiros, áreas de conformidade e gestão de riscos, auditoria interna, comitê de auditoria, carta anual de políticas públicas e regras próprias de licitações e contratos.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.9.2-03"
+  },
+  {
+    "id": "1.2.2-10",
+    "topicoId": "1.2.2",
+    "enunciado": "Conforme a Lei nº 13.303/2016, a empresa pública e a sociedade de economia mista devem observar, entre outros requisitos de transparência, a elaboração de carta anual, subscrita pelos membros do Conselho Fiscal, com a explicitação dos compromissos de consecução de objetivos de políticas públicas. Esses compromissos devem estar em atendimento ao interesse coletivo ou ao imperativo de segurança nacional que justificou a autorização para a criação da estatal.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Pelo art. 8º, I, da Lei nº 13.303/2016, a carta anual é subscrita pelos membros do Conselho de Administração, órgão de orientação estratégica, e não pelo Conselho Fiscal, que fiscaliza. No mais, o item está correto: a carta anual explicita os compromissos de política pública, que se vinculam ao relevante interesse coletivo ou ao imperativo de segurança nacional (CF, art. 173). Isso permite controlar se a estatal persegue a finalidade que justificou sua criação.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.9.2-04"
+  },
+  {
+    "id": "1.2.2-11",
+    "topicoId": "1.2.2",
+    "enunciado": "Segundo a Lei nº 13.303/2016, as obrigações e responsabilidades que a empresa pública e a sociedade de economia mista assumirem em condições distintas das demais empresas do setor privado em que atuam deverão estar claramente definidas em lei ou regulamento, bem como previstas em contrato, convênio ou ajuste celebrado com o ente público competente, e ter seu custo e suas receitas discriminados e divulgados de forma transparente.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 8º, § 2º, da Lei nº 13.303/2016. A regra torna visíveis os custos das políticas públicas executadas por estatais, separando a lógica empresarial da missão pública e permitindo controlar a sustentabilidade da empresa.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.9.2-05"
+  },
+  {
+    "id": "1.2.2-12",
+    "topicoId": "1.2.2",
+    "enunciado": "Três municípios constituíram, nos termos da Lei nº 11.107/2005, consórcio público com personalidade jurídica de direito público. Segundo a lei, esse consórcio",
+    "alternativas": [
+      "integra a administração direta do município mais populoso.",
+      "integra a administração indireta do estado em que se situa.",
+      "constitui entidade privada, alheia à administração pública.",
+      "integra a administração indireta de todos os municípios consorciados.",
+      "constitui novo ente da Federação, com autonomia política."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. É o art. 6º, § 1º, da Lei nº 11.107/2005: o consórcio com personalidade de direito público, que forma associação pública, integra a administração indireta de todos os entes consorciados. Ele não é ente federativo, pois não tem autonomia política.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-01",
+    "topicoId": "1.2.3",
+    "enunciado": "Segundo a LINDB, nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 20 do Decreto-Lei nº 4.657/1942 (LINDB), incluído pela Lei nº 13.655/2018. O parágrafo único exige que a motivação demonstre a necessidade e a adequação da medida, inclusive em face das possíveis alternativas.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.1.1-01"
+  },
+  {
+    "id": "1.2.3-02",
+    "topicoId": "1.2.3",
+    "enunciado": "A motivação dos atos administrativos é dispensável quando o ato for discricionário, pois, nesse caso, a decisão depende apenas da conveniência e da oportunidade do administrador.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A discricionariedade não dispensa motivação: ela permite escolher entre alternativas legítimas, mas a escolha precisa ser justificada para ser controlável. O art. 50 da Lei nº 9.784/1999 lista casos em que a motivação é obrigatória, como os atos que neguem ou limitem direitos e os que imponham sanções.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.1.1-02"
+  },
+  {
+    "id": "1.2.3-03",
+    "topicoId": "1.2.3",
+    "enunciado": "Na interpretação de normas sobre gestão pública, devem ser considerados os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos administrados.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 22 da LINDB. O controle deve considerar as condições concretas em que a decisão foi tomada (prazo, recursos, informação disponível), e não um cenário ideal.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.1.1-03"
+  },
+  {
+    "id": "1.2.3-04",
+    "topicoId": "1.2.3",
+    "textoBase": "Uma autoridade federal delegou a um diretor a competência para aplicar penalidades em contratos. O diretor aplicou multa a uma empresa, que recorreu. A autoridade delegante, então, avocou o julgamento do recurso.",
+    "enunciado": "Nos termos da Lei nº 9.784/1999, o ato de delegação especificará as matérias e os poderes transferidos e é revogável pela autoridade delegante, e as decisões adotadas por delegação considerar-se-ão editadas pelo delegante. A avocação temporária de competência atribuída a órgão hierarquicamente inferior é permitida em caráter excepcional e por motivos relevantes devidamente justificados.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Pelo art. 14, § 3º, da Lei nº 9.784/1999, as decisões adotadas por delegação devem mencionar essa qualidade e consideram-se editadas pelo delegado, e não pelo delegante. O restante está correto: especificação e revogabilidade da delegação (art. 14, §§ 1º e 2º) e avocação excepcional (art. 15).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.1.1-04"
+  },
+  {
+    "id": "1.2.3-05",
+    "topicoId": "1.2.3",
+    "textoBase": "Um secretário-executivo de ministério, sobrecarregado, pretende delegar ao diretor de uma autarquia vinculada, que não lhe é hierarquicamente subordinada, a análise de pedidos técnicos de credenciamento. Pretende também delegar ao seu chefe de gabinete a decisão dos recursos administrativos que lhe são dirigidos.",
+    "enunciado": "Segundo a Lei nº 9.784/1999, um órgão administrativo e seu titular podem delegar parte de sua competência a outros órgãos ou titulares, ainda que estes não lhe sejam hierarquicamente subordinados, quando for conveniente em razão de circunstâncias de índole técnica, social, econômica, jurídica ou territorial. Também podem ser objeto de delegação a decisão de recursos administrativos e a edição de atos de caráter normativo, desde que o ato de delegação seja publicado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A delegação a órgão não subordinado é admitida (art. 12), e a primeira pretensão é possível. Mas o art. 13 veda a delegação da edição de atos normativos, da decisão de recursos administrativos e das matérias de competência exclusiva. A segunda pretensão é ilegal.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.1.1-05"
+  },
+  {
+    "id": "1.2.3-06",
+    "topicoId": "1.2.3",
+    "textoBase": "Por dez anos, um órgão aceitou determinado documento como comprovação de experiência em credenciamentos. Uma nova chefia passou a entender que o documento era insuficiente e propôs anular os credenciamentos concedidos com base nele.",
+    "enunciado": "Segundo a LINDB, a revisão, nas esferas administrativa, controladora ou judicial, quanto à validade de ato cuja produção já se houver completado levará em conta as orientações gerais da época, sendo vedado que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas. A nova interpretação pode valer para os casos futuros, com regime de transição quando indispensável.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 24 da LINDB, que protege a segurança jurídica contra a aplicação retroativa de nova interpretação. O art. 23 exige regime de transição quando a nova orientação impõe novo dever ou condicionamento de direito.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.1.1-06"
+  },
+  {
+    "id": "1.2.3-07",
+    "topicoId": "1.2.3",
+    "enunciado": "Nos termos da Lei nº 9.784/1999, a motivação deve ser explícita, clara e congruente, podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, nesse caso, serão parte integrante do ato.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 50, § 1º, da Lei nº 9.784/1999. É a chamada motivação aliunde (por remissão), comum quando a autoridade acolhe parecer técnico.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.1.2-01"
+  },
+  {
+    "id": "1.2.3-08",
+    "topicoId": "1.2.3",
+    "enunciado": "O direito da administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários não está sujeito a prazo, podendo ser exercido a qualquer tempo, ainda que comprovada a boa-fé.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Pelo art. 54 da Lei nº 9.784/1999, esse direito decai em cinco anos, contados da data em que os atos foram praticados, salvo comprovada má-fé. É limite em nome da segurança jurídica.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.1.2-02"
+  },
+  {
+    "id": "1.2.3-09",
+    "topicoId": "1.2.3",
+    "enunciado": "A administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 53 da Lei nº 9.784/1999, em linha com a Súmula 473 do STF (autotutela). Anulação: vício de legalidade, dever. Revogação: mérito, faculdade, apenas para atos válidos.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.1.2-03"
+  },
+  {
+    "id": "1.2.3-10",
+    "topicoId": "1.2.3",
+    "textoBase": "Em 2019, um órgão concedeu a um servidor gratificação calculada de forma incorreta, sem que houvesse má-fé do beneficiário. Em 2025, auditoria identificou o erro, e o órgão instaurou processo para anular o ato e cobrar os valores.",
+    "enunciado": "Segundo a Lei nº 9.784/1999, o direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé. No caso de efeitos patrimoniais contínuos, o prazo de decadência contar-se-á da percepção do primeiro pagamento. Assim, na situação narrada, a anulação ainda seria possível.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A regra (art. 54 e § 1º da Lei nº 9.784/1999) está correta, mas a conclusão não: entre a concessão e o primeiro pagamento, em 2019, e a instauração em 2025 passaram mais de cinco anos, e não houve má-fé. O prazo decadencial se consumou, e a anulação já não é possível.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.1.2-04"
+  },
+  {
+    "id": "1.2.3-11",
+    "topicoId": "1.2.3",
+    "textoBase": "Uma comissão de licitação desclassificou uma proposta em sessão pública, e a decisão foi comunicada verbalmente aos presentes. Não houve registro escrito dos fundamentos.",
+    "enunciado": "Segundo a Lei nº 9.784/1999, devem ser motivados os atos administrativos que neguem, limitem ou afetem direitos ou interesses e os que dispensem ou declarem a inexigibilidade de processo licitatório, entre outros. A motivação das decisões de órgãos colegiados e comissões ou de decisões orais constará da respectiva ata ou de termo escrito. Na situação narrada, a falta de registro dos fundamentos compromete a validade da decisão e o direito de recorrer.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 50, I e IV, e § 3º, da Lei nº 9.784/1999. Sem os fundamentos registrados, o licitante não sabe o que contestar, e o controle da decisão fica prejudicado.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.1.2-05"
+  },
+  {
+    "id": "1.2.3-12",
+    "topicoId": "1.2.3",
+    "textoBase": "Uma licença para exercício de atividade foi concedida a empresa que cumpria todos os requisitos legais. Meses depois, o novo gestor considerou a atividade inconveniente para a região e quis revogar a licença.",
+    "enunciado": "A administração pode anular seus próprios atos quando eivados de vício de legalidade e revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos. Atos com defeitos sanáveis que não acarretem lesão ao interesse público nem prejuízo a terceiros podem ser convalidados. No caso, a licença, por ser ato vinculado, pode ser revogada por razões de conveniência, desde que motivadamente.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. As regras de anulação, revogação e convalidação (arts. 53 e 55 da Lei nº 9.784/1999; Súmula 473 do STF) estão corretas. Mas atos vinculados, como a licença concedida a quem cumpre os requisitos, não se sujeitam a revogação por conveniência, porque não há margem de mérito a reavaliar e geram direito ao particular.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.1.2-06"
+  },
+  {
+    "id": "1.2.3-13",
+    "topicoId": "1.2.3",
+    "enunciado": "Fiscais da vigilância sanitária encontraram alimentos estragados à venda e os apreenderam no ato, sem recorrer antes ao Poder Judiciário. O atributo do ato administrativo que permite essa execução direta é a",
+    "alternativas": [
+      "autoexecutoriedade.",
+      "presunção de legitimidade.",
+      "tipicidade.",
+      "discricionariedade.",
+      "imperatividade."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. A autoexecutoriedade permite à administração executar suas decisões sem ordem judicial prévia, quando a lei autoriza ou em situação urgente. A imperatividade é a imposição de obrigações sem a concordância do particular. Nem todo ato é autoexecutório: a cobrança de multa não paga, por exemplo, depende do Judiciário.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.3-14",
+    "topicoId": "1.2.3",
+    "enunciado": "Uma autoridade exonerou servidor ocupante de cargo em comissão e declarou, como motivo, falta de verba. Depois, provou-se que havia verba e que o cargo foi ocupado por outra pessoa no dia seguinte. Nesse caso, a exoneração",
+    "alternativas": [
+      "é válida, pois o cargo é de livre nomeação e exoneração.",
+      "é inválida, pela teoria dos motivos determinantes.",
+      "é válida, pois o motivo declarado não vincula a autoridade.",
+      "é inválida, pois o cargo em comissão exige processo disciplinar.",
+      "é válida, pois o Judiciário não pode examinar os motivos do ato."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A exoneração de cargo em comissão dispensa motivação, mas, se a autoridade declara um motivo, a validade do ato fica ligada à existência dele. Como o motivo era falso, o ato é nulo. Ser de livre exoneração não afasta essa vinculação, e o Judiciário pode conferir se o motivo existiu.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.4-01",
+    "topicoId": "1.2.4",
+    "enunciado": "Nos termos da Lei nº 9.784/1999, nos processos administrativos de que possam resultar sanções, devem ser garantidos os direitos à comunicação, à apresentação de alegações finais, à produção de provas e à interposição de recursos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 2º, parágrafo único, X, da Lei nº 9.784/1999, que concretiza o contraditório e a ampla defesa no processo administrativo.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.2.1-01"
+  },
+  {
+    "id": "1.2.4-02",
+    "topicoId": "1.2.4",
+    "enunciado": "No processo administrativo, a imparcialidade da autoridade julgadora fica assegurada pelo simples fato de ela pertencer ao mesmo órgão do interessado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Pertencer ao mesmo órgão não garante nem compromete, por si só, a imparcialidade. Ela é protegida pelas regras de impedimento e suspeição (arts. 18 a 21 da Lei nº 9.784/1999) e pela motivação das decisões.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.2.1-02"
+  },
+  {
+    "id": "1.2.4-03",
+    "topicoId": "1.2.4",
+    "enunciado": "A instrução do processo administrativo tem por finalidade averiguar e comprovar os dados necessários à tomada de decisão, que deve fundamentar-se nos elementos efetivamente produzidos nos autos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. Art. 29 da Lei nº 9.784/1999. O art. 30 acrescenta que são inadmissíveis no processo administrativo as provas obtidas por meios ilícitos.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.2.1-03"
+  },
+  {
+    "id": "1.2.4-04",
+    "topicoId": "1.2.4",
+    "enunciado": "No processo administrativo federal, o interessado pode, na fase instrutória e antes da tomada da decisão, juntar documentos e pareceres, requerer diligências e perícias e aduzir alegações. As provas propostas pelos interessados podem ser recusadas, mediante decisão fundamentada, quando ilícitas, impertinentes, desnecessárias ou protelatórias. Encerrada a instrução, o interessado tem o direito de manifestar-se no prazo máximo de quinze dias.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. As duas primeiras frases estão corretas (art. 38, caput e § 2º, da Lei nº 9.784/1999). O prazo para manifestação após o encerramento da instrução é de dez dias, salvo outro prazo legal (art. 44).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.2.1-05"
+  },
+  {
+    "id": "1.2.4-05",
+    "topicoId": "1.2.4",
+    "textoBase": "Uma empresa multada em processo administrativo federal interpôs recurso pedindo a redução do valor. A autoridade julgadora, ao reexaminar os autos, entendeu que a multa deveria ser maior.",
+    "enunciado": "Segundo a Lei nº 9.784/1999, o órgão competente para decidir o recurso pode confirmar, modificar, anular ou revogar, total ou parcialmente, a decisão recorrida. Se da aplicação dessa regra puder decorrer gravame à situação do recorrente, este deverá ser cientificado para que formule suas alegações antes da decisão. Já na revisão do processo de que resulte sanção, não poderá resultar agravamento da sanção.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. O art. 64 admite a reformatio in pejus no recurso, desde que o recorrente seja ouvido antes. O art. 65, parágrafo único, a proíbe na revisão, cabível a qualquer tempo diante de fatos novos ou circunstâncias que justifiquem a inadequação da sanção.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.2.1-06"
+  },
+  {
+    "id": "1.2.4-06",
+    "topicoId": "1.2.4",
+    "enunciado": "De acordo com a Lei nº 9.784/1999, a autoridade ou o servidor que incorrer em impedimento deve comunicar o fato à autoridade competente e abster-se de atuar, e a omissão do dever de comunicar o impedimento constitui falta grave para efeitos disciplinares.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. O art. 19 da Lei nº 9.784/1999 determina que a autoridade ou o servidor que incorrer em impedimento deve comunicar o fato à autoridade competente, abstendo-se de atuar. O parágrafo único completa: a omissão do dever de comunicar o impedimento constitui falta grave, para efeitos disciplinares.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.2-01"
+  },
+  {
+    "id": "1.2.4-07",
+    "topicoId": "1.2.4",
+    "enunciado": "Conforme a Lei nº 9.784/1999, a amizade íntima ou a inimizade notória da autoridade com algum dos interessados é hipótese de impedimento, que deve ser obrigatoriamente declarada de ofício.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Amizade íntima ou inimizade notória com interessados, cônjuges, companheiros, parentes e afins até o terceiro grau é hipótese de suspeição (art. 20), que “pode ser arguida”. O impedimento (art. 18) envolve situações objetivas: interesse direto ou indireto na matéria, participação como perito, testemunha ou representante, ou litígio com o interessado.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.2-02"
+  },
+  {
+    "id": "1.2.4-08",
+    "topicoId": "1.2.4",
+    "enunciado": "É impedido de atuar em processo administrativo o servidor ou a autoridade que esteja litigando judicial ou administrativamente com o interessado ou com o respectivo cônjuge ou companheiro.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É a hipótese do art. 18, III, da Lei nº 9.784/1999. Os demais incisos tratam de quem tenha interesse direto ou indireto na matéria (I) e de quem tenha participado ou venha a participar como perito, testemunha ou representante, ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parente e afins até o terceiro grau (II).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.2-03"
+  },
+  {
+    "id": "1.2.4-09",
+    "topicoId": "1.2.4",
+    "enunciado": "Segundo a Lei nº 9.784/1999, o indeferimento de alegação de suspeição não pode ser objeto de recurso.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 21 da Lei nº 9.784/1999 prevê que o indeferimento de alegação de suspeição poderá ser objeto de recurso, sem efeito suspensivo. Atenção ao detalhe “sem efeito suspensivo”, que costuma ser cobrado.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.2-04"
+  },
+  {
+    "id": "1.2.4-10",
+    "topicoId": "1.2.4",
+    "textoBase": "Em processo administrativo federal, a autoridade julgadora é casada com prima de segundo grau da parte interessada. Outro membro da comissão mantém inimizade pública e notória com o advogado do interessado.",
+    "enunciado": "Segundo a Lei nº 9.784/1999, há impedimento quando o servidor estiver litigando judicial ou administrativamente com o interessado ou com seu cônjuge ou companheiro, e suspeição quando tiver amizade íntima ou inimizade notória com algum dos interessados ou com os respectivos cônjuges, companheiros, parentes e afins até o terceiro grau. O indeferimento de alegação de suspeição poderá ser objeto de recurso, com efeito suspensivo.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. As hipóteses de impedimento (art. 18, III) e de suspeição (art. 20) estão corretas. O erro está no art. 21: o indeferimento da alegação de suspeição pode ser objeto de recurso, sem efeito suspensivo. Observe também que a prima de segundo grau (parente em 4º grau) não gera impedimento pela regra do terceiro grau.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.2-05"
+  },
+  {
+    "id": "1.2.4-11",
+    "topicoId": "1.2.4",
+    "textoBase": "Em processo administrativo para aplicação de multa a uma empresa, o servidor designado para decidir havia atuado, meses antes, como perito em processo judicial movido pela mesma empresa.",
+    "enunciado": "Segundo a Lei nº 9.784/1999, é impedido de atuar em processo administrativo o servidor que tenha participado ou venha a participar como perito, testemunha ou representante, ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parente e afins até o terceiro grau. A autoridade ou servidor que incorrer em impedimento deve comunicar o fato à autoridade competente, abstendo-se de atuar, e a omissão do dever de comunicar constitui falta grave, para efeitos disciplinares.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 18, II, e o art. 19 da Lei nº 9.784/1999. O impedimento gera presunção absoluta de parcialidade e impõe ao próprio servidor o dever de declará-lo. Omiti-lo é falta grave.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.2-06"
+  },
+  {
+    "id": "1.2.4-12",
+    "topicoId": "1.2.4",
+    "enunciado": "Na Lei nº 9.784/1999, as hipóteses de impedimento e de suspeição visam assegurar a imparcialidade de quem atua no processo. O impedimento estabelece presunção relativa de parcialidade, que pode ser afastada por prova em contrário apresentada pelo próprio servidor, ao passo que a suspeição, por envolver amizade íntima ou inimizade notória, estabelece presunção absoluta e obriga o afastamento ainda que não haja arguição.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A finalidade dos institutos está correta, mas a natureza das presunções está invertida. O impedimento é objetivo e gera presunção absoluta: o servidor deve se afastar e comunicar. A suspeição é subjetiva, de presunção relativa, e pode ser arguida pelo interessado (art. 20), com recurso sem efeito suspensivo contra o indeferimento (art. 21).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.2-07"
+  },
+  {
+    "id": "1.2.5-01",
+    "topicoId": "1.2.5",
+    "enunciado": "Segundo a Lei nº 8.112/1990, a posse e o início do exercício no cargo público devem ocorrer, respectivamente, nos prazos de",
+    "alternativas": [
+      "60 dias, contados da publicação do ato de provimento, e 15 dias, contados da nomeação.",
+      "15 dias, contados da publicação do ato de provimento, e 30 dias, contados da data da posse.",
+      "30 dias, contados da homologação do concurso, e 30 dias, contados da data da posse.",
+      "30 dias, contados da publicação do ato de provimento, e 15 dias, contados da data da posse.",
+      "10 dias, contados da nomeação, e 5 dias, contados da data da posse no cargo público."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Pelo art. 13, § 1º, da Lei nº 8.112/1990, a posse ocorre em até 30 dias da publicação do ato de provimento; pelo art. 15, § 1º, o exercício começa em até 15 dias da posse. Se a posse não ocorre no prazo, o ato de provimento é tornado sem efeito; se o servidor não entra em exercício, é exonerado.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-01"
+  },
+  {
+    "id": "1.2.5-02",
+    "topicoId": "1.2.5",
+    "enunciado": "De acordo com a Lei nº 8.112/1990, o retorno do servidor estável ao cargo anteriormente ocupado, decorrente de inabilitação em estágio probatório relativo a outro cargo ou de reintegração do anterior ocupante, denomina-se",
+    "alternativas": [
+      "reintegração.",
+      "aproveitamento.",
+      "readaptação.",
+      "reversão.",
+      "recondução."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. É a definição de recondução (art. 29 da Lei nº 8.112/1990). Reintegração é a volta do servidor estável ao cargo após a invalidação de sua demissão; reversão, o retorno à atividade do aposentado; aproveitamento, o retorno do servidor em disponibilidade; e readaptação, a investidura em cargo compatível com limitação de capacidade física ou mental.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-02"
+  },
+  {
+    "id": "1.2.5-03",
+    "topicoId": "1.2.5",
+    "enunciado": "Segundo a Lei nº 8.112/1990, a posse dar-se-á pela assinatura do respectivo termo, no qual deverão constar as atribuições, os deveres, as responsabilidades e os direitos inerentes ao cargo, que",
+    "alternativas": [
+      "poderão ser alterados livremente pela administração, a qualquer tempo, sem necessidade de previsão em lei.",
+      "não poderão ser alterados unilateralmente por qualquer das partes, ressalvados os atos de ofício previstos em lei.",
+      "poderão ser alterados pelo servidor, mediante simples comunicação à chefia imediata e à unidade de pessoal.",
+      "só poderão ser alterados por decisão judicial transitada em julgado, vedada qualquer alteração por lei.",
+      "valerão apenas durante o estágio probatório, quando então serão substituídos pelo regimento do órgão."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. É o caput do art. 13 da Lei nº 8.112/1990: o termo de posse contém atribuições, deveres, responsabilidades e direitos que não poderão ser alterados unilateralmente por qualquer das partes, ressalvados os atos de ofício previstos em lei. A posse ocorre em até 30 dias da publicação do ato de provimento (§ 1º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-03"
+  },
+  {
+    "id": "1.2.5-04",
+    "topicoId": "1.2.5",
+    "enunciado": "Após acidente, um servidor sofreu limitação física que o impede de exercer as atribuições de seu cargo, mas não o incapacita para o serviço público, conforme inspeção médica. Segundo a Lei nº 8.112/1990, ele deverá ser",
+    "alternativas": [
+      "readaptado em cargo de atribuições compatíveis com a limitação sofrida.",
+      "aposentado por invalidez, ainda que apto para outras atribuições.",
+      "reconduzido ao cargo que ocupava antes de ingressar no cargo atual.",
+      "exonerado de ofício, por não poder mais exercer as atribuições do cargo.",
+      "posto em disponibilidade, com remuneração proporcional ao tempo de serviço."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Readaptação é a investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, verificada em inspeção médica (art. 24). Só se for julgado incapaz para o serviço público ele será aposentado (§ 1º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-04"
+  },
+  {
+    "id": "1.2.5-05",
+    "topicoId": "1.2.5",
+    "enunciado": "Um servidor estável foi demitido, mas a demissão foi invalidada por decisão judicial. Nos termos da Lei nº 8.112/1990, ele será",
+    "alternativas": [
+      "reconduzido ao cargo, sem direito ao ressarcimento das vantagens do período.",
+      "revertido à atividade, com remuneração apenas a partir do retorno.",
+      "aproveitado em outro cargo, mediante novo concurso público de provas.",
+      "reintegrado ao cargo, com ressarcimento de todas as vantagens.",
+      "readaptado em cargo compatível, com redução proporcional da remuneração."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado, ou no resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens (art. 28). Se o cargo foi ocupado, o eventual ocupante será reconduzido (§ 2º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-05"
+  },
+  {
+    "id": "1.2.5-06",
+    "topicoId": "1.2.5",
+    "enunciado": "Segundo a Lei nº 8.112/1990, NÃO constitui forma de vacância do cargo público:",
+    "alternativas": [
+      "aposentadoria.",
+      "posse em outro cargo inacumulável.",
+      "exoneração.",
+      "readaptação.",
+      "remoção."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 33 prevê como formas de vacância: exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento. A remoção é o deslocamento do servidor no âmbito do mesmo quadro, com ou sem mudança de sede (art. 36), e não gera vacância.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-06"
+  },
+  {
+    "id": "1.2.5-07",
+    "topicoId": "1.2.5",
+    "enunciado": "Uma servidora tomou posse em cargo efetivo, mas não entrou em exercício no prazo legal. De acordo com a Lei nº 8.112/1990, ela será",
+    "alternativas": [
+      "posta em disponibilidade remunerada.",
+      "notificada para nova posse em 30 dias.",
+      "demitida, após processo disciplinar.",
+      "advertida e mantida no cargo.",
+      "exonerada de ofício."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O parágrafo único do art. 34 prevê a exoneração de ofício quando não satisfeitas as condições do estágio probatório ou quando, tendo tomado posse, o servidor não entrar em exercício no prazo de 15 dias (art. 15, § 1º). A exoneração não é penalidade; a demissão é.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-07"
+  },
+  {
+    "id": "1.2.5-08",
+    "topicoId": "1.2.5",
+    "enunciado": "Conforme a Lei nº 8.112/1990, o deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede, denomina-se",
+    "alternativas": [
+      "remoção.",
+      "readaptação.",
+      "recondução.",
+      "redistribuição.",
+      "reversão."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. É a definição de remoção (art. 36). Redistribuição é o deslocamento do cargo, e não do servidor, para outro órgão ou entidade do mesmo Poder (art. 37); recondução é o retorno do estável ao cargo anterior (art. 29); readaptação e reversão estão nos arts. 24 e 25.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-08"
+  },
+  {
+    "id": "1.2.5-09",
+    "topicoId": "1.2.5",
+    "enunciado": "Segundo a Lei nº 8.112/1990, remuneração é",
+    "alternativas": [
+      "o valor recebido pelo servidor em cada mês, incluídas as indenizações e as diárias pagas.",
+      "o vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em lei.",
+      "apenas o vencimento básico do cargo, excluída qualquer vantagem pecuniária paga ao servidor.",
+      "o subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação ou adicional.",
+      "a soma do vencimento com as vantagens eventuais, excluídas as permanentes previstas em lei."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 41 da Lei nº 8.112/1990 define remuneração como o vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em lei. Vencimento é a retribuição pecuniária pelo exercício do cargo, com valor fixado em lei (art. 40).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-09"
+  },
+  {
+    "id": "1.2.5-10",
+    "topicoId": "1.2.5",
+    "enunciado": "NÃO consta entre as licenças previstas no art. 81 da Lei nº 8.112/1990, na redação atual:",
+    "alternativas": [
+      "licença para atividade política.",
+      "licença por motivo de doença em pessoa da família.",
+      "licença para capacitação.",
+      "licença-prêmio por assiduidade.",
+      "licença por motivo de afastamento do cônjuge ou companheiro."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 81 prevê licenças por motivo de doença em pessoa da família, afastamento do cônjuge ou companheiro, serviço militar, atividade política, capacitação, tratar de interesses particulares e desempenho de mandato classista. A licença-prêmio por assiduidade foi substituída pela licença para capacitação (Lei nº 9.527/1997).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-10"
+  },
+  {
+    "id": "1.2.5-11",
+    "topicoId": "1.2.5",
+    "enunciado": "Um servidor completou cinco anos de efetivo exercício e deseja afastar-se para um curso de capacitação profissional. Segundo a Lei nº 8.112/1990, ele poderá, no interesse da administração, afastar-se",
+    "alternativas": [
+      "por até um ano, sem remuneração.",
+      "por até três meses, com a respectiva remuneração.",
+      "por até dois anos, com remuneração integral.",
+      "por até um mês, sem prejuízo das férias.",
+      "por até seis meses, com metade da remuneração."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 87 prevê que, após cada quinquênio de efetivo exercício, o servidor pode, no interesse da administração, afastar-se do cargo efetivo, com a respectiva remuneração, por até três meses, para participar de curso de capacitação profissional. Os períodos não são acumuláveis (parágrafo único).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-11"
+  },
+  {
+    "id": "1.2.5-12",
+    "topicoId": "1.2.5",
+    "enunciado": "Segundo a Lei nº 8.112/1990, a penalidade de suspensão, aplicada em caso de reincidência das faltas punidas com advertência e de violação das demais proibições que não tipifiquem infração sujeita a demissão, não poderá exceder",
+    "alternativas": [
+      "15 dias.",
+      "30 dias.",
+      "60 dias.",
+      "90 dias.",
+      "120 dias."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 130 da Lei nº 8.112/1990 limita a suspensão a 90 dias. Quando houver conveniência para o serviço, a suspensão pode ser convertida em multa de 50% por dia de vencimento, ficando o servidor obrigado a permanecer em serviço (§ 2º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-12"
+  },
+  {
+    "id": "1.2.5-13",
+    "topicoId": "1.2.5",
+    "enunciado": "Um servidor deixou de comparecer ao serviço por mais de trinta dias consecutivos, de forma intencional, caracterizando abandono de cargo. Segundo a Lei nº 8.112/1990, a penalidade aplicável é a",
+    "alternativas": [
+      "demissão.",
+      "suspensão de até 90 dias.",
+      "cassação de disponibilidade.",
+      "destituição de função comissionada.",
+      "advertência."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 132, II, prevê a demissão em caso de abandono de cargo, que se configura pela ausência intencional do servidor ao serviço por mais de trinta dias consecutivos (art. 138). Também geram demissão, entre outros, crime contra a administração pública e inassiduidade habitual.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-13"
+  },
+  {
+    "id": "1.2.5-14",
+    "topicoId": "1.2.5",
+    "enunciado": "Segundo a Lei nº 8.112/1990, da sindicância poderá resultar",
+    "alternativas": [
+      "a suspensão de até 90 dias e a cassação de aposentadoria, sem necessidade de processo disciplinar.",
+      "a demissão do servidor, desde que assegurado o contraditório e a ampla defesa no procedimento.",
+      "a destituição de cargo em comissão, como única penalidade cabível nesse tipo de procedimento.",
+      "o arquivamento, a advertência ou suspensão de até 30 dias, ou a instauração de processo disciplinar.",
+      "apenas o arquivamento do processo, vedada a aplicação de qualquer penalidade ao servidor investigado."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 145 prevê três resultados da sindicância: arquivamento, aplicação de advertência ou suspensão de até 30 dias, ou instauração de processo disciplinar. A sindicância deve ser concluída em até 30 dias, prorrogáveis por igual período (parágrafo único). Penalidades mais graves exigem processo disciplinar.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-14"
+  },
+  {
+    "id": "1.2.5-15",
+    "topicoId": "1.2.5",
+    "enunciado": "Instaurado processo administrativo disciplinar contra um servidor, a autoridade instauradora determinou seu afastamento preventivo, para que não influa na apuração. Segundo a Lei nº 8.112/1990, esse afastamento será",
+    "alternativas": [
+      "de até 120 dias, com suspensão integral da remuneração durante o período.",
+      "de até 90 dias, sem remuneração, salvo se o servidor for absolvido ao final.",
+      "de até 30 dias, com redução de metade da remuneração e sem prorrogação.",
+      "por prazo indeterminado, até a conclusão do processo, sem remuneração.",
+      "de até 60 dias, sem prejuízo da remuneração, prorrogável por igual prazo."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 147 permite, como medida cautelar, o afastamento do servidor por até 60 dias, sem prejuízo da remuneração, prorrogável por igual prazo, findo o qual cessam seus efeitos, ainda que o processo não tenha sido concluído. O processo disciplinar deve ser concluído em 60 dias, prorrogáveis por igual prazo (art. 152).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.5-15"
+  },
+  {
+    "id": "1.2.5-16",
+    "topicoId": "1.2.5",
+    "enunciado": "Nos termos da Lei nº 8.112/1990, é dever do servidor cumprir as ordens superiores, exceto quando manifestamente ilegais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 116, IV, da Lei nº 8.112/1990. A obediência hierárquica tem limite: ordem manifestamente ilegal não deve ser cumprida. O mesmo artigo impõe o dever de levar ao conhecimento da autoridade superior as irregularidades de que o servidor tiver ciência (inciso VI) e de representar contra ilegalidade, omissão ou abuso de poder (inciso XII).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.2.1-01"
+  },
+  {
+    "id": "1.2.5-17",
+    "topicoId": "1.2.5",
+    "enunciado": "Valer-se do cargo para lograr proveito pessoal ou de outrem e utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares são condutas proibidas ao servidor público federal.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. São proibições do art. 117 da Lei nº 8.112/1990 (incisos IX e XVI). Ambas podem levar à pena de demissão, conforme o art. 132, XIII, da mesma lei.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.2.1-03"
+  },
+  {
+    "id": "1.2.5-18",
+    "topicoId": "1.2.5",
+    "textoBase": "Um analista recebeu do chefe imediato ordem escrita para excluir de relatório de fiscalização um achado sobre sobrepreço, sob o argumento de que o tema seria tratado em outro trabalho. Não havia registro desse outro trabalho.",
+    "enunciado": "Nos termos da Lei nº 8.112/1990, é dever do servidor cumprir as ordens superiores, exceto quando manifestamente ilegais. Diante da ordem recebida, o analista deve abster-se de cumpri-la se a considerar manifestamente ilegal e levar as irregularidades de que tiver ciência ao conhecimento da autoridade superior ou, quando houver suspeita de envolvimento desta, a outra autoridade competente para apuração.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. São deveres do art. 116 da Lei nº 8.112/1990: cumprir ordens superiores, exceto quando manifestamente ilegais (IV), e levar irregularidades ao conhecimento da autoridade superior ou, se houver suspeita de envolvimento desta, de outra autoridade competente (VI, com redação da Lei nº 12.527/2011). A obediência hierárquica não alcança a ordem manifestamente ilegal.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.2.1-04"
+  },
+  {
+    "id": "1.2.5-19",
+    "topicoId": "1.2.5",
+    "enunciado": "Segundo a Lei nº 8.112/1990, é proibido ao servidor valer-se do cargo para lograr proveito pessoal ou de outrem, em detrimento da dignidade da função pública, e aceitar comissão, emprego ou pensão de estado estrangeiro. É vedado, ainda, participar de gerência ou administração de sociedade privada, personificada ou não personificada, bem como participar de sociedade privada na qualidade de acionista, cotista ou comanditário.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 117, X, da Lei nº 8.112/1990 proíbe a gerência ou administração de sociedade privada, mas ressalva expressamente a participação como acionista, cotista ou comanditário. As demais proibições estão corretas (art. 117, IX e XIII).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.2.1-05"
+  },
+  {
+    "id": "1.2.5-20",
+    "topicoId": "1.2.5",
+    "enunciado": "Procedimentos investigativos de natureza preparatória, como a sindicância investigativa, destinam-se a reunir informações sobre fatos e autoria e não resultam diretamente em sanção, razão pela qual não exigem contraditório pleno.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. Procedimentos investigativos (inquisitoriais) servem para esclarecer se há base para um processo acusatório. Como não aplicam pena, o contraditório pleno é exigido depois, no processo sancionador.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.2.2-01"
+  },
+  {
+    "id": "1.2.5-21",
+    "topicoId": "1.2.5",
+    "enunciado": "Nos termos da Lei nº 8.112/1990, a pena de demissão pode ser aplicada ao final de sindicância, dispensando-se a instauração de processo administrativo disciplinar.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Pelo art. 146 da Lei nº 8.112/1990, sempre que o ilícito ensejar suspensão por mais de 30 dias, demissão, cassação de aposentadoria ou disponibilidade, ou destituição de cargo em comissão, é obrigatória a instauração de processo disciplinar.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.2.2-02"
+  },
+  {
+    "id": "1.2.5-22",
+    "topicoId": "1.2.5",
+    "enunciado": "Da sindicância prevista na Lei nº 8.112/1990 poderá resultar o arquivamento do processo, a aplicação de penalidade de advertência ou de suspensão de até 30 dias ou a instauração de processo disciplinar.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 145 da Lei nº 8.112/1990. Essa sindicância, por poder resultar em penalidade, é acusatória (punitiva) e exige contraditório, diferentemente da sindicância meramente investigativa.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.2.2-03"
+  },
+  {
+    "id": "1.2.5-23",
+    "topicoId": "1.2.5",
+    "textoBase": "Uma corregedoria recebeu notícia de possível acumulação ilícita de cargos. Antes de instaurar processo disciplinar, realizou investigação preliminar sumária, consultando bases de dados e solicitando informações a outros órgãos, sem notificar o servidor.",
+    "enunciado": "A investigação preliminar tem natureza inquisitorial e finalidade de reunir elementos para o juízo de admissibilidade, razão pela qual dispensa contraditório e ampla defesa, que serão assegurados no processo acusatório eventualmente instaurado. Dela não pode resultar a aplicação de penalidade, e seu caráter sigiloso protege tanto a apuração quanto a reputação do investigado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. Procedimentos investigativos (como a investigação preliminar sumária, regulada pela Portaria Normativa CGU nº 27/2022) servem para formar o juízo de admissibilidade, sem contraditório e sem sanção. O processo sancionador (sindicância acusatória ou PAD) exige contraditório e ampla defesa.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.2.2-04"
+  },
+  {
+    "id": "1.2.5-24",
+    "topicoId": "1.2.5",
+    "enunciado": "Nos termos da Lei nº 8.112/1990, da sindicância poderá resultar o arquivamento do processo, a aplicação de penalidade de advertência ou suspensão de até sessenta dias ou a instauração de processo disciplinar. O prazo para conclusão da sindicância não excederá trinta dias, podendo ser prorrogado por igual período, a critério da autoridade superior.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Pelo art. 145, II, da Lei nº 8.112/1990, a sindicância pode resultar em suspensão de até trinta dias, e não de sessenta. Penalidades mais graves exigem PAD. O prazo de 30 dias, prorrogável por igual período (art. 145, parágrafo único), está correto.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.2.2-05"
+  },
+  {
+    "id": "1.2.5-25",
+    "topicoId": "1.2.5",
+    "enunciado": "O processo administrativo disciplinar da Lei nº 8.112/1990 desenvolve-se nas fases de instauração, com a publicação do ato que constitui a comissão, de inquérito administrativo, que compreende instrução, defesa e relatório, e de julgamento. O prazo para a conclusão do processo não excederá sessenta dias, contados da publicação do ato que constituir a comissão, admitida a sua prorrogação por igual prazo.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. São os arts. 151 e 152 da Lei nº 8.112/1990. Diferentemente da investigação preliminar, o PAD é acusatório: após a instrução, há indiciação, citação para defesa escrita em dez dias (art. 161, § 1º), relatório e julgamento.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.2.2-06"
+  },
+  {
+    "id": "1.2.5-26",
+    "topicoId": "1.2.5",
+    "textoBase": "Em processo administrativo disciplinar, a comissão ouviu cinco testemunhas sem intimar o acusado nem seu procurador. Depois, indeferiu pedido de perícia contábil formulado pela defesa, sob o fundamento genérico de que a prova seria protelatória.",
+    "enunciado": "A oitiva de testemunhas sem intimação do acusado viola o contraditório, porque lhe retira a possibilidade de acompanhar a produção da prova e de reinquiri-las. O indeferimento da perícia, por sua vez, é legítimo quando a prova for impertinente, desnecessária ou protelatória, mediante decisão fundamentada, e não com base em afirmação genérica. A ausência de advogado constituído pelo acusado também gera nulidade, por violação à ampla defesa.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. As duas primeiras afirmações estão corretas (Lei nº 8.112/1990, art. 156, caput e § 1º). O erro está na última: pela Súmula Vinculante nº 5 do STF, a falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.2.1-04"
+  },
+  {
+    "id": "1.2.5-27",
+    "topicoId": "1.2.5",
+    "textoBase": "Uma servidora relatou à ouvidoria ter sofrido assédio sexual de seu chefe. A unidade de gestão de pessoas, ao saber do relato, removeu imediatamente a servidora para outro setor, sem consultá-la, para evitar contato com o acusado.",
+    "enunciado": "A medida, embora pretenda proteger, pode configurar revitimização, por impor à pessoa que relatou o ônus da mudança. Medidas de proteção devem ser adotadas preferencialmente com a concordância da vítima e podem incluir o afastamento cautelar do acusado, que, no processo disciplinar regido pela Lei nº 8.112/1990, ocorre por até sessenta dias, prorrogáveis por igual prazo, com suspensão da remuneração no período.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O afastamento preventivo não suspende a remuneração. Remover a vítima sem consultá-la a penaliza e desencoraja relatos. O afastamento preventivo do acusado está no art. 147 da Lei nº 8.112/1990: até 60 dias, prorrogável por igual prazo, sem prejuízo da remuneração. Proteger não é concluir pela culpa: a apuração segue com garantias.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.5.1-05"
+  },
+  {
+    "id": "1.2.5-28",
+    "topicoId": "1.2.5",
+    "textoBase": "Durante PAD que apura assédio moral, a comissão verificou que o acusado, chefe da unidade, vinha convocando testemunhas para conversas reservadas e alterando escalas dos subordinados que depuseram.",
+    "enunciado": "O afastamento preventivo previsto na Lei nº 8.112/1990 pode ser determinado pela autoridade instauradora como medida cautelar, para que o acusado não venha a influir na apuração da irregularidade. A medida não tem caráter punitivo nem antecipa a conclusão do processo, e o servidor afastado continua recebendo sua remuneração.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. O art. 147 da Lei nº 8.112/1990 prevê o afastamento preventivo para que o servidor não influa na apuração, por até 60 dias prorrogáveis, sem prejuízo da remuneração. É medida de proteção da apuração e das pessoas, não sanção.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.5.1-06"
+  },
+  {
+    "id": "1.2.6-01",
+    "topicoId": "1.2.6",
+    "enunciado": "Nos termos da Lei nº 8.745/1993, o pessoal contratado por tempo determinado para atender a necessidade temporária de excepcional interesse público",
+    "alternativas": [
+      "adquire estabilidade após três anos de efetivo exercício, se aprovado em avaliação especial de desempenho.",
+      "não pode ser recontratado com base nessa lei antes de 24 meses do fim do contrato anterior, salvo exceções legais.",
+      "tem as infrações disciplinares apuradas em processo administrativo disciplinar, a ser concluído em 120 dias.",
+      "pode receber atribuições, funções ou encargos não previstos no contrato, se houver necessidade do serviço.",
+      "pode ser designado para função de confiança, desde que a título precário ou em substituição ao titular."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 9º da Lei nº 8.745/1993 proíbe que o contratado receba atribuições não previstas no contrato, seja nomeado ou designado, mesmo a título precário ou em substituição, para cargo em comissão ou função de confiança, e seja recontratado antes de 24 meses do fim do contrato anterior, salvo as exceções previstas na própria lei. As infrações são apuradas por sindicância concluída em 30 dias (art. 10), e não há estabilidade.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.4-01"
+  },
+  {
+    "id": "1.2.6-02",
+    "topicoId": "1.2.6",
+    "enunciado": "De acordo com a Lei nº 8.745/1993, a extinção do contrato por iniciativa do órgão ou da entidade contratante, decorrente de conveniência administrativa, importará",
+    "alternativas": [
+      "a ausência de qualquer indenização ao contratado, por se tratar de vínculo precário com a administração.",
+      "o pagamento ao contratado da remuneração integral correspondente a todo o período restante do contrato.",
+      "o pagamento de indenização de metade do que caberia ao contratado pelo restante do contrato.",
+      "o pagamento ao contratado de indenização correspondente a um terço do que lhe caberia até o termo final.",
+      "o pagamento de indenização equivalente a uma remuneração mensal para cada ano de duração do contrato."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. É o § 2º do art. 12 da Lei nº 8.745/1993: a extinção por conveniência administrativa gera indenização de metade do que caberia ao contratado pelo restante do contrato. Já a extinção pelo término do prazo, por iniciativa do contratado ou pela conclusão do projeto ocorre sem indenização (caput); nos dois últimos casos, deve ser comunicada com antecedência mínima de 30 dias (§ 1º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.4-02"
+  },
+  {
+    "id": "1.2.6-03",
+    "topicoId": "1.2.6",
+    "enunciado": "Um profissional teve contrato temporário de 12 meses com o Ministério da Saúde, nos termos da Lei nº 8.745/1993, e não se enquadra nas exceções legais. Segundo a lei, com a redação dada pela Lei nº 15.367/2026, ele poderá ser novamente contratado com base nessa lei depois de decorridos, contados do encerramento do contrato,",
+    "alternativas": [
+      "6 meses.",
+      "12 meses.",
+      "18 meses.",
+      "24 meses.",
+      "36 meses."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. A regra geral do art. 9º, III, é a espera de 24 meses. Mas o § 1º, incluído pela Lei nº 15.367/2026, estabelece que, no contrato por período inferior a 24 meses, a nova contratação pode ocorrer depois de prazo igual ao do contrato anterior (aqui, 12 meses), observado o mínimo de 6 meses.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.4-03"
+  },
+  {
+    "id": "1.2.6-04",
+    "topicoId": "1.2.6",
+    "enunciado": "Uma pessoa trabalhou 4 meses em contratação temporária regida pela Lei nº 8.745/1993 e não se enquadra nas exceções legais. Considerando a redação dada pela Lei nº 15.367/2026, a nova contratação com base nessa lei só poderá ocorrer depois de decorridos, do encerramento do contrato anterior,",
+    "alternativas": [
+      "2 meses.",
+      "4 meses.",
+      "6 meses.",
+      "12 meses.",
+      "24 meses."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Pelo art. 9º, § 1º, da Lei nº 8.745/1993, no contrato inferior a 24 meses a recontratação pode ocorrer após prazo igual ao do contrato anterior (I), mas deve observar o prazo mínimo de 6 meses do encerramento (II). Como 4 meses é menos que o mínimo, vale o piso de 6 meses.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.4-04"
+  },
+  {
+    "id": "1.2.6-05",
+    "topicoId": "1.2.6",
+    "enunciado": "Um analista contratado temporariamente nos termos da Lei nº 8.745/1993 foi orientado pela chefia a assumir, de forma permanente, atribuições de outro cargo, não previstas em seu contrato. Segundo a lei, essa orientação",
+    "alternativas": [
+      "é válida por até seis meses, prazo após o qual a mudança deve ser formalizada em aditivo.",
+      "é ilegal apenas se as novas atribuições forem de nível superior ao do cargo contratado.",
+      "é válida, se houver necessidade do serviço e o contratado concordar por escrito com a mudança.",
+      "é válida, desde que o contratado receba gratificação correspondente às novas atribuições.",
+      "é ilegal, pois o contratado não pode receber atribuições, funções ou encargos não previstos no contrato."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 9º, I, da Lei nº 8.745/1993 proíbe que o pessoal contratado receba atribuições, funções ou encargos não previstos no respectivo contrato. A contratação temporária é vinculada à necessidade que a justificou.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.4-05"
+  },
+  {
+    "id": "1.2.6-06",
+    "topicoId": "1.2.6",
+    "enunciado": "Durante as férias do titular de uma função de confiança, a administração pretende designar, em substituição, um servidor contratado temporariamente com base na Lei nº 8.745/1993. Essa designação",
+    "alternativas": [
+      "é permitida, desde que o período de substituição não ultrapasse trinta dias no mesmo ano.",
+      "é vedada apenas para cargos em comissão, sendo admitida para as funções de confiança.",
+      "é permitida, por se tratar de substituição eventual e não de designação definitiva para a função.",
+      "é permitida, se o contratado tiver mais de um ano de contrato e avaliação de desempenho positiva.",
+      "é vedada, pois o contratado não pode ser designado, nem em substituição, para função de confiança."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 9º, II, da Lei nº 8.745/1993 veda ao contratado ser nomeado ou designado, ainda que a título precário ou em substituição, para cargo em comissão ou função de confiança. A substituição eventual também está proibida.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.4-06"
+  },
+  {
+    "id": "1.2.6-07",
+    "topicoId": "1.2.6",
+    "enunciado": "Um profissional contratado temporariamente pela Lei nº 8.745/1993 decidiu deixar o contrato antes do prazo final. Segundo a lei, a extinção do contrato por iniciativa do contratado",
+    "alternativas": [
+      "gera ao contratado indenização de metade do que lhe caberia pelo restante do contrato.",
+      "ocorre sem direito a indenização e deve ser comunicada com antecedência mínima de trinta dias.",
+      "depende de autorização do Ministro de Estado, sem a qual o contrato não se extingue.",
+      "obriga o contratado a indenizar a administração pelo valor integral do restante do contrato.",
+      "ocorre de imediato, sem necessidade de comunicação prévia e sem qualquer indenização."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 12 extingue o contrato sem indenização pelo término do prazo, por iniciativa do contratado ou pela conclusão do projeto, e o § 1º exige comunicação com antecedência mínima de trinta dias nos casos de iniciativa do contratado e de conclusão do projeto. A indenização de metade só cabe na extinção por conveniência administrativa (§ 2º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.4-07"
+  },
+  {
+    "id": "1.2.6-08",
+    "topicoId": "1.2.6",
+    "enunciado": "Conforme a Lei nº 8.745/1993, o tempo de serviço prestado em virtude de contratação temporária nela fundamentada",
+    "alternativas": [
+      "será contado para todos os efeitos.",
+      "será contado apenas se o contrato tiver duração superior a dois anos.",
+      "não será contado para nenhum efeito, por se tratar de vínculo precário.",
+      "será contado apenas para fins de aposentadoria no regime próprio da União.",
+      "será contado somente para fins de estabilidade em futuro cargo efetivo."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 16 da Lei nº 8.745/1993 dispõe que o tempo de serviço prestado em virtude de contratação temporária será contado para todos os efeitos. Isso não se confunde com estabilidade, que é própria de servidores efetivos aprovados em concurso (art. 41 da CF).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.4-08"
+  },
+  {
+    "id": "1.2.7-01",
+    "topicoId": "1.2.7",
+    "enunciado": "Nos termos da Lei nº 12.813/2013, a ocorrência de conflito de interesses independe da existência de lesão ao patrimônio público e do recebimento de qualquer vantagem ou ganho pelo agente público ou por terceiro.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 4º, § 2º, da Lei nº 12.813/2013. O conflito de interesses é a situação de risco em si (art. 3º, I: confronto entre interesses públicos e privados que possa comprometer o interesse coletivo ou influenciar de maneira imprópria o desempenho da função), e não exige dano consumado.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.1-01"
+  },
+  {
+    "id": "1.2.7-02",
+    "topicoId": "1.2.7",
+    "enunciado": "Segundo a Lei nº 12.813/2013, em caso de dúvida sobre como prevenir conflito de interesses, o agente público deve abster-se de consultar os órgãos competentes e decidir por conta própria, para não expor informações privilegiadas.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 4º, § 1º, determina que, havendo dúvida, o agente deve consultar a Comissão de Ética Pública ou a CGU, conforme o caso. A consulta é medida de prevenção prevista em lei e pode ser feita pelo Sistema Eletrônico de Prevenção de Conflito de Interesses (SeCI).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.1-02"
+  },
+  {
+    "id": "1.2.7-03",
+    "topicoId": "1.2.7",
+    "enunciado": "Configura conflito de interesses no exercício do cargo praticar ato em benefício de interesse de pessoa jurídica de que participe o agente público, seu cônjuge, companheiro ou parentes, consanguíneos ou afins, em linha reta ou colateral, até o terceiro grau, e que possa ser por ele beneficiada ou influir em seus atos de gestão.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É a hipótese do art. 5º, IV, da Lei nº 12.813/2013. Outras hipóteses do art. 5º incluem divulgar informação privilegiada, exercer atividade que implique prestação de serviços a quem tenha interesse em decisão do agente e receber presente de quem tenha interesse em sua decisão, fora dos limites regulamentares.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.1-03"
+  },
+  {
+    "id": "1.2.7-04",
+    "topicoId": "1.2.7",
+    "enunciado": "De acordo com a Lei nº 12.813/2013, compete exclusivamente à Comissão de Ética Pública fiscalizar e avaliar conflitos de interesses de todos os agentes públicos do Poder Executivo federal.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 8º divide as competências: a Comissão de Ética Pública atua em relação aos ocupantes dos cargos de alta administração listados no art. 2º (ministros, cargos de natureza especial, dirigentes de autarquias e estatais e cargos em comissão de nível mais elevado), e a CGU em relação aos demais agentes. Pelo art. 10, os arts. 4º e 5º se estendem a todos os agentes públicos do Executivo federal.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.1-04"
+  },
+  {
+    "id": "1.2.7-05",
+    "topicoId": "1.2.7",
+    "textoBase": "Uma servidora que integra comissão de planejamento de contratação de software recebe proposta para, depois de deixar o cargo, assumir diretoria em empresa do mesmo ramo, que pretende participar da licitação.",
+    "enunciado": "Conforme a Lei nº 12.813/2013, configura conflito de interesses, após o exercício do cargo, aceitar cargo de administrador ou conselheiro em pessoa jurídica que desempenhe atividade relacionada à área de competência do cargo ocupado, no período de doze meses contado da dispensa ou exoneração, salvo quando expressamente autorizado pela Comissão de Ética Pública ou pela Controladoria-Geral da União, conforme o caso.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 6º, II, da Lei nº 12.813/2013 fixa a quarentena em seis meses, e não doze. O restante está correto (alínea b), inclusive a autorização, da CEP ou da CGU, conforme o cargo. Enquanto está no cargo, a servidora deve comunicar a proposta e se afastar da contratação, porque negociar emprego com interessado já é situação de conflito.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.1-05"
+  },
+  {
+    "id": "1.2.7-06",
+    "topicoId": "1.2.7",
+    "enunciado": "Conforme a Lei nº 12.813/2013, configura conflito de interesses no exercício do cargo, entre outras situações, praticar ato em benefício de interesse de pessoa jurídica de que participe o agente público, seu cônjuge, companheiro ou parentes, consanguíneos ou afins, em linha reta ou colateral, até o terceiro grau, e que possa ser por ele beneficiada ou influir em seus atos de gestão. A ocorrência de conflito de interesses independe da existência de lesão ao patrimônio público.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 5º, IV, e parágrafo único, da Lei nº 12.813/2013. O conflito se configura sem lesão ao erário e sem recebimento de vantagem: o que a lei protege é a imparcialidade e a confiança na decisão pública.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.1-06"
+  },
+  {
+    "id": "1.2.7-07",
+    "topicoId": "1.2.7",
+    "textoBase": "Um analista técnico de nível superior de um ministério quer saber se pode prestar consultoria, nas horas vagas, a uma associação privada do setor em que atua.",
+    "enunciado": "Nos termos da Lei nº 12.813/2013, as consultas sobre conflito de interesses dos ocupantes de cargos de ministro, de natureza especial e de alta direção são avaliadas pela Comissão de Ética Pública. Nos demais casos, como o do analista, a competência é da comissão de ética setorial do respectivo órgão, a quem a consulta deve ser dirigida por meio do sistema eletrônico próprio.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A competência da CEP para a alta administração (art. 8º, caput) está correta. Nos demais casos, a competência é da Controladoria-Geral da União (art. 8º, parágrafo único), e não das comissões de ética setoriais. A consulta e o pedido de autorização são feitos pelo SeCI.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.3.3.1-07"
+  },
+  {
+    "id": "1.2.8-01",
+    "topicoId": "1.2.8",
+    "enunciado": "São modalidades de licitação previstas na Lei nº 14.133/2021:",
+    "alternativas": [
+      "concorrência, tomada de preços, convite, concurso e leilão.",
+      "pregão, concorrência, concurso, leilão e diálogo competitivo.",
+      "pregão, concorrência, convite, leilão e credenciamento.",
+      "concorrência, concurso, leilão, registro de preços e diálogo competitivo.",
+      "pregão, tomada de preços, concurso, leilão e manifestação de interesse."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 28 da Lei nº 14.133/2021 prevê cinco modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo, vedadas a criação de outras e a combinação delas. Tomada de preços e convite eram modalidades da Lei nº 8.666/1993. Credenciamento, registro de preços e manifestação de interesse são procedimentos auxiliares (art. 78), não modalidades.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-01"
+  },
+  {
+    "id": "1.2.8-02",
+    "topicoId": "1.2.8",
+    "enunciado": "Segundo a Lei nº 14.133/2021, a fase de habilitação do processo de licitação ocorre, em regra,",
+    "alternativas": [
+      "depois da fase recursal, sem possibilidade de inversão, mesmo que haja previsão no edital.",
+      "antes da apresentação das propostas, sendo vedada a inversão dessa ordem pelo edital, ainda que por ato motivado.",
+      "depois da homologação, como condição para a assinatura do contrato com o licitante vencedor.",
+      "depois do julgamento, admitida a inversão por ato motivado, com previsão expressa no edital.",
+      "antes da fase preparatória, para a formação do cadastro dos licitantes interessados no certame."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 17 da Lei nº 14.133/2021 ordena as fases: preparatória, divulgação do edital, apresentação de propostas e lances, julgamento, habilitação, recursal e homologação. O § 1º permite que a habilitação anteceda as propostas e o julgamento, por ato motivado que explicite os benefícios e com previsão expressa no edital. Na Lei nº 8.666/1993, a regra era o inverso.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-02"
+  },
+  {
+    "id": "1.2.8-03",
+    "topicoId": "1.2.8",
+    "enunciado": "NÃO figura entre os princípios expressamente enumerados no art. 5º da Lei nº 14.133/2021:",
+    "alternativas": [
+      "competitividade.",
+      "adjudicação compulsória.",
+      "planejamento.",
+      "desenvolvimento nacional sustentável.",
+      "segregação de funções."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 5º lista, entre outros, legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade, igualdade, planejamento, transparência, eficácia, segregação de funções, motivação, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável. A adjudicação compulsória é construção doutrinária, não consta do rol.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-03"
+  },
+  {
+    "id": "1.2.8-04",
+    "topicoId": "1.2.8",
+    "enunciado": "Um órgão federal designou como agente de contratação um ocupante de cargo em comissão sem vínculo efetivo com a administração. À luz da Lei nº 14.133/2021, essa designação",
+    "alternativas": [
+      "é regular, pois qualquer pessoa da confiança da autoridade competente pode conduzir a licitação.",
+      "é regular, se a designação for publicada no diário oficial com antecedência de trinta dias.",
+      "é irregular apenas se a licitação for na modalidade concorrência, sendo livre no pregão eletrônico.",
+      "é regular, desde que o comissionado tenha formação superior em direito ou em administração.",
+      "é irregular, pois o agente deve ser servidor efetivo ou empregado público dos quadros permanentes."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 8º da Lei nº 14.133/2021 exige que o agente de contratação seja designado pela autoridade competente entre servidores efetivos ou empregados públicos dos quadros permanentes da administração. Ele conduz o certame até a homologação, auxiliado por equipe de apoio.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-04"
+  },
+  {
+    "id": "1.2.8-05",
+    "topicoId": "1.2.8",
+    "enunciado": "Segundo a Lei nº 14.133/2021, o agente de contratação, auxiliado por equipe de apoio,",
+    "alternativas": [
+      "responderá individualmente pelos atos que praticar, salvo quando induzido a erro pela equipe.",
+      "não responde pelos atos do certame, cuja responsabilidade é exclusiva da autoridade que o designou.",
+      "responderá apenas pelos atos praticados após a homologação, e não pelos anteriores a ela.",
+      "responderá solidariamente com toda a equipe por qualquer ato praticado no certame licitatório.",
+      "transfere à equipe de apoio a responsabilidade por todas as decisões tomadas na licitação."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. É o § 1º do art. 8º da Lei nº 14.133/2021: o agente de contratação será auxiliado por equipe de apoio e responderá individualmente pelos atos que praticar, salvo quando induzido a erro pela atuação da equipe.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-05"
+  },
+  {
+    "id": "1.2.8-06",
+    "topicoId": "1.2.8",
+    "enunciado": "Conforme a Lei nº 14.133/2021, constitui objetivo do processo licitatório",
+    "alternativas": [
+      "dispensar o tratamento isonômico entre os licitantes quando houver urgência na contratação.",
+      "evitar contratações com sobrepreço ou com preços manifestamente inexequíveis e o superfaturamento.",
+      "assegurar a contratação do licitante com sede no ente contratante, em qualquer hipótese.",
+      "restringir a competição aos licitantes que já contrataram com o órgão em exercícios anteriores.",
+      "garantir a contratação pelo menor preço nominal, desconsiderado o ciclo de vida do objeto."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 11 lista como objetivos: selecionar a proposta mais vantajosa, inclusive quanto ao ciclo de vida do objeto (I); assegurar tratamento isonômico e justa competição (II); evitar sobrepreço, preços inexequíveis e superfaturamento (III); e incentivar a inovação e o desenvolvimento nacional sustentável (IV).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-06"
+  },
+  {
+    "id": "1.2.8-07",
+    "topicoId": "1.2.8",
+    "enunciado": "Uma prefeitura pretende realizar licitação na forma presencial, embora disponha de sistema eletrônico. Segundo a Lei nº 14.133/2021, as licitações serão realizadas",
+    "alternativas": [
+      "obrigatoriamente na forma presencial, vedada a forma eletrônica nos municípios de pequeno porte.",
+      "exclusivamente na forma eletrônica, vedada a forma presencial em qualquer hipótese.",
+      "na forma escolhida livremente pelo agente de contratação, dispensada qualquer motivação.",
+      "preferencialmente na forma eletrônica, admitida a presencial motivada, com sessão registrada em ata e gravada.",
+      "na forma presencial sempre que o valor for inferior ao limite de dispensa, sem gravação."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O § 2º do art. 17 da Lei nº 14.133/2021 determina que as licitações sejam realizadas preferencialmente sob a forma eletrônica, admitida a forma presencial desde que motivada, devendo a sessão pública ser registrada em ata e gravada em áudio e vídeo.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-07"
+  },
+  {
+    "id": "1.2.8-08",
+    "topicoId": "1.2.8",
+    "enunciado": "NÃO constitui critério de julgamento das propostas previsto na Lei nº 14.133/2021:",
+    "alternativas": [
+      "melhor prazo de entrega.",
+      "melhor técnica ou conteúdo artístico.",
+      "maior desconto.",
+      "maior retorno econômico.",
+      "técnica e preço."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 33 prevê seis critérios: menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance (no leilão) e maior retorno econômico. O prazo de entrega pode ser condição do edital, mas não é critério de julgamento.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-08"
+  },
+  {
+    "id": "1.2.8-09",
+    "topicoId": "1.2.8",
+    "enunciado": "Conforme a Lei nº 14.133/2021, o pregão é a modalidade de licitação",
+    "alternativas": [
+      "destinada à alienação de bens imóveis da administração a quem oferecer o maior lance.",
+      "destinada à escolha de trabalho técnico, científico ou artístico, mediante prêmio ao vencedor.",
+      "em que a administração dialoga com licitantes pré-selecionados para desenvolver soluções inovadoras.",
+      "facultativa para obras de engenharia de grande vulto, com julgamento por técnica e preço.",
+      "obrigatória para aquisição de bens e serviços comuns, com julgamento por menor preço ou maior desconto."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 6º, XLI, define o pregão como modalidade obrigatória para aquisição de bens e serviços comuns, com julgamento por menor preço ou maior desconto. As demais alternativas descrevem o leilão (XL), o concurso (XXXIX) e o diálogo competitivo (XLII).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-09"
+  },
+  {
+    "id": "1.2.8-10",
+    "topicoId": "1.2.8",
+    "enunciado": "Um órgão federal pretende alienar veículos inservíveis de sua frota. Segundo a Lei nº 14.133/2021, a modalidade de licitação adequada é o(a)",
+    "alternativas": [
+      "pregão, pelo critério de menor preço.",
+      "concorrência, pelo critério de técnica e preço.",
+      "diálogo competitivo, com propostas finais.",
+      "concurso, com prêmio ao vencedor.",
+      "leilão, a quem oferecer o maior lance."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 6º, XL, define o leilão como modalidade para alienação de bens imóveis ou de bens móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance. O critério de julgamento correspondente é o maior lance (art. 33, V).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-10"
+  },
+  {
+    "id": "1.2.8-11",
+    "topicoId": "1.2.8",
+    "enunciado": "Segundo a Lei nº 14.133/2021, a modalidade diálogo competitivo é restrita a contratações em que a administração vise a contratar objeto que envolva, entre outras condições,",
+    "alternativas": [
+      "inovação tecnológica ou técnica e impossibilidade de definir com precisão as especificações.",
+      "alienação de imóveis, com avaliação prévia e definição do lance mínimo pela comissão.",
+      "obras comuns de engenharia de pequeno valor, com projeto básico já aprovado pelo órgão.",
+      "bens comuns de pronta entrega, com especificações usuais de mercado e preço de referência conhecido.",
+      "serviços de manutenção predial rotineiros, com especificações padronizadas e preço tabelado."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 32, I, restringe o diálogo competitivo a objetos que envolvam inovação tecnológica ou técnica, impossibilidade de atender à necessidade sem adaptar soluções disponíveis no mercado e impossibilidade de definir as especificações com precisão. Bens e serviços comuns são objeto de pregão.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-11"
+  },
+  {
+    "id": "1.2.8-12",
+    "topicoId": "1.2.8",
+    "enunciado": "Segundo a Lei nº 14.133/2021, ao final da fase preparatória, o processo licitatório seguirá para o órgão de assessoramento jurídico da administração, que realizará",
+    "alternativas": [
+      "a escolha da modalidade, cabendo ao agente de contratação apenas executá-la.",
+      "controle prévio de legalidade, mediante análise jurídica da contratação.",
+      "o julgamento das propostas e a habilitação do licitante vencedor do certame.",
+      "a fiscalização da execução do contrato, com aplicação das sanções cabíveis.",
+      "a homologação do resultado e a adjudicação do objeto ao licitante vencedor."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 53 da Lei nº 14.133/2021 determina que, ao final da fase preparatória, o processo siga ao órgão de assessoramento jurídico para controle prévio de legalidade, mediante análise jurídica da contratação. Julgamento, habilitação e homologação são fases posteriores do art. 17.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-12"
+  },
+  {
+    "id": "1.2.8-13",
+    "topicoId": "1.2.8",
+    "enunciado": "Um hospital federal precisa adquirir um equipamento que só pode ser fornecido por um único representante comercial exclusivo no País. Nos termos da Lei nº 14.133/2021, trata-se de hipótese de",
+    "alternativas": [
+      "licitação obrigatória na modalidade pregão, pelo menor preço.",
+      "dispensa de licitação, por se tratar de compra de pequeno valor.",
+      "licitação obrigatória na modalidade concurso, com prêmio ao vencedor.",
+      "inexigibilidade de licitação, por inviabilidade de competição.",
+      "dispensa de licitação, por se tratar de situação de emergência."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 74 torna inexigível a licitação quando inviável a competição, em especial na aquisição de bens que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos (I). Na inexigibilidade, a competição é impossível; na dispensa (art. 75), ela é possível, mas a lei autoriza não licitar.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-13"
+  },
+  {
+    "id": "1.2.8-14",
+    "topicoId": "1.2.8",
+    "enunciado": "Há oito meses, um órgão realizou licitação em que não surgiram interessados. Mantidas todas as condições do edital, pretende agora contratar diretamente. Segundo a Lei nº 14.133/2021, essa contratação",
+    "alternativas": [
+      "é hipótese de licitação inexigível.",
+      "é vedada, exigindo-se nova licitação.",
+      "só é possível na modalidade diálogo competitivo.",
+      "é hipótese de licitação dispensável.",
+      "depende de autorização do Tribunal de Contas."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 75, III, 'a', torna dispensável a licitação para contratação que mantenha todas as condições de edital de licitação realizada há menos de um ano, quando nela não surgiram licitantes interessados ou não foram apresentadas propostas válidas. É a chamada licitação deserta.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-14"
+  },
+  {
+    "id": "1.2.8-15",
+    "topicoId": "1.2.8",
+    "enunciado": "Um órgão firmou contrato de serviço contínuo de limpeza com prazo inicial de 5 anos. Segundo a Lei nº 14.133/2021, esse contrato poderá ser prorrogado sucessivamente, desde que previsto em edital e atestada a vantajosidade, respeitada a vigência máxima de",
+    "alternativas": [
+      "5 anos.",
+      "6 anos.",
+      "8 anos.",
+      "10 anos.",
+      "15 anos."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. O art. 106 permite contratos de até 5 anos para serviços e fornecimentos contínuos, e o art. 107 admite prorrogações sucessivas, respeitada a vigência máxima decenal, desde que previstas no edital e atestado que as condições e os preços permanecem vantajosos.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-15"
+  },
+  {
+    "id": "1.2.8-16",
+    "topicoId": "1.2.8",
+    "enunciado": "NÃO constitui sanção administrativa prevista na Lei nº 14.133/2021:",
+    "alternativas": [
+      "suspensão temporária de participação em licitação.",
+      "impedimento de licitar e contratar.",
+      "multa.",
+      "advertência.",
+      "declaração de inidoneidade para licitar ou contratar."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 156 prevê quatro sanções: advertência, multa, impedimento de licitar e contratar e declaração de inidoneidade. A 'suspensão temporária de participação em licitação' era sanção da Lei nº 8.666/1993 e foi substituída pelo impedimento de licitar e contratar.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-16"
+  },
+  {
+    "id": "1.2.8-17",
+    "topicoId": "1.2.8",
+    "enunciado": "Segundo a Lei nº 14.133/2021, a multa aplicada ao responsável por infração administrativa, calculada na forma do edital ou do contrato, não poderá ser",
+    "alternativas": [
+      "inferior a 1% nem superior a 10% do valor do contrato.",
+      "inferior a 0,5% nem superior a 30% do valor do contrato.",
+      "superior a 2% do valor do contrato, sem limite mínimo.",
+      "inferior a 5% nem superior a 50% do valor do contrato.",
+      "inferior a 10% nem superior a 100% do valor do contrato."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O § 3º do art. 156 da Lei nº 14.133/2021 fixa a multa entre 0,5% e 30% do valor do contrato licitado ou celebrado com contratação direta, aplicável a qualquer das infrações do art. 155.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-17"
+  },
+  {
+    "id": "1.2.8-18",
+    "topicoId": "1.2.8",
+    "enunciado": "Uma empresa recebeu a sanção de impedimento de licitar e contratar, aplicada por um município. Nos termos da Lei nº 14.133/2021, essa sanção a impedirá de licitar ou contratar",
+    "alternativas": [
+      "apenas com o órgão que aplicou a sanção, pelo prazo de 1 ano.",
+      "com a União, os estados e os municípios, por prazo indeterminado.",
+      "com o município que a aplicou, por no mínimo 5 anos e no máximo 10.",
+      "com a administração de todos os entes federativos, por no mínimo 6 anos.",
+      "com a administração direta e indireta do município que a aplicou, por até 3 anos."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. Pelo § 4º do art. 156, o impedimento de licitar e contratar alcança a administração direta e indireta do ente federativo que aplicou a sanção, pelo prazo máximo de 3 anos. Já a declaração de inidoneidade alcança todos os entes federativos, pelo prazo de 3 a 6 anos (§ 5º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.1-18"
+  },
+  {
+    "id": "1.2.8-19",
+    "topicoId": "1.2.8",
+    "textoBase": "Uma construtora venceu licitação de obra de grande vulto e assinou o contrato em março. Ela ainda não possui programa de integridade.",
+    "enunciado": "Segundo a Lei nº 14.133/2021, nas contratações de obras, serviços e fornecimentos de grande vulto, o edital deverá prever a obrigatoriedade de implantação de programa de integridade pelo licitante vencedor, no prazo de um ano, contado da celebração do contrato. O desenvolvimento de programa de integridade é também critério de desempate entre propostas.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O prazo previsto no art. 25, § 4º, da Lei nº 14.133/2021 é de seis meses contados da celebração do contrato. O programa de integridade como critério de desempate (art. 60, IV) está correto.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.1.4.1-06"
+  },
+  {
+    "id": "1.2.8-20",
+    "topicoId": "1.2.8",
+    "enunciado": "Na Lei nº 14.133/2021, o estudo técnico preliminar é documento constitutivo da primeira etapa do planejamento de uma contratação, que caracteriza o interesse público envolvido e a sua melhor solução.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É a definição do art. 6º, XX, da Lei nº 14.133/2021. O ETP dá base ao anteprojeto, ao termo de referência ou ao projeto básico, caso se conclua pela viabilidade da contratação.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/3.4.5.1-01"
+  },
+  {
+    "id": "1.2.8-21",
+    "topicoId": "1.2.8",
+    "enunciado": "Na Lei nº 14.133/2021, o estudo técnico preliminar é documento constitutivo da primeira etapa do planejamento da contratação, que caracteriza o interesse público envolvido e a sua melhor solução. Ele deve conter, entre outros elementos, a descrição da necessidade, a estimativa das quantidades e do valor e o posicionamento conclusivo sobre a adequação da contratação. O estudo é elaborado após a publicação do edital, para subsidiar a fase de julgamento das propostas.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A definição (art. 6º, XX) e o conteúdo mínimo (art. 18, § 2º) estão corretos. O ETP é a primeira etapa do planejamento, anterior ao termo de referência e ao edital, e subsidia a elaboração destes. Elaborá-lo depois do edital inverte a lógica da fase preparatória.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/3.4.5.1-04"
+  },
+  {
+    "id": "1.2.8-22",
+    "topicoId": "1.2.8",
+    "enunciado": "Na Lei nº 14.133/2021, a execução do contrato deve ser acompanhada e fiscalizada por um ou mais fiscais do contrato, representantes da administração especialmente designados.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 117 da Lei nº 14.133/2021. O fiscal anota as ocorrências e determina a regularização de falhas, e a lei admite contratar terceiros para assistir e subsidiar o fiscal.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/3.4.5.5-01"
+  },
+  {
+    "id": "1.2.8-23",
+    "topicoId": "1.2.8",
+    "textoBase": "Em contrato de manutenção evolutiva de software, o fiscal técnico verificou as entregas de uma ordem de serviço, e a empresa apresentou nota fiscal.",
+    "enunciado": "Segundo a Lei nº 14.133/2021, o objeto do contrato será recebido provisoriamente pelo responsável por seu acompanhamento e fiscalização e definitivamente por servidor ou comissão designada pela autoridade competente, mediante termo detalhado que comprove o atendimento das exigências contratuais. A lei determina, ainda, que os pagamentos observem, como regra, a ordem cronológica para cada fonte diferenciada de recursos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 140, I, a e b, da Lei nº 14.133/2021 (recebimento provisório e definitivo) e o art. 141 (ordem cronológica dos pagamentos por fonte de recursos, com exceções justificadas). Os níveis de serviço e as glosas apurados na fiscalização afetam o valor a pagar.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/3.4.5.5-04"
+  },
+  {
+    "id": "1.2.8-24",
+    "topicoId": "1.2.8",
+    "enunciado": "Nos termos da Lei nº 14.133/2021, nas contratações que contemplem o desenvolvimento de programas de computador, o autor deve ceder à Administração os direitos patrimoniais, o que inclui o fornecimento do código-fonte e da documentação pertinente. Cláusulas de portabilidade dos dados e plano de transição ao término do contrato reduzem a dependência do fornecedor. Por envolver bem imaterial, a cessão dos direitos patrimoniais é dispensada nas contratações de desenvolvimento de software, cabendo à Administração exigi-la por cláusula específica em cada caso.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. As duas primeiras frases estão corretas, e a terceira contradiz a primeira. O art. 93 impõe a cessão como regra; a Administração pode deixar de exigi-la quando a contratação envolver atividade de pesquisa e desenvolvimento de caráter científico, tecnológico ou de inovação (art. 93, § 2º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/3.4.5.6-05"
+  },
+  {
+    "id": "1.2.9-01",
+    "topicoId": "1.2.9",
+    "enunciado": "Nos termos da Lei nº 13.460/2017, que dispõe sobre a defesa dos direitos dos usuários dos serviços públicos, a ouvidoria encaminhará a decisão administrativa final ao usuário no prazo de",
+    "alternativas": [
+      "30 dias, prorrogável de forma justificada uma única vez, por igual período.",
+      "20 dias, prorrogável por mais 10 dias, mediante justificativa expressa.",
+      "60 dias, prorrogável uma vez por mais 30 dias, a critério da autoridade.",
+      "15 dias, improrrogável, sob pena de responsabilização do agente.",
+      "30 dias, prorrogável sucessivamente enquanto durar a apuração dos fatos."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. É o prazo do art. 16 da Lei nº 13.460/2017: 30 dias, prorrogáveis de forma justificada uma única vez, por igual período. Não confunda com a Lei de Acesso à Informação (Lei nº 12.527/2011), que fixa 20 dias, prorrogáveis por mais 10, para responder a pedidos de acesso a informação.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.2-01"
+  },
+  {
+    "id": "1.2.9-02",
+    "topicoId": "1.2.9",
+    "enunciado": "Para os fins da Lei nº 13.460/2017, consideram-se manifestações dos usuários de serviços públicos",
+    "alternativas": [
+      "reclamações, denúncias, sugestões, elogios e demais pronunciamentos dos usuários.",
+      "os recursos administrativos contra decisões finais, julgados pela ouvidoria em última instância.",
+      "apenas as reclamações formais, protocoladas por escrito e com firma reconhecida em cartório.",
+      "as petições judiciais contra o Estado, encaminhadas pela ouvidoria à advocacia pública do ente.",
+      "somente as denúncias de corrupção, vedado o registro de elogios e sugestões pelos usuários."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 2º, V, define manifestações como reclamações, denúncias, sugestões, elogios e demais pronunciamentos de usuários sobre a prestação de serviços públicos e a conduta dos agentes. Elas podem ser feitas por meio eletrônico, por correspondência ou verbalmente, reduzidas a termo (art. 10, § 4º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.2-02"
+  },
+  {
+    "id": "1.2.9-03",
+    "topicoId": "1.2.9",
+    "enunciado": "Um usuário entregou ao servidor do posto de atendimento a cópia de um documento, apresentando também o original. O servidor exigiu, ainda assim, cópia autenticada em cartório e reconhecimento de firma. À luz da Lei nº 13.460/2017, a exigência",
+    "alternativas": [
+      "é indevida, pois o próprio agente autentica a cópia à vista do original, vedado exigir firma salvo dúvida.",
+      "é indevida apenas quanto à firma, sendo sempre obrigatória a autenticação da cópia em cartório.",
+      "é devida, desde que o servidor justifique a exigência por escrito no próprio processo administrativo.",
+      "é devida, pois a autenticação em cartório é a regra para todos os documentos apresentados à administração.",
+      "é devida, pois a presunção de boa-fé não se aplica a documentos apresentados em cópia simples."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 5º, IX, da Lei nº 13.460/2017 manda que a autenticação seja feita pelo próprio agente público, à vista dos originais, vedada a exigência de reconhecimento de firma, salvo dúvida de autenticidade. A presunção de boa-fé do usuário também é diretriz expressa (art. 5º, II).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.2-03"
+  },
+  {
+    "id": "1.2.9-04",
+    "topicoId": "1.2.9",
+    "enunciado": "Na recepção de uma unidade de atendimento, sem agendamento e sem casos de urgência, chegam, nesta ordem, um homem de 40 anos, uma lactante e uma pessoa com deficiência. Segundo a Lei nº 13.460/2017,",
+    "alternativas": [
+      "a prioridade depende de comprovação documental da condição, sem a qual vale a ordem de chegada.",
+      "a prioridade só se aplica a idosos com mais de 80 anos, e os demais seguem a ordem de chegada.",
+      "cabe ao servidor escolher livremente a ordem de atendimento, conforme a complexidade de cada caso.",
+      "o atendimento segue estritamente a ordem de chegada, sem qualquer prioridade, em respeito à igualdade.",
+      "segue-se a ordem de chegada, asseguradas as prioridades da lactante e da pessoa com deficiência."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 5º, III, prevê atendimento por ordem de chegada, ressalvados casos de urgência e de agendamento, asseguradas as prioridades legais às pessoas com deficiência, aos idosos, às gestantes, às lactantes e às pessoas acompanhadas por crianças de colo.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.2-04"
+  },
+  {
+    "id": "1.2.9-05",
+    "topicoId": "1.2.9",
+    "enunciado": "Uma concessionária pretende suspender, por inadimplemento, o fornecimento de um serviço público a um usuário a partir de uma sexta-feira. Nos termos da Lei nº 13.460/2017, essa suspensão",
+    "alternativas": [
+      "é vedada, pois a suspensão por inadimplemento não pode começar em sexta, sábado, domingo, feriado ou véspera.",
+      "é permitida, desde que o usuário seja comunicado no mesmo dia, por qualquer meio de comunicação.",
+      "depende de autorização judicial prévia, por se tratar de serviço essencial prestado ao usuário.",
+      "é permitida em qualquer dia da semana, pois o inadimplemento autoriza a suspensão imediata do serviço.",
+      "é vedada apenas aos domingos e feriados nacionais, podendo ocorrer normalmente às sextas-feiras."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O parágrafo único do art. 6º, incluído pela Lei nº 14.015/2020, veda a suspensão por inadimplemento que se inicie na sexta-feira, no sábado ou no domingo, em feriado ou no dia anterior a feriado. A lei também exige comunicação prévia do desligamento (art. 5º, XVI, e art. 6º, VII).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.2-05"
+  },
+  {
+    "id": "1.2.9-06",
+    "topicoId": "1.2.9",
+    "enunciado": "Ao registrar uma reclamação na ouvidoria, um usuário foi questionado sobre os motivos que o levaram a apresentá-la e informado de que precisaria justificá-los para o registro ser aceito. Conforme a Lei nº 13.460/2017,",
+    "alternativas": [
+      "a ouvidoria pode exigir os motivos e, além disso, a autenticação dos documentos de identificação.",
+      "a exigência é válida, desde que prevista na Carta de Serviços ao Usuário do órgão ou da entidade.",
+      "a exigência é válida, pois cabe à ouvidoria filtrar as manifestações sem fundamento antes do registro.",
+      "a exigência é válida se o usuário não estiver identificado, como forma de evitar denúncias infundadas.",
+      "são vedadas exigências sobre os motivos da manifestação, e a identificação não pode inviabilizá-la."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 10 exige a identificação do requerente, mas o § 1º proíbe exigências que inviabilizem a manifestação, e o § 2º veda quaisquer exigências relativas aos motivos determinantes da apresentação. A identificação é informação pessoal protegida (§ 7º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.2-06"
+  },
+  {
+    "id": "1.2.9-07",
+    "topicoId": "1.2.9",
+    "enunciado": "Um servidor recusou-se a receber a manifestação de um usuário, alegando que o assunto não era de sua área. Nos termos da Lei nº 13.460/2017,",
+    "alternativas": [
+      "em nenhuma hipótese será recusado o recebimento de manifestações, sob pena de responsabilidade do agente.",
+      "a recusa é válida se o usuário não tiver apresentado documento de identidade com foto e CPF.",
+      "a recusa depende apenas de comunicação posterior à ouvidoria, no prazo de trinta dias.",
+      "a recusa é válida se a manifestação tiver sido feita verbalmente, sem formulário próprio.",
+      "a recusa é válida sempre que o assunto for estranho às atribuições do setor em que o servidor atua."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 11 da Lei nº 13.460/2017 é taxativo: em nenhuma hipótese será recusado o recebimento de manifestações, sob pena de responsabilidade do agente público. Se não houver ouvidoria, a manifestação pode ser apresentada diretamente ao órgão responsável pelo serviço (art. 10, § 3º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.2-07"
+  },
+  {
+    "id": "1.2.9-08",
+    "topicoId": "1.2.9",
+    "enunciado": "Segundo a Lei nº 13.460/2017, os conselhos de usuários, por meio dos quais se faz a participação no acompanhamento e na avaliação dos serviços públicos,",
+    "alternativas": [
+      "substituem as ouvidorias no recebimento e no tratamento das manifestações dos usuários.",
+      "são órgãos de controle externo, com poder de aplicar sanções aos agentes públicos responsáveis.",
+      "são compostos por servidores do órgão, remunerados por sessão, e indicados pela autoridade máxima.",
+      "são órgãos deliberativos, cujas decisões vinculam a autoridade máxima do órgão ou da entidade.",
+      "são órgãos consultivos, e a participação neles é considerada serviço relevante e sem remuneração."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O parágrafo único do art. 18 define os conselhos de usuários como órgãos consultivos, com atribuições como acompanhar e avaliar os serviços, propor melhorias e acompanhar a atuação do ouvidor. A participação é serviço relevante e não remunerado (art. 21), e o conselho pode ser consultado sobre a indicação do ouvidor (art. 20).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.2-08"
+  },
+  {
+    "id": "1.2.9-09",
+    "topicoId": "1.2.9",
+    "enunciado": "Conforme a Lei nº 13.460/2017, a avaliação continuada dos serviços públicos, que considera a satisfação do usuário e a qualidade do atendimento, será realizada por pesquisa de satisfação feita, no mínimo,",
+    "alternativas": [
+      "a cada mês.",
+      "a cada seis meses.",
+      "a cada um ano.",
+      "a cada dois anos.",
+      "a cada quatro anos."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O § 1º do art. 23 exige pesquisa de satisfação no mínimo a cada um ano, ou outro meio que garanta significância estatística. O resultado deve ser integralmente publicado no sítio do órgão, com o ranking das entidades com mais reclamações (§ 2º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.2-09"
+  },
+  {
+    "id": "1.2.9-10",
+    "topicoId": "1.2.9",
+    "enunciado": "Nos termos da Lei nº 13.460/2017, que dispõe sobre a participação, a proteção e a defesa dos direitos do usuário dos serviços públicos, a presunção de boa-fé do usuário é uma das diretrizes a serem observadas pelos agentes públicos e prestadores de serviços.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. Está no art. 5º, II, da Lei nº 13.460/2017. A presunção de boa-fé fundamenta medidas de simplificação, como dispensar reconhecimento de firma e autenticação de cópias em muitos casos.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.5.1-01"
+  },
+  {
+    "id": "1.2.9-11",
+    "topicoId": "1.2.9",
+    "enunciado": "Nos termos da Lei nº 13.460/2017, manifestações são reclamações, denúncias, sugestões, elogios e demais pronunciamentos de usuários que tenham como objeto a prestação de serviços públicos e a conduta de agentes públicos na prestação e fiscalização desses serviços.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É a definição do art. 2º, V, da Lei nº 13.460/2017 (Código de Defesa do Usuário do Serviço Público). No Executivo federal, a regulamentação inclui também a solicitação de providências.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.3.1-01"
+  },
+  {
+    "id": "1.2.9-12",
+    "topicoId": "1.2.9",
+    "enunciado": "Conforme a Lei nº 13.460/2017, a ouvidoria pode exigir do usuário a exposição dos motivos determinantes da apresentação de sua manifestação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 10, § 2º, da Lei nº 13.460/2017 veda quaisquer exigências relativas aos motivos determinantes da apresentação de manifestações perante a ouvidoria. A mesma lógica vale para os pedidos de acesso à informação na LAI.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.3.1-02"
+  },
+  {
+    "id": "1.2.9-13",
+    "topicoId": "1.2.9",
+    "enunciado": "Segundo a Lei nº 13.460/2017, a ouvidoria deverá elaborar e apresentar resposta conclusiva à manifestação do usuário no prazo de 30 dias, prorrogável de forma justificada uma única vez, por igual período.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 16 da Lei nº 13.460/2017. Não confundir com a LAI, cujo prazo é de 20 dias prorrogáveis por mais 10.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.3.1-03"
+  },
+  {
+    "id": "1.2.9-14",
+    "topicoId": "1.2.9",
+    "enunciado": "Segundo a Lei nº 13.460/2017, a ouvidoria deverá encaminhar a decisão administrativa final ao usuário no prazo de vinte dias, prorrogável de forma justificada uma única vez, por igual período. A identificação do requerente é informação pessoal protegida, e não pode ser exigida, entre outros requisitos, a comprovação de motivos para a apresentação da manifestação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O prazo é de 30 dias; 20 dias (prorrogáveis por 10) é o da LAI para pedidos de acesso. O prazo de 30 dias, prorrogável uma vez por igual período, está no art. 16 da Lei nº 13.460/2017. A proteção da identificação do requerente está no art. 10, § 7º. O art. 10, § 2º, veda exigências relativas aos motivos da manifestação.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.3.1-04"
+  },
+  {
+    "id": "1.2.9-15",
+    "topicoId": "1.2.9",
+    "enunciado": "Nos termos da Lei nº 13.460/2017, a identificação do requerente é informação pessoal protegida com restrição de acesso, nos termos da Lei de Acesso à Informação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 10, § 7º, da Lei nº 13.460/2017. A proteção da identidade é condição para que as pessoas se sintam seguras para se manifestar.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.3.2-01"
+  },
+  {
+    "id": "1.2.9-16",
+    "topicoId": "1.2.9",
+    "enunciado": "Durante o prazo de uma concessão, o poder concedente decidiu retomar o serviço por motivo de interesse público, sem que a concessionária tivesse descumprido o contrato. Segundo a Lei nº 8.987/1995, essa retomada denomina-se",
+    "alternativas": [
+      "caducidade, e depende de processo que comprove a inadimplência.",
+      "rescisão, e depende de ação judicial movida pelo concedente.",
+      "reversão, e depende do fim do prazo contratual.",
+      "anulação, e depende da comprovação de ilegalidade.",
+      "encampação, e depende de lei autorizativa específica e de indenização prévia."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. É o art. 37 da Lei nº 8.987/1995. A caducidade (art. 38) decorre da inexecução do contrato pela concessionária. A rescisão é de iniciativa da concessionária, por ação judicial, quando o concedente descumpre o contrato (art. 39). A reversão é o retorno dos bens ao poder concedente.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.10-01",
+    "topicoId": "1.2.10",
+    "enunciado": "Conforme o Decreto nº 9.094/2017, que trata da simplificação do atendimento prestado aos usuários dos serviços públicos, os órgãos e as entidades do Poder Executivo federal",
+    "alternativas": [
+      "poderão exigir dos usuários certidões e documentos que já constem de bases de dados oficiais da administração federal.",
+      "só aceitarão cópias autenticadas em cartório, vedada a conferência da cópia com o original pelo próprio servidor.",
+      "cobrarão dos usuários uma taxa pela elaboração e pela divulgação da Carta de Serviços ao Usuário do órgão.",
+      "exigirão reconhecimento de firma em todos os requerimentos apresentados pelos usuários, como forma de garantir a autenticidade dos documentos.",
+      "dispensarão o reconhecimento de firma e a autenticação de cópia de documentos expedidos no País, salvo dúvida fundada ou previsão legal."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O art. 9º do Decreto nº 9.094/2017 dispensa o reconhecimento de firma e a autenticação de cópia dos documentos expedidos no País, exceto se houver dúvida fundada quanto à autenticidade ou previsão legal, e o art. 10, § 1º, permite que o servidor faça o cotejo da cópia com o original. O decreto também proíbe exigir do usuário documentos que constem de bases de dados oficiais (art. 2º) e manda divulgar a Carta de Serviços ao Usuário (art. 11).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.3-01"
+  },
+  {
+    "id": "1.2.10-02",
+    "topicoId": "1.2.10",
+    "enunciado": "Para conceder um benefício, um órgão federal exigiu do usuário certidão que consta de base de dados oficial da administração pública federal. Segundo o Decreto nº 9.094/2017, salvo disposição legal em contrário,",
+    "alternativas": [
+      "o órgão deve obter o documento diretamente da entidade responsável pela base de dados, sem exigi-lo do usuário.",
+      "o órgão pode cobrar do usuário uma taxa pela consulta à base de dados de outra entidade federal.",
+      "o usuário deve apresentar a certidão, pois a obtenção do documento é ônus de quem requer o benefício.",
+      "o usuário deve apresentar a certidão autenticada em cartório, dispensado o reconhecimento de firma.",
+      "o órgão pode exigir a certidão do usuário, desde que lhe conceda prazo de trinta dias para apresentá-la."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 2º do Decreto nº 9.094/2017, na redação do Decreto nº 10.279/2020, manda obter diretamente da entidade responsável os documentos que constem de base de dados oficial da administração federal, vedada sua exigência do usuário, salvo disposição legal em contrário.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.3-02"
+  },
+  {
+    "id": "1.2.10-03",
+    "topicoId": "1.2.10",
+    "enunciado": "Quando não for possível obter diretamente da entidade responsável pela base de dados oficial um documento comprobatório, o Decreto nº 9.094/2017 admite que a comprovação seja feita",
+    "alternativas": [
+      "apenas por decisão judicial que reconheça a situação alegada pelo usuário do serviço público.",
+      "por testemunho de dois servidores públicos que conheçam pessoalmente o usuário do serviço.",
+      "por qualquer meio, dispensada a assinatura do usuário e sem responsabilidade pela veracidade.",
+      "exclusivamente por certidão emitida pelo cartório de registro civil do domicílio do usuário.",
+      "por declaração escrita e assinada pelo usuário, sujeito a sanções se for falsa."
+    ],
+    "gabarito": "E",
+    "comentario": "Gabarito: E. O parágrafo único do art. 3º do Decreto nº 9.094/2017 permite, nessa hipótese, a comprovação por declaração escrita e assinada pelo usuário, que, se falsa, o sujeitará às sanções administrativas, civis e penais aplicáveis. É a aplicação prática da presunção de boa-fé (art. 1º, I).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.3-03"
+  },
+  {
+    "id": "1.2.10-04",
+    "topicoId": "1.2.10",
+    "enunciado": "Um cidadão protocolou requerimento em um órgão federal que, depois, verificou não ser competente para decidir a matéria. Segundo o Decreto nº 9.094/2017, o agente público deve",
+    "alternativas": [
+      "aguardar manifestação da ouvidoria antes de adotar qualquer providência sobre o pedido.",
+      "providenciar a remessa imediata do requerimento ao órgão ou à entidade federal competente.",
+      "arquivar o requerimento e orientar o cidadão a protocolá-lo novamente no órgão competente.",
+      "devolver o requerimento ao cidadão, com a cobrança de taxa pelo serviço de protocolo.",
+      "decidir o requerimento mesmo assim, em respeito ao princípio da eficiência administrativa."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O art. 5º, III, veda a recusa de requerimentos pelo protocolo, salvo incompetência manifesta. Constatada a incompetência após o protocolo, o § 2º manda remeter imediatamente o requerimento ao órgão competente; se a remessa não for possível, o interessado deve ser comunicado (§ 3º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.3-04"
+  },
+  {
+    "id": "1.2.10-05",
+    "topicoId": "1.2.10",
+    "enunciado": "Segundo o Decreto nº 9.094/2017, com as alterações do Decreto nº 9.723/2019, para fins de acesso a informações e serviços perante órgãos e entidades do Poder Executivo federal, o número de inscrição no CPF",
+    "alternativas": [
+      "é suficiente e substitutivo para a apresentação de dados como NIT, PIS/Pasep, número da CTPS e da CNH.",
+      "só pode ser utilizado por pessoas jurídicas, exigindo-se das pessoas físicas o registro geral.",
+      "deve ser sempre acompanhado do número do título de eleitor e do certificado de reservista.",
+      "substitui apenas o número do PIS/Pasep, sendo exigidos todos os demais documentos do usuário.",
+      "não pode ser exigido dos usuários, por se tratar de dado pessoal protegido pela lei."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O art. 5º-A, incluído pelo Decreto nº 9.723/2019, torna o CPF suficiente e substitutivo para dados como NIT, PIS/Pasep, CTPS, CNH, matrícula em instituições federais de ensino, certificados militares, inscrição em conselho profissional e CadÚnico. Os formulários devem ter campo obrigatório para o CPF (§ 3º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.3-05"
+  },
+  {
+    "id": "1.2.10-06",
+    "topicoId": "1.2.10",
+    "enunciado": "Conforme o Decreto nº 9.094/2017, as exigências necessárias para o requerimento serão feitas",
+    "alternativas": [
+      "pelo órgão de controle interno, que define os documentos exigíveis em cada caso concreto.",
+      "de uma só vez ao interessado, admitida exigência posterior só em caso de dúvida superveniente.",
+      "somente após a análise de mérito, para evitar exigências desnecessárias ao usuário do serviço.",
+      "de forma gradual, à medida que o processo avança, conforme a conveniência da administração pública.",
+      "a critério do servidor responsável, que pode renová-las a cada etapa sem necessidade de justificativa."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. É o art. 6º do Decreto nº 9.094/2017. O art. 7º complementa: não será exigida prova de fato já comprovado pela apresentação de documento ou informação válida. São medidas de racionalização que evitam idas e vindas do usuário.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.3-06"
+  },
+  {
+    "id": "1.2.10-07",
+    "topicoId": "1.2.10",
+    "enunciado": "Um órgão federal constatou que a cópia de documento público apresentada por um usuário era falsificada. Segundo o Decreto nº 9.094/2017, o órgão",
+    "alternativas": [
+      "considerará não satisfeita a exigência e, em até cinco dias, comunicará o fato à autoridade competente.",
+      "aplicará diretamente ao usuário multa administrativa equivalente a dez salários mínimos.",
+      "deverá aceitar o documento, em razão da presunção de boa-fé do usuário dos serviços públicos.",
+      "comunicará o fato à autoridade competente apenas se o usuário reincidir na conduta.",
+      "deverá arquivar o processo sem qualquer comunicação, para preservar a intimidade do usuário."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O § 2º do art. 10 do Decreto nº 9.094/2017 determina que, constatada a qualquer tempo a falsificação de firma ou de cópia, o órgão considere não satisfeita a exigência documental e, em até cinco dias, dê conhecimento do fato à autoridade competente para as providências administrativas, civis e penais.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "ms-pss-2026-analista/1.3.3-07"
+  },
+  {
+    "id": "1.2.10-08",
+    "topicoId": "1.2.10",
+    "textoBase": "Para requerer um benefício, um cidadão foi orientado pelo atendente a trazer cópia autenticada em cartório do documento de identidade e procuração com firma reconhecida, embora estivesse presente no balcão com o documento original.",
+    "enunciado": "A Lei nº 13.726/2018 dispensa o reconhecimento de firma, cabendo ao agente confrontar a assinatura com a do documento de identidade ou lavrar a autenticidade quando o signatário assina em sua presença. A mesma lei mantém, contudo, a obrigatoriedade da autenticação de cópias em cartório, por ser ato privativo de tabelião, que não pode ser substituído pela conferência do servidor.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A regra sobre o reconhecimento de firma está correta (art. 3º, I). A lei também dispensa a autenticação de cópia em cartório: o próprio agente compara a cópia com o original e atesta a autenticidade (art. 3º, II). Exigir as duas coisas de quem está presente com o original contraria a lei.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.5.1-07"
+  },
+  {
+    "id": "1.2.10-09",
+    "topicoId": "1.2.10",
+    "enunciado": "A Lei nº 14.534/2023 adotou o número de inscrição no Cadastro de Pessoas Físicas como número único e suficiente para a identificação do cidadão nos bancos de dados de serviços públicos. A medida favorece a interoperabilidade entre bases e a coordenação de serviços, mas amplia a responsabilidade dos órgãos pela segurança e pelo uso adequado dos dados, nos termos da LGPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. A lei fez do CPF o identificador único nos cadastros e documentos públicos, o que facilita cruzamentos e simplifica a vida do cidadão. Por outro lado, um identificador comum amplia o efeito de vazamentos e o risco de cruzamentos indevidos, o que reforça a necessidade de controles de acesso e de finalidade.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.4.5.1-08"
+  },
+  {
+    "id": "1.2.11-01",
+    "topicoId": "1.2.11",
+    "enunciado": "Nos termos da Lei de Acesso à Informação, a observância da publicidade como preceito geral e do sigilo como exceção é uma das diretrizes que orientam o direito fundamental de acesso à informação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 3º, I, da Lei nº 12.527/2011. As demais diretrizes incluem a divulgação de informações de interesse público independentemente de solicitação, o uso de tecnologias de informação, o fomento à cultura de transparência e o desenvolvimento do controle social.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.1-01"
+  },
+  {
+    "id": "1.2.11-02",
+    "topicoId": "1.2.11",
+    "enunciado": "A transparência ativa ocorre quando o órgão fornece a informação em resposta a pedido apresentado pelo cidadão.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Isso é transparência passiva. Transparência ativa é a divulgação por iniciativa do próprio órgão, independentemente de pedido, como prevê o art. 8º da LAI (estrutura, despesas, licitações, contratos, programas etc.).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.1-02"
+  },
+  {
+    "id": "1.2.11-03",
+    "topicoId": "1.2.11",
+    "enunciado": "Não sendo possível conceder o acesso imediato à informação solicitada, o órgão deverá atender ao pedido em prazo não superior a 20 dias, prorrogável por mais 10 dias mediante justificativa expressa, da qual será cientificado o requerente.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. Art. 11, §§ 1º e 2º, da Lei nº 12.527/2011. A regra é o acesso imediato à informação disponível; o prazo de 20 + 10 dias aplica-se quando isso não é possível.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.1-03"
+  },
+  {
+    "id": "1.2.11-04",
+    "topicoId": "1.2.11",
+    "enunciado": "Nos termos da Lei de Acesso à Informação, o requerente deve apresentar os motivos determinantes da solicitação de informações de interesse público, para que o órgão avalie a pertinência do pedido.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 10, § 3º, da Lei nº 12.527/2011 veda quaisquer exigências relativas aos motivos determinantes da solicitação de informações de interesse público. A publicidade é a regra; quem precisa motivar é a decisão que restringe o acesso.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.1-04"
+  },
+  {
+    "id": "1.2.11-05",
+    "topicoId": "1.2.11",
+    "textoBase": "Um cidadão pediu a um ministério cópia de contratos de publicidade. O pedido foi indeferido no 15º dia, com a justificativa de que o requerente não informou para que usaria as informações e de que a demanda exigiria trabalho adicional de consolidação.",
+    "enunciado": "Nos termos da Lei nº 12.527/2011, são vedadas exigências relativas aos motivos determinantes da solicitação de informações de interesse público, razão pela qual o primeiro fundamento é ilegítimo. Quanto ao segundo, o regulamento federal admite o indeferimento de pedidos que exijam trabalhos adicionais de análise, interpretação ou consolidação de dados, desde que o órgão indique, caso tenha conhecimento, o local onde se encontram as informações.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. A vedação de exigir motivos está no art. 10, § 3º, da LAI. O Decreto nº 7.724/2012 (art. 13, III, e parágrafo único) permite negar pedidos que exijam trabalho adicional de análise, interpretação ou consolidação, com indicação do local ou da fonte da informação, quando o órgão a conhecer. Cópia de contratos existentes, porém, dificilmente se enquadra nessa hipótese.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.1-05"
+  },
+  {
+    "id": "1.2.11-06",
+    "topicoId": "1.2.11",
+    "textoBase": "Um cidadão pediu a uma autarquia federal cópia integral de 300 páginas de processos de fiscalização. No 18º dia, o órgão informou que precisaria de mais prazo e cobrou o custo das cópias impressas.",
+    "enunciado": "Segundo a Lei nº 12.527/2011, não sendo possível conceder o acesso imediato, o órgão deve fazê-lo em prazo não superior a vinte dias, prorrogável por mais vinte, mediante justificativa expressa, da qual será cientificado o requerente. O serviço de busca e fornecimento da informação é gratuito, mas pode ser cobrado o custo dos materiais de reprodução, salvo para quem declarar não ter condições de pagá-lo sem prejuízo do sustento próprio ou da família.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A prorrogação prevista no art. 11, § 2º, da LAI é de dez dias, e não de vinte. As regras sobre gratuidade e custo de reprodução estão corretas (art. 12, caput e parágrafo único).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.1-06"
+  },
+  {
+    "id": "1.2.11-07",
+    "topicoId": "1.2.11",
+    "enunciado": "Conforme a Lei de Acesso à Informação, é dever dos órgãos e entidades públicas promover, sem necessidade de requerimento, a divulgação de informações de interesse coletivo ou geral por eles produzidas ou custodiadas, sendo obrigatória a divulgação em sítios oficiais na internet. Os municípios com população de até dez mil habitantes ficam dispensados dessa divulgação obrigatória na internet, mantida a obrigatoriedade de divulgação, em tempo real, de informações relativas à execução orçamentária e financeira.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 8º, caput e §§ 2º e 4º, da LAI. Mesmo dispensados da divulgação ampla na internet, os pequenos municípios devem divulgar em tempo real a execução orçamentária e financeira, por força da LRF (art. 48-A da LC nº 101/2000).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.1-07"
+  },
+  {
+    "id": "1.2.11-08",
+    "topicoId": "1.2.11",
+    "enunciado": "Segundo a Lei nº 12.527/2011, as informações classificadas nos graus ultrassecreto, secreto e reservado têm prazos máximos de restrição de acesso de 25, 15 e 5 anos, respectivamente.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. Art. 24, § 1º, da LAI. Apenas o prazo da informação ultrassecreta pode ser prorrogado, uma única vez, por igual período (art. 35, § 1º, III). Para memorizar: 25-15-5.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.2-01"
+  },
+  {
+    "id": "1.2.11-09",
+    "topicoId": "1.2.11",
+    "enunciado": "As informações pessoais relativas à intimidade, à vida privada, à honra e à imagem precisam ser classificadas no grau secreto para que tenham o seu acesso restringido.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Informação pessoal não é objeto de classificação. Pelo art. 31, § 1º, I, da LAI, ela tem acesso restrito independentemente de classificação de sigilo, pelo prazo máximo de 100 anos, a agentes públicos legalmente autorizados e à própria pessoa.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.2-02"
+  },
+  {
+    "id": "1.2.11-10",
+    "topicoId": "1.2.11",
+    "enunciado": "Quando não for autorizado o acesso integral à informação por ser ela parcialmente sigilosa, é assegurado o acesso à parte não sigilosa por meio de certidão, extrato ou cópia com ocultação da parte sob sigilo.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 7º, § 2º, da LAI (acesso parcial). A existência de um trecho sigiloso não justifica negar o documento inteiro.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.2-03"
+  },
+  {
+    "id": "1.2.11-11",
+    "topicoId": "1.2.11",
+    "enunciado": "Documentos preparatórios utilizados como fundamento de decisão administrativa permanecem com acesso restrito por tempo indeterminado, mesmo após a edição do ato decisório.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Pelo art. 7º, § 3º, da LAI, o direito de acesso aos documentos utilizados como fundamento da tomada de decisão e do ato administrativo será assegurado com a edição do ato decisório respectivo. A restrição ao documento preparatório é temporária.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.2-04"
+  },
+  {
+    "id": "1.2.11-12",
+    "topicoId": "1.2.11",
+    "textoBase": "Um servidor recebeu pedido de acesso a três documentos: (I) relatório de inteligência classificado como secreto; (II) declaração de imposto de renda de um dirigente, em posse do órgão; (III) parecer jurídico preparatório de decisão já publicada.",
+    "enunciado": "O documento I está sob restrição por classificação, cujo prazo máximo para o grau secreto é de 25 anos; o II está protegido por sigilo previsto em legislação específica e contém informações pessoais; e o III, por ser documento preparatório de decisão já editada, tem o acesso assegurado, nos termos da Lei de Acesso à Informação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O prazo de 25 anos é o do grau ultrassecreto; o do secreto é de 15 anos. A LAI fixa prazos máximos de 25, 15 e 5 anos para os graus ultrassecreto, secreto e reservado (art. 24, § 1º). O sigilo fiscal tem base em lei específica (CTN, art. 198), ressalvado pela LAI (art. 22). O acesso a documento preparatório é assegurado com a edição do ato decisório (art. 7º, § 3º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.2-05"
+  },
+  {
+    "id": "1.2.11-13",
+    "topicoId": "1.2.11",
+    "textoBase": "Um pesquisador pediu acesso a prontuários funcionais de servidores de um órgão, com informações sobre afastamentos por doença, para estudo estatístico sobre saúde no trabalho.",
+    "enunciado": "As informações pessoais relativas à intimidade, à vida privada, à honra e à imagem têm acesso restrito a agentes públicos legalmente autorizados e à pessoa a que se referem, pelo prazo máximo de cinquenta anos a contar da data de sua produção. Podem, contudo, ser divulgadas sem consentimento quando necessárias à realização de estatísticas e pesquisas científicas de evidente interesse público, vedada a identificação da pessoa.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 31, § 1º, I, da LAI fixa o prazo máximo de cem anos, e não de cinquenta, contados da produção. A exceção para estatísticas e pesquisas de interesse público, sem identificação da pessoa, está correta (art. 31, § 3º, II).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.2-06"
+  },
+  {
+    "id": "1.2.11-14",
+    "topicoId": "1.2.11",
+    "textoBase": "Familiares de uma pessoa desaparecida durante o regime militar pediram acesso a documentos de um órgão federal sobre sua prisão. O órgão negou, alegando que os documentos estavam classificados como secretos.",
+    "enunciado": "A negativa é incompatível com a Lei de Acesso à Informação, segundo a qual não pode ser negado acesso à informação necessária à tutela judicial ou administrativa de direitos fundamentais. Além disso, as informações ou documentos que versem sobre condutas que impliquem violação dos direitos humanos praticada por agentes públicos ou a mando de autoridades públicas não poderão ser objeto de restrição de acesso.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 21, caput e parágrafo único, da LAI. A classificação de sigilo não alcança informações sobre violações de direitos humanos cometidas por agentes públicos, nem impede o acesso necessário à tutela de direitos fundamentais.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.1.2-07"
+  },
+  {
+    "id": "1.2.11-15",
+    "topicoId": "1.2.11",
+    "enunciado": "A LAI e a LGPD são compatíveis: a proteção de dados pessoais não afasta o dever de transparência, devendo-se divulgar as informações de interesse público com as salvaguardas necessárias aos dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. As duas leis convivem: a LGPD não é fundamento para negar informação pública, e a LAI já protegia informações pessoais (art. 31). A solução costuma estar em divulgar o que é de interesse público e proteger o que é excessivo.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.2.1-01"
+  },
+  {
+    "id": "1.2.11-16",
+    "topicoId": "1.2.11",
+    "enunciado": "Por envolver dados pessoais, a remuneração individualizada dos servidores públicos, vinculada aos respectivos nomes, não pode ser divulgada pela administração pública.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O STF fixou, no Tema 483 de repercussão geral (ARE 652.777), que é legítima a publicação, inclusive em sítio eletrônico mantido pela administração, dos nomes dos servidores e do valor dos correspondentes vencimentos e vantagens pecuniárias.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.2.1-02"
+  },
+  {
+    "id": "1.2.11-17",
+    "topicoId": "1.2.11",
+    "enunciado": "O princípio da necessidade, previsto na LGPD, limita o tratamento de dados pessoais ao mínimo necessário para a realização de suas finalidades, abrangendo dados pertinentes, proporcionais e não excessivos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 6º, III, da Lei nº 13.709/2018. Ele se combina com os princípios da finalidade (propósitos legítimos e informados) e da adequação (compatibilidade com a finalidade).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.2.1-03"
+  },
+  {
+    "id": "1.2.11-18",
+    "topicoId": "1.2.11",
+    "textoBase": "Um portal estadual publicou a lista de servidores com nome, cargo, lotação e remuneração bruta. Em seguida, passou a publicar também o endereço residencial e o CPF completo de cada servidor, sob o argumento de facilitar o controle social.",
+    "enunciado": "A divulgação individualizada de nome, cargo e remuneração de servidores é compatível com a Lei de Acesso à Informação, conforme entendimento do Supremo Tribunal Federal. A publicação do endereço residencial e do CPF completo, contudo, viola os princípios da finalidade e da necessidade da LGPD, porque esses dados não são necessários ao controle da remuneração e ampliam o risco de fraudes e de exposição pessoal.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. O STF (ARE 652.777, Tema 483) considerou legítima a divulgação do nome e da remuneração de servidores. A LGPD exige tratamento limitado ao mínimo necessário para a finalidade (art. 6º, I e III). Endereço e CPF completo não servem ao controle da remuneração e expõem os servidores a riscos.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.2.1-04"
+  },
+  {
+    "id": "1.2.11-19",
+    "topicoId": "1.2.11",
+    "textoBase": "Um ministério passou a tratar dados de renda e de composição familiar para selecionar beneficiários de um programa social previsto em lei. Um servidor sugeriu suspender o programa até que todos os beneficiários assinassem termo de consentimento.",
+    "enunciado": "Segundo a LGPD, o tratamento de dados pessoais pelo poder público deve atender à sua finalidade pública, na persecução do interesse público, com o objetivo de executar as competências legais. Para a execução de políticas públicas previstas em lei, a administração precisa obter o consentimento do titular, que é a base legal adequada ao caso. O órgão deve informar, em seus sítios, as hipóteses em que trata dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 23 da LGPD está corretamente descrito na primeira e na última frase. A base legal para executar políticas públicas previstas em lei é a do art. 7º, III, e dispensa o consentimento. Exigi-lo seria inadequado, porque o titular poderia revogá-lo, inviabilizando a política.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.2.1-05"
+  },
+  {
+    "id": "1.2.11-20",
+    "topicoId": "1.2.11",
+    "enunciado": "No Portal da Transparência, os nomes dos beneficiários de programas sociais custeados com recursos públicos são divulgados com parte do número de identificação mascarada. A prática compatibiliza o controle social sobre a aplicação dos recursos, que depende de saber quem os recebe, com a proteção de dados pessoais, ao reduzir o risco de uso indevido dos identificadores completos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. A LGPD não revogou a LAI. A divulgação de quem recebe recursos públicos tem interesse público e permite o controle social, enquanto o mascaramento parcial de identificadores aplica os princípios da necessidade e da segurança, sem impedir a fiscalização.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.2.1-06"
+  },
+  {
+    "id": "1.2.12-01",
+    "topicoId": "1.2.12",
+    "enunciado": "O controle social restringe-se à participação dos cidadãos em eleições periódicas, não abrangendo a apresentação de denúncias de irregularidades aos órgãos de controle.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O art. 74, § 2º, da CF dispõe que qualquer cidadão, partido político, associação ou sindicato é parte legítima para denunciar irregularidades ou ilegalidades perante o TCU. O controle social inclui ainda conselhos, ouvidorias, pedidos de informação e acompanhamento de gastos.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.1-02"
+  },
+  {
+    "id": "1.2.12-02",
+    "topicoId": "1.2.12",
+    "enunciado": "A CGU exerce, no âmbito do Poder Executivo federal, a função de órgão central do Sistema de Controle Interno, além de atuar nas áreas de correição, ouvidoria, transparência e prevenção da corrupção.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. A CGU é órgão central dos sistemas de controle interno, de correição e de ouvidoria do Executivo federal e atua na promoção da transparência e da integridade. Essa atuação integrada é cobrada no edital.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.1-03"
+  },
+  {
+    "id": "1.2.12-03",
+    "topicoId": "1.2.12",
+    "enunciado": "O controle interno do Poder Executivo federal tem como órgão central a Controladoria-Geral da União, que atua também como órgão central dos sistemas de correição, de ouvidoria e de integridade no âmbito federal. A CGU integra a estrutura do Tribunal de Contas da União, como unidade auxiliar do controle externo exercido pelo Congresso Nacional.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A primeira frase está correta. A CGU integra o Poder Executivo federal; não faz parte do TCU, que é órgão de controle externo auxiliar do Congresso (art. 71 da CF). O controle interno apoia o controle externo (art. 74, IV), mas são estruturas distintas.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.1-05"
+  },
+  {
+    "id": "1.2.12-04",
+    "topicoId": "1.2.12",
+    "enunciado": "A atuação do controle interno limita-se à detecção de irregularidades após sua ocorrência, não lhe cabendo atuar preventivamente nem apoiar o aprimoramento da gestão.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O controle interno atua na prevenção, na detecção e na correção, e uma de suas funções centrais é apoiar o aprimoramento da gestão, da governança e dos controles, por exemplo por meio de consultoria e avaliação de políticas.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.2-02"
+  },
+  {
+    "id": "1.2.12-05",
+    "topicoId": "1.2.12",
+    "enunciado": "Ao constatar irregularidade, o controle interno pode decidir pelo gestor e executar diretamente as medidas corretivas na unidade auditada, substituindo-o.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O controle recomenda e acompanha; a decisão e a execução continuam sendo responsabilidade do gestor. Substituí-lo comprometeria a independência do controle e a responsabilização da gestão.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.3-02"
+  },
+  {
+    "id": "1.2.12-06",
+    "topicoId": "1.2.12",
+    "enunciado": "O controle interno do Poder Executivo federal está subordinado hierarquicamente ao Tribunal de Contas da União.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O controle interno integra a estrutura do próprio Poder Executivo; o TCU é órgão auxiliar do Congresso Nacional no controle externo. Há cooperação e dever de apoio (art. 74, IV), mas não subordinação.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.3-04"
+  },
+  {
+    "id": "1.2.12-07",
+    "topicoId": "1.2.12",
+    "textoBase": "Em auditoria sobre a gestão de um hospital universitário, a equipe da CGU recomendou a substituição de um sistema de prontuário eletrônico por outro, que considerava superior, e fixou prazo para que o reitor assinasse o novo contrato.",
+    "enunciado": "A recomendação extrapola os limites do controle interno, porque a escolha da solução e a decisão de contratar cabem ao gestor, que detém autonomia e responde por suas decisões. A auditoria pode apontar riscos e deficiências do sistema atual e recomendar que o gestor avalie alternativas, sem lhe substituir a decisão. As recomendações do controle interno têm natureza vinculante, cabendo ao gestor que delas discorde pedir sua revisão ao órgão de controle antes de deixar de cumpri-las.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. As duas primeiras frases estão corretas: o controle não substitui a decisão do gestor (cogestão). O erro está na última: recomendações não são ordens. O gestor pode deixar de adotá-las, de modo fundamentado, assumindo o risco e a responsabilidade, sem depender de autorização do órgão de controle. O controle monitora e registra o risco assumido.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.3-05"
+  },
+  {
+    "id": "1.2.12-08",
+    "topicoId": "1.2.12",
+    "enunciado": "No processo de prestação de contas anual ao Tribunal de Contas da União, quando exigido o exame pelo controle interno, este emite relatório e certificado de auditoria e parecer do dirigente do órgão de controle interno, e o ministro supervisor manifesta-se sobre as contas. O julgamento das contas cabe ao TCU, de modo que a atuação do controle interno subsidia, mas não substitui, a decisão do controle externo.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. A Lei nº 8.443/1992 (art. 9º) prevê relatório, certificado de auditoria e parecer do controle interno, além do pronunciamento do ministro. O TCU julga as contas (art. 71, II, da CF). As funções se complementam sem se confundir.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.3-06"
+  },
+  {
+    "id": "1.2.12-09",
+    "topicoId": "1.2.12",
+    "enunciado": "Avaliar a gestão, apurar fatos e aplicar sanções são atividades distintas: a avaliação examina desempenho e controles, a apuração esclarece a ocorrência de irregularidades e a sanção depende de processo próprio, com garantias de defesa.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. Cada atividade tem finalidade, método e garantias próprios. Um achado de auditoria pode fundamentar uma apuração, mas não substitui o processo sancionador.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.4-01"
+  },
+  {
+    "id": "1.2.12-10",
+    "topicoId": "1.2.12",
+    "enunciado": "Um relatório de auditoria que aponta irregularidade equivale à aplicação de sanção ao gestor responsável, dispensando processo posterior.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. O relatório comunica achados e recomendações. Sanção exige processo próprio (disciplinar, de contas, de responsabilização) com contraditório e ampla defesa.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.4-02"
+  },
+  {
+    "id": "1.2.12-11",
+    "topicoId": "1.2.12",
+    "textoBase": "Durante auditoria, servidores da CGU obtiveram dados bancários de uma fundação de apoio, encaminhados pelo órgão auditado com indicação de sigilo, e os usaram para calcular despesas sem comprovação.",
+    "enunciado": "Segundo a Lei nº 10.180/2001, é vedado sonegar processo, documento ou informação aos servidores do Sistema de Controle Interno no exercício das atribuições inerentes às atividades de auditoria e fiscalização. O servidor deve guardar sigilo sobre os dados e informações a que tiver acesso em razão das funções, utilizando-os para a elaboração de pareceres e relatórios destinados à autoridade competente, sob pena de responsabilidade.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 26 da Lei nº 10.180/2001. O acesso amplo vem acompanhado do dever de sigilo e da vinculação do uso à finalidade do controle. Relatórios públicos devem apresentar os achados sem expor os dados protegidos.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.3.4-05"
+  },
+  {
+    "id": "1.2.12-12",
+    "topicoId": "1.2.12",
+    "enunciado": "Nos termos da Lei nº 13.608/2018, o informante terá direito à preservação de sua identidade, que apenas será revelada em caso de relevante interesse público ou interesse concreto para a apuração dos fatos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 4º-B da Lei nº 13.608/2018, incluído pela Lei nº 13.964/2019. A mesma lei assegura proteção contra ações ou omissões retaliatórias ao informante (art. 4º-C).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.3.2-03"
+  },
+  {
+    "id": "1.2.12-13",
+    "topicoId": "1.2.12",
+    "textoBase": "Uma servidora denunciou, por meio da plataforma Fala.BR, irregularidades em contrato de limpeza. A unidade apuradora solicitou à ouvidoria o nome da denunciante, alegando que precisaria ouvi-la como testemunha.",
+    "enunciado": "A ouvidoria deve preservar a identidade da denunciante, que é informação pessoal protegida. Nos termos da Lei nº 13.608/2018, a revelação da identidade do informante depende de comunicação prévia e de concordância formal do informante e pressupõe relevante interesse público ou interesse concreto para a apuração dos fatos. A alternativa usual é a ouvidoria intermediar o contato, consultando a denunciante sobre a disposição de colaborar.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. O art. 4º-B da Lei nº 13.608/2018 condiciona a revelação da identidade a relevante interesse público ou interesse concreto para a apuração, com comunicação prévia e concordância formal do informante. Intermediar o contato preserva a proteção sem impedir a apuração.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.3.2-04"
+  },
+  {
+    "id": "1.2.12-14",
+    "topicoId": "1.2.12",
+    "textoBase": "A CGU recebeu, sem identificação do autor, denúncia detalhada sobre fraude em licitação, com números de processos, datas e nomes. Uma averiguação preliminar confirmou a existência dos processos e inconsistências nas propostas.",
+    "enunciado": "Denúncias anônimas podem ser recebidas e tratadas pelas ouvidorias. Segundo a Súmula nº 611 do STJ, desde que devidamente motivada e com amparo em investigação ou sindicância, é permitida a instauração de processo administrativo disciplinar com base em denúncia anônima, em face do poder-dever de autotutela imposto à administração.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. A Súmula 611 do STJ admite o PAD baseado em denúncia anônima, desde que precedido de apuração preliminar que confirme a verossimilhança. A denúncia anônima não pode, sozinha, fundamentar a punição, mas pode iniciar a averiguação.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.2.3.2-05"
+  },
+  {
+    "id": "1.2.13-01",
+    "topicoId": "1.2.13",
+    "enunciado": "A Lei nº 12.846/2013 prevê a responsabilização objetiva, nos âmbitos administrativo e civil, de pessoas jurídicas pela prática de atos contra a administração pública, nacional ou estrangeira.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 1º da Lei Anticorrupção, e o art. 2º reforça que a pessoa jurídica responde objetivamente pelos atos lesivos praticados em seu interesse ou benefício, exclusivo ou não. Não é preciso provar culpa ou dolo da empresa.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.4.2-01"
+  },
+  {
+    "id": "1.2.13-02",
+    "topicoId": "1.2.13",
+    "enunciado": "A celebração de acordo de leniência exime a pessoa jurídica da obrigação de reparar integralmente o dano causado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Pelo art. 16, § 3º, da Lei nº 12.846/2013, o acordo de leniência não exime a pessoa jurídica da obrigação de reparar integralmente o dano. O acordo pode reduzir em até 2/3 o valor da multa e isentar de algumas sanções (§ 2º).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.4.2-02"
+  },
+  {
+    "id": "1.2.13-03",
+    "topicoId": "1.2.13",
+    "enunciado": "No âmbito do Poder Executivo federal, a CGU é o órgão competente para celebrar os acordos de leniência previstos na Lei nº 12.846/2013, bem como no caso de atos lesivos praticados contra a administração pública estrangeira.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 16, § 10, da Lei nº 12.846/2013. Na prática, a CGU atua em conjunto com a AGU na negociação desses acordos.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.4.2-03"
+  },
+  {
+    "id": "1.2.13-04",
+    "topicoId": "1.2.13",
+    "enunciado": "A responsabilização disciplinar de servidores públicos federais, assim como a de pessoas jurídicas pela Lei Anticorrupção, é objetiva, dispensando a demonstração de culpa ou dolo.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A responsabilidade objetiva vale para a pessoa jurídica na Lei nº 12.846/2013. A responsabilidade disciplinar do servidor é subjetiva: exige demonstrar autoria, materialidade e elemento subjetivo (dolo ou culpa, conforme a infração).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.4.2-04"
+  },
+  {
+    "id": "1.2.13-05",
+    "topicoId": "1.2.13",
+    "textoBase": "Uma construtora pagou vantagem indevida a um servidor para obter aditivo contratual. O servidor foi demitido após processo disciplinar, e a empresa respondeu a processo administrativo de responsabilização.",
+    "enunciado": "Nos termos da Lei nº 12.846/2013, a pessoa jurídica responde objetivamente, nos âmbitos administrativo e civil, pelos atos lesivos praticados em seu interesse ou benefício. Seus dirigentes e administradores, por sua vez, serão responsabilizados por atos ilícitos na medida da sua culpabilidade. A multa, no processo administrativo, varia de 0,1% a 20% do faturamento bruto do último exercício anterior ao da instauração do processo, excluídos os tributos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. A responsabilidade objetiva da pessoa jurídica está no art. 2º, a responsabilidade subjetiva dos dirigentes no art. 3º, § 2º, e a faixa da multa (0,1% a 20% do faturamento bruto, excluídos os tributos, nunca inferior à vantagem auferida quando estimável) no art. 6º, I. A demissão do servidor segue a Lei nº 8.112/1990, em processo próprio.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.4.2-05"
+  },
+  {
+    "id": "1.2.13-06",
+    "topicoId": "1.2.13",
+    "enunciado": "Na responsabilização de pessoas jurídicas pela Lei nº 12.846/2013, as sanções administrativas, aplicadas em processo administrativo de responsabilização, são a multa e a publicação extraordinária da decisão condenatória. A dissolução compulsória da pessoa jurídica e a suspensão de suas atividades podem igualmente ser aplicadas pela autoridade administrativa no mesmo processo, quando comprovada a gravidade dos atos lesivos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. As sanções administrativas estão corretas (art. 6º). O perdimento de bens, a suspensão ou interdição de atividades, a dissolução compulsória e a proibição de receber incentivos são sanções judiciais (art. 19), aplicadas em ação proposta pelos entes públicos ou pelo Ministério Público.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.4.2-06"
+  },
+  {
+    "id": "1.2.13-07",
+    "topicoId": "1.2.13",
+    "enunciado": "Segundo a Lei nº 12.846/2013, o processo administrativo de responsabilização é conduzido por comissão designada pela autoridade instauradora e composta por dois ou mais servidores estáveis, que deve concluí-lo no prazo de cento e oitenta dias, prorrogável. À pessoa jurídica é concedido prazo de trinta dias para defesa, contados da intimação. Prescrevem em cinco anos as infrações, contados da data da ciência da infração ou, no caso de infração permanente ou continuada, do dia em que tiver cessado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. São os arts. 10, caput e §§ 3º e 4º, 11 e 25 da Lei nº 12.846/2013. Note que a comissão do PAR tem dois ou mais servidores estáveis, enquanto a do PAD da Lei nº 8.112/1990 tem três.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.4.2-07"
+  },
+  {
+    "id": "1.2.13-08",
+    "topicoId": "1.2.13",
+    "enunciado": "Após a reforma de 2021 da Lei de Improbidade Administrativa, consideram-se atos de improbidade as condutas dolosas tipificadas na lei, sendo o dolo a vontade livre e consciente de alcançar o resultado ilícito. A mera divergência interpretativa da lei, baseada em jurisprudência, ainda que não pacificada, não configura improbidade. Os atos que causam lesão ao erário, contudo, continuam admitindo a modalidade culposa, quando houver negligência grave.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. As duas primeiras frases refletem a Lei nº 8.429/1992 com a redação da Lei nº 14.230/2021 (art. 1º, §§ 1º, 2º e 8º). A reforma eliminou a improbidade culposa, inclusive no art. 10 (lesão ao erário). Condutas culposas podem gerar responsabilidade civil, administrativa ou de contas, mas não improbidade.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.3.4.1-06"
+  },
+  {
+    "id": "1.2.13-09",
+    "topicoId": "1.2.13",
+    "enunciado": "Conforme a Lei nº 12.846/2013, a celebração do acordo de leniência exige que a pessoa jurídica seja a primeira a manifestar interesse em cooperar para a apuração do ato ilícito, cesse seu envolvimento na infração, admita sua participação e coopere plena e permanentemente com as investigações. O acordo reduz em até dois terços o valor da multa aplicável e isenta a pessoa jurídica da obrigação de reparar integralmente o dano causado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. Os requisitos (art. 16, § 1º) e a redução de até 2/3 da multa (art. 16, § 2º) estão corretos. Mas o art. 16, § 3º, diz que o acordo não exime a pessoa jurídica da obrigação de reparar integralmente o dano. A isenção alcança a publicação extraordinária da decisão e a proibição de receber incentivos, por exemplo.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/1.1.8.2-05"
+  },
+  {
+    "id": "1.2.13-10",
+    "topicoId": "1.2.13",
+    "enunciado": "Nos termos da Lei nº 12.846/2013, a existência de mecanismos e procedimentos internos de integridade, auditoria e incentivo à denúncia de irregularidades, bem como a aplicação efetiva de códigos de ética e de conduta no âmbito da pessoa jurídica, será levada em consideração na aplicação das sanções.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. É o art. 7º, VIII, da Lei nº 12.846/2013 (Lei Anticorrupção). O programa de integridade funciona como atenuante na dosimetria. Os parâmetros de avaliação estão no regulamento da lei (Decreto nº 11.129/2022).",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.1.4.1-01"
+  },
+  {
+    "id": "1.2.13-11",
+    "topicoId": "1.2.13",
+    "enunciado": "Possuir programa de integridade isenta a pessoa jurídica de responsabilização pelos atos lesivos praticados contra a administração pública em seu interesse ou benefício.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Errado. A responsabilidade da pessoa jurídica pela Lei nº 12.846/2013 é objetiva. Um programa de integridade efetivo apenas atenua as sanções (art. 7º, VIII), sem afastar a responsabilização nem a reparação do dano.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.1.4.1-02"
+  },
+  {
+    "id": "1.2.13-12",
+    "topicoId": "1.2.13",
+    "textoBase": "Empresa investigada em processo administrativo de responsabilização apresentou programa de integridade com código de ética, canal de denúncias e treinamentos, implantados três meses após a ocorrência do ilícito e um mês antes da instauração do processo.",
+    "enunciado": "Na dosimetria da multa prevista na Lei nº 12.846/2013, a existência de mecanismos e procedimentos internos de integridade é circunstância considerada na aplicação das sanções. Embora implantado depois do fato, o programa pode ser avaliado, porque o regulamento admite valorar o programa existente e aplicado à época, sendo o seu efetivo funcionamento, e não a mera existência formal, o aspecto determinante para a redução.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. O art. 7º, VIII, da Lei nº 12.846/2013 manda considerar o programa de integridade na dosimetria. O Decreto nº 11.129/2022 avalia o programa quanto à existência e à aplicação, segundo parâmetros de efetividade. Programa só no papel (programa de prateleira) não atenua a sanção.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.1.4.1-04"
+  },
+  {
+    "id": "1.2.13-13",
+    "topicoId": "1.2.13",
+    "enunciado": "Conforme o Decreto nº 11.129/2022, o programa de integridade de pessoa jurídica é avaliado, quanto à existência e à aplicação, segundo parâmetros como o comprometimento da alta direção, os padrões de conduta aplicáveis a empregados e a terceiros, os treinamentos periódicos, a gestão adequada de riscos, os registros contábeis completos e precisos, os canais de denúncia, as medidas disciplinares, os procedimentos de remediação e as diligências apropriadas para contratação e supervisão de terceiros.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Certo. São parâmetros do art. 57 do Decreto nº 11.129/2022. O decreto também prevê que a avaliação considere o porte e as especificidades da empresa, como o número de empregados, a complexidade da estrutura e a interação com o setor público.",
+    "revisada": false,
+    "origem": "ia",
+    "copiaDe": "cgu-2026/2.1.4.1-05"
+  },
+  {
+    "id": "1.2.13-14",
+    "topicoId": "1.2.13",
+    "enunciado": "Segundo a Lei nº 8.429/1992, com a redação da Lei nº 14.230/2021, a ação para a aplicação das sanções por improbidade administrativa prescreve em",
+    "alternativas": [
+      "cinco anos, contados do término do mandato ou do cargo.",
+      "oito anos, contados da ocorrência do fato.",
+      "cinco anos, contados da ciência do fato pela administração.",
+      "dez anos, contados da ocorrência do fato.",
+      "oito anos, contados do término do mandato ou do cargo."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. É o art. 23 da Lei nº 8.429/1992. Nas infrações permanentes, o prazo conta-se do dia em que cessou a permanência. Antes da reforma de 2021, o prazo para quem tinha mandato, cargo em comissão ou função de confiança era de cinco anos após o término do exercício.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.14-01",
+    "topicoId": "1.2.14",
+    "enunciado": "O ônibus de uma concessionária de transporte coletivo municipal, conduzido por seu empregado em serviço, atropelou um ciclista que trafegava regularmente. Conforme a Constituição Federal e o entendimento do Supremo Tribunal Federal, a responsabilidade da concessionária é",
+    "alternativas": [
+      "subjetiva, pois o ciclista não era usuário do serviço.",
+      "subjetiva, pois a concessionária é pessoa jurídica de direito privado.",
+      "objetiva, pois alcança usuários e não usuários do serviço.",
+      "objetiva, pois se adota a teoria do risco integral.",
+      "inexistente, pois quem responde pelo dano é o município."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. O art. 37, § 6º, da CF inclui as pessoas jurídicas de direito privado prestadoras de serviços públicos, e o STF decidiu que a responsabilidade objetiva alcança terceiros não usuários (RE 591.874). Adota-se o risco administrativo, que admite excludentes, como a culpa exclusiva da vítima.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.15-01",
+    "topicoId": "1.2.15",
+    "enunciado": "O prédio em que funciona uma escola pública municipal, segundo o Código Civil, é bem",
+    "alternativas": [
+      "de uso especial, inalienável enquanto conservar essa qualificação.",
+      "dominical, alienável conforme as exigências da lei.",
+      "de uso comum do povo, inalienável enquanto conservar essa qualificação.",
+      "de uso especial, sujeito a usucapião após quinze anos.",
+      "dominical, sujeito a penhora por dívidas do município."
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Os bens de uso especial são os destinados a serviço ou estabelecimento da administração (CC, art. 99, II) e são inalienáveis enquanto mantiverem a qualificação (art. 100). Ruas e praças são de uso comum do povo. Nenhum bem público se sujeita a usucapião (art. 102).",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.2.15-02",
+    "topicoId": "1.2.15",
+    "enunciado": "Durante uma enchente, a autoridade competente usou um galpão particular para abrigar famílias desalojadas, sem acordo prévio com o proprietário. Segundo a Constituição Federal, nessa situação o proprietário terá direito a",
+    "alternativas": [
+      "indenização prévia, pelo valor de mercado do imóvel.",
+      "indenização ulterior, ainda que não haja dano.",
+      "aluguel mensal, fixado pela autoridade.",
+      "indenização ulterior, se houver dano.",
+      "desapropriação do imóvel, paga em títulos públicos."
+    ],
+    "gabarito": "D",
+    "comentario": "Gabarito: D. É a requisição administrativa (CF, art. 5º, XXV): no caso de iminente perigo público, a autoridade pode usar a propriedade particular, com indenização posterior, se houver dano. A indenização prévia é a regra na desapropriação (art. 5º, XXIV), que retira a propriedade.",
+    "revisada": false,
+    "origem": "ia"
+  }
+]

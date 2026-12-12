@@ -1,0 +1,89 @@
+[
+  {
+    "id": "1.1.1-01",
+    "topicoId": "1.1.1",
+    "enunciado": "Qual destas letras é uma vogal?",
+    "alternativas": [
+      "M",
+      "E",
+      "T"
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. As vogais são A, E, I, O e U. O M e o T são consoantes.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.2-01",
+    "topicoId": "1.1.2",
+    "enunciado": "Quantas sílabas (pedacinhos) tem a palavra BONECA?",
+    "alternativas": [
+      "3",
+      "4",
+      "6"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Fale batendo uma palma para cada pedacinho: BO – NE – CA. São 3 sílabas. O 6 é o número de letras da palavra.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.3-01",
+    "topicoId": "1.1.3",
+    "enunciado": "Qual palavra rima com GATO?",
+    "alternativas": [
+      "BOLA",
+      "GALO",
+      "PATO"
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. GATO e PATO terminam com o mesmo som: ATO. GALO começa igual a GATO, mas termina diferente.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.4-01",
+    "topicoId": "1.1.4",
+    "textoBase": "🐸",
+    "enunciado": "Qual é o nome deste animal?",
+    "alternativas": [
+      "SAPO",
+      "SOPA",
+      "SACO"
+    ],
+    "gabarito": "A",
+    "comentario": "Gabarito: A. O desenho mostra um sapo: SA – PO. Nas outras palavras, as letras parecidas formam outra coisa: SOPA é de comer e SACO é de guardar.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.5-01",
+    "topicoId": "1.1.5",
+    "textoBase": "Lia tem um cachorro. O nome dele é Totó. Totó gosta de brincar com a bola.",
+    "enunciado": "Com o que Totó gosta de brincar?",
+    "alternativas": [
+      "Com o osso.",
+      "Com a bola.",
+      "Com a boneca."
+    ],
+    "gabarito": "B",
+    "comentario": "Gabarito: B. O texto diz: “Totó gosta de brincar com a bola”. Cachorros também gostam de osso, mas isso não está no texto.",
+    "revisada": false,
+    "origem": "ia"
+  },
+  {
+    "id": "1.1.6-01",
+    "topicoId": "1.1.6",
+    "textoBase": "MERCADO\n- arroz\n- feijão\n- leite\n- banana",
+    "enunciado": "Para que serve este texto?",
+    "alternativas": [
+      "Para contar uma história.",
+      "Para convidar para uma festa.",
+      "Para lembrar o que comprar."
+    ],
+    "gabarito": "C",
+    "comentario": "Gabarito: C. É uma lista de compras: ela traz um produto embaixo do outro, para a pessoa não esquecer nada no mercado.",
+    "revisada": false,
+    "origem": "ia"
+  }
+]
