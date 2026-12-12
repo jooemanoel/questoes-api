@@ -30,7 +30,7 @@ Concursos de hoje:
 | --- | --- | --- |
 | `cgu-2026` | CGU 2026, AFFC, cargo 4 (Tecnologia), Cebraspe | `certo-errado` |
 | `ms-pss-2026-analista` | PSS do Ministério da Saúde 2026, cargo 403 (conteúdo comum aos cargos 401 a 405), Instituto Avalia | `multipla-escolha` |
-| `conhecimentos` | Direito Constitucional e Administrativo, sem edital: questões próprias e cópias dos outros concursos | `multipla-escolha` |
+| `conhecimentos` | Direito Constitucional, Direito Administrativo, legislação do SUS e Lei Orgânica do DF, sem edital: questões próprias e cópias dos outros concursos | `multipla-escolha` |
 | `fundamental-1-ano` | 1º ano do ensino fundamental (crianças de 6 e 7 anos), 3 alternativas | `multipla-escolha` |
 
 No Firestore, cada concurso é um documento da coleção `concursos`:

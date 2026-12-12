@@ -3570,16 +3570,16 @@
   {
     "id": "2.1.5.2-06",
     "topicoId": "2.1.5.2",
-    "enunciado": "A Lei Orgânica de um município estabelece que ele aplicará em saúde, no mínimo, 18% da receita de impostos e transferências. Diante da LC nº 141/2012, o município",
+    "enunciado": "A Lei Orgânica de um município fixa em 18% da receita de impostos e transferências o mínimo a ser aplicado em saúde. Considerando a LC nº 141/2012 e a decisão do STF sobre o seu art. 11, essa regra municipal",
     "alternativas": [
-      "deve aplicar a média entre os dois percentuais.",
-      "deve aplicar 18% somente se o Tribunal de Contas autorizar.",
-      "deve observar os 18% previstos na Lei Orgânica, por ser percentual superior ao da lei complementar.",
-      "pode escolher entre 15% e 18% a cada exercício.",
-      "deve aplicar apenas 15%, pois a lei complementar prevalece sobre a Lei Orgânica do município."
+      "é válida, pois a Lei Orgânica pode fixar percentual superior ao da lei complementar.",
+      "é válida, desde que o Conselho Municipal de Saúde aprove o percentual superior.",
+      "não obriga o município, pois o percentual mínimo é matéria reservada a lei complementar federal.",
+      "é válida, desde que o Tribunal de Contas homologue o percentual superior.",
+      "não obriga o município, pois a Constituição o dispensa de aplicar percentual mínimo em saúde."
     ],
     "gabarito": "C",
-    "comentario": "Gabarito: C. O art. 11 manda estados, DF e municípios observarem as respectivas Constituições ou Leis Orgânicas sempre que os percentuais nelas estabelecidos forem superiores aos da LC nº 141/2012. O mínimo da lei complementar é piso, e não teto.",
+    "comentario": "Gabarito: C. O art. 11 da LC nº 141/2012 mandava observar os percentuais superiores previstos nas Constituições estaduais e Leis Orgânicas, mas o STF o declarou inconstitucional na ADI 5897 (2019): o art. 198, § 3º, da Constituição reserva à lei complementar federal a definição dos percentuais mínimos. Vale para o município o mínimo de 15% (art. 7º), e ele pode aplicar mais por decisão orçamentária própria.",
     "revisada": false,
     "origem": "ia"
   },
